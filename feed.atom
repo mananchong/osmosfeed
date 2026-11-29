@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mananchong.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-29T16:27:30.702Z</updated>
+    <updated>2026-11-29T22:50:00.320Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mananchong.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://mananchong.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Don’t Put All of the Government’s Cybersecurity Eggs in One Basket]]></title>
+        <id>https://www.nationalreview.com/?p=2a08947c-c2c4-450f-bb7b-c9cea4cfd43d</id>
+        <link href="https://www.nationalreview.com/article/don-t-put-all-of-the-government-s-cybersecurity-eggs-in-one-basket"/>
+        <updated>2026-11-29T21:08:49.000Z</updated>
+        <summary type="html"><![CDATA[November has seen an extraordinary stretch of technology failures and security incidents.]]></summary>
+        <author>
+            <name>John Fund</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Fixing America’s Assimilation Crisis Begins at Home]]></title>
         <id>https://www.nationalreview.com/?p=1cbef422-06b8-45d9-a940-54ec48e5768f</id>
@@ -7279,66 +7289,6 @@ Claude Code 官方扩展被植入后门
         <summary type="html"><![CDATA[西班牙毕加索博物馆举办「蒙克-毕加索」特展，一幅西班牙画家 Pablo Picasso 油画《戴帽男子半身像》正在展出，马拉加。10月29日，挪威王后索尼娅为「蒙克-毕加索」特展举行揭幕仪式。本次展览由毕加索基金会（FABA）和奥斯陆博物馆合作策划，汇集西班牙、挪威、法国三地多家艺术机构的逾百件藏品，聚焦毕加索和蒙克作品中的爱、死亡、孤独、焦虑等共同主题。展期持续至2027年2月28日。摄影师：Jorge Zapata]]></summary>
         <author>
             <name>西班牙 · 马拉加</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trump and Netanyahu Need to Choose Victory on Iran]]></title>
-        <id>https://www.nationalreview.com/?p=2068868</id>
-        <link href="https://www.nationalreview.com/2026/10/trump-and-netanyahu-need-to-choose-victory-on-iran/"/>
-        <updated>2026-10-31T10:30:46.000Z</updated>
-        <summary type="html"><![CDATA[A resumed offensive must have a clear goal to justify it.]]></summary>
-        <author>
-            <name>Seth Cropsey</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How the SAT Lowered Expectations]]></title>
-        <id>https://www.nationalreview.com/?p=2068164</id>
-        <link href="https://www.nationalreview.com/2026/10/how-the-sat-lowered-expectations/"/>
-        <updated>2026-10-31T10:30:41.000Z</updated>
-        <summary type="html"><![CDATA[A new study makes clear how the reading portion has changed over time, leaving many freshmen ill-prepared to engage with demanding books.]]></summary>
-        <author>
-            <name>John J. Goyette</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Trump DOJ’s Futile Attempt to Indict Cassidy Hutchinson]]></title>
-        <id>https://www.nationalreview.com/?p=2067669</id>
-        <link href="https://www.nationalreview.com/2026/10/the-trump-dojs-futile-attempt-to-indict-cassidy-hutchinson/"/>
-        <updated>2026-10-31T10:30:28.000Z</updated>
-        <summary type="html"><![CDATA[In part, her deficiencies as a fact witness made her a poor target for perjury prosecution.]]></summary>
-        <author>
-            <name>Andrew C. McCarthy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How an Idaho Court Contrived a New Right to Abortion]]></title>
-        <id>https://www.nationalreview.com/?p=2068655</id>
-        <link href="https://www.nationalreview.com/2026/10/how-an-idaho-court-contrived-a-new-right-to-abortion/"/>
-        <updated>2026-10-31T10:30:11.000Z</updated>
-        <summary type="html"><![CDATA[This should not stand.]]></summary>
-        <author>
-            <name>Skyler Safriet</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mission San Juan Capistrano at 250]]></title>
-        <id>https://www.nationalreview.com/?p=2068591</id>
-        <link href="https://www.nationalreview.com/2026/10/mission-san-juan-capistrano-at-250/"/>
-        <updated>2026-10-31T10:30:10.000Z</updated>
-        <summary type="html"><![CDATA[It’s the mission that best expresses the economic, social, and cultural roots of modern California.]]></summary>
-        <author>
-            <name>Brian T. Allen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[本月玩什么｜影之刃零、战争机器：事变日等]]></title>
-        <id>https://sspai.com/post/117960</id>
-        <link href="https://sspai.com/post/117960"/>
-        <updated>2026-10-31T05:29:19.000Z</updated>
-        <summary type="html"><![CDATA[欢迎你在评论区分享 10 月新作的游玩体验。查看全文]]></summary>
-        <author>
-            <name>板斧</name>
         </author>
     </entry>
 </feed>
