@@ -6,6 +6,16 @@
       "siteUrl": "https://rweekly.org/atom.xml",
       "articles": [
         {
+          "id": "https://rweekly.org/2026-W50.html",
+          "author": null,
+          "description": "Hello and welcome to this new issue!\nHow to have (my) content shared by R Weekly?\nThis week’s release was curated by Ryo Nakagawara, with help from the R Weekly team members and contributors.\nHighlight\nIntroducing ggpyramid - Population Pyramids as ggplot2 Layers - ggpyramid 0.1.0 is on CRAN. It draws population pyramids from ordinary ggplot2 layers, so one plot can count records or sum tables, show shares, label its bars and compare two populations, and still be faceted and themed like any other ggplot.\nHow well does generative AI translate between Python and R?\n(ggmosaic2) Visualizing loglinear models: the pressure model\nInsights\nFrom Newcomer to Steward: Julia Silge on Building and Maintaining R Packages\nNever trust a map\nR in the Real World\nGen X and the Senate’s Delayed Handoff\nTutori…",
+          "link": "https://rweekly.org/2026-W50.html",
+          "publishedOn": "2026-12-07T00:00:00.000Z",
+          "wordCount": 6589,
+          "title": "R Weekly 2026-W50 ggpyramid, Python - R translation, ggmosaic",
+          "imageUrl": "https://rweekly.org/public/facebook.png"
+        },
+        {
           "id": "https://rweekly.org/2026-W49.html",
           "author": null,
           "description": "Hello and welcome to this new issue!\nHow to have (my) content shared by R Weekly?\nThis week’s release was curated by Sam Parmar, with help from the R Weekly team members and contributors.\nHighlight\nThe NOT_CRAN Line I Don’t Remember Writing\ncovr 4.0.0\nmordew - Build, test and ship MCP servers as R packages\nInsights\nrOpenSci News Digest, November 2026\nR in the Real World\nWhat CDISC programming actually delivers: why a submission team should treat CDISC work as engineering rather than data conversion, walking through SDTM and ADaM derivations, define.xml that matches the data, TLF traceability, and Pinnacle 21 and CDISC CORE conformance evidence that the whole package has to keep in agreement.\nTidyTuesday 2026/47\nTidyTuesday 2026/48\nR in Organizations\n“Just ask the model for translation”\nPos…",
@@ -54,6 +64,86 @@
       "feedUrl": "https://www.nationalreview.com/feed/",
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
+        {
+          "id": "https://www.nationalreview.com/?p=20079c3a-cf37-4799-bf6a-bae5365bf40b",
+          "author": "Noah Rothman",
+          "description": "The culture of paternalism has far too many champions these days.",
+          "link": "https://www.nationalreview.com/article/in-defense-of-bootstraps",
+          "publishedOn": "2026-12-07T20:04:37.000Z",
+          "wordCount": null,
+          "title": "In Defense of ‘Bootstraps’",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=5ca7aa70-0ffe-437a-85de-f5dc698787e6",
+          "author": "Andrew Stuttaford",
+          "description": "The Week of November 30, 2026: AI, inequality, BAAJA, Warren Buffett, and much more.",
+          "link": "https://www.nationalreview.com/article/cop31-stormy-weather",
+          "publishedOn": "2026-12-07T16:36:40.000Z",
+          "wordCount": null,
+          "title": "COP31: Stormy Weather",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=9347996e-51ad-45eb-b9aa-261774d5a989",
+          "author": "Michael Brendan Dougherty",
+          "description": "Build them or block them: Which is it?",
+          "link": "https://www.nationalreview.com/article/congress-s-data-center-incoherence",
+          "publishedOn": "2026-12-07T15:12:44.000Z",
+          "wordCount": null,
+          "title": "Congress’s Data Center Incoherence",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=b23af174-8f04-4bd9-b009-9cb4d4882a36",
+          "author": "Kathryn Jean Lopez",
+          "description": "Too often, we look at people for their usefulness, for their attractiveness, for entertainment.",
+          "link": "https://www.nationalreview.com/article/making-room-for-the-inconvenient-child",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Making Room for the Inconvenient Child",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=d1901d5b-6db3-42ed-a8ef-e3549f0e9ed4",
+          "author": "Jeb Hensarling",
+          "description": "Texas’s success in attracting businesses is the product of deliberate, often bipartisan policy choices — not an accident of geography.",
+          "link": "https://www.nationalreview.com/article/texas-s-corporate-law-advantage-is-worth-protecting",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Texas’s Corporate-Law Advantage Is Worth Protecting",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=b04f3757-b2cc-42af-bcaf-a0c836e18337",
+          "author": "The Editors",
+          "description": "Instead of being defensive, Republicans should outline a vision that relies on the markets to produce more affordable health care and provide more choice.",
+          "link": "https://www.nationalreview.com/article/how-republicans-could-reform-health-care",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "How Republicans Could Reform Health Care",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=868d3ea1-84b0-4022-866a-5dd669d15035",
+          "author": "John Walters",
+          "description": "Accelerate Putin’s fall and plan for what comes next.",
+          "link": "https://www.nationalreview.com/article/it-s-time-for-a-new-russia-policy",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "It’s Time for a New Russia Policy",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=be7faac0-4d77-4400-9ea7-91b298bc38e2",
+          "author": "The Editors",
+          "description": "His retirement announcement is an indication that the Democratic Party is moving in a very different direction.",
+          "link": "https://www.nationalreview.com/article/chuck-schumer-sees-the-writing-on-the-wall",
+          "publishedOn": "2026-12-06T17:17:18.000Z",
+          "wordCount": null,
+          "title": "Chuck Schumer Sees the Writing on the Wall",
+          "imageUrl": null
+        },
         {
           "id": "https://www.nationalreview.com/?p=fe150877-4f05-415b-abf6-9081a48537bd",
           "author": "James Lileks",
@@ -1973,56 +2063,6 @@
           "wordCount": null,
           "title": "‘Big Homeless’ Grows Richer While America’s Homelessness Problem Worsens",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2073391",
-          "author": "Andrew Follett",
-          "description": "For the development of military capabilities in space, contests beat contracts.",
-          "link": "https://www.nationalreview.com/2026/11/the-pentagons-best-space-weapon-isnt-a-program-its-a-prize/",
-          "publishedOn": "2026-11-07T11:30:40.000Z",
-          "wordCount": null,
-          "title": "The Pentagon’s Best Space Weapon Isn’t a Program — It’s a Prize",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2072788",
-          "author": "Brian T. Allen",
-          "description": "Kansas City’s World War I Museum tells the intense, poignant story of the war Americans often overlook.",
-          "link": "https://www.nationalreview.com/2026/11/lest-we-forget-the-great-war/",
-          "publishedOn": "2026-11-07T11:30:38.000Z",
-          "wordCount": null,
-          "title": "Lest We Forget the Great War",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2073635",
-          "author": "Andrew C. McCarthy",
-          "description": "It’s not a single policy, even if there is no gainsaying the significance of the Iran war and the tariffs.",
-          "link": "https://www.nationalreview.com/2026/11/the-gops-midterm-annihilation-comes-down-to-one-factor/",
-          "publishedOn": "2026-11-07T11:30:22.000Z",
-          "wordCount": null,
-          "title": "The GOP’s Midterm Annihilation Comes Down to One Factor",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2072561",
-          "author": "Lance T. Izumi",
-          "description": "Seeking equal outcomes rather than equal opportunity is no way to build a strong education system.",
-          "link": "https://www.nationalreview.com/2026/11/the-equity-epidemic-is-hurting-americas-students/",
-          "publishedOn": "2026-11-07T11:30:09.000Z",
-          "wordCount": null,
-          "title": "The Equity Epidemic Is Hurting America’s Students",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2072800",
-          "author": "Will Swaim",
-          "description": "Xavier Becerra has built no institutions, advanced no distinctive governing philosophy, and left little bearing his signature. He’s California’s next governor.",
-          "link": "https://www.nationalreview.com/2026/11/the-man-in-the-empty-gray-suit/",
-          "publishedOn": "2026-11-07T11:30:09.000Z",
-          "wordCount": null,
-          "title": "The Man in the Empty Gray Suit",
-          "imageUrl": null
         }
       ]
     },
@@ -2031,6 +2071,46 @@
       "feedUrl": "https://sspai.com/feed",
       "siteUrl": "https://sspai.com",
       "articles": [
+        {
+          "id": "https://sspai.com/post/120157",
+          "author": "少数派编辑部",
+          "description": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+          "link": "https://sspai.com/post/120157",
+          "publishedOn": "2026-12-07T10:13:44.000Z",
+          "wordCount": 714,
+          "title": "派评 | 近期值得关注的 App",
+          "imageUrl": "https://rssfile.sspai.com/2026/11/2/article/6bc5dfcd-471f-641e-71fa-3bd897e5f158.jpeg?imageMogr2/auto-orient/format/webp/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120120",
+          "author": "gh445",
+          "description": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。查看全文",
+          "link": "https://sspai.com/post/120120",
+          "publishedOn": "2026-12-07T07:00:15.000Z",
+          "wordCount": 295,
+          "title": "工作多年后，还有必要再读一个硕士吗？",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/7/article/d723590c-54be-224a-9ea7-8c4efa91b501.png?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/103701",
+          "author": "章萧醇",
+          "description": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。查看全文",
+          "link": "https://sspai.com/post/103701",
+          "publishedOn": "2026-12-07T02:32:45.000Z",
+          "wordCount": 317,
+          "title": "LaunchOS：原生的启动台，给念旧的你",
+          "imageUrl": "https://rssfile.sspai.com/2025/11/10/8dd1a65f1e2b2d37e9575779d35cf032.jpg?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120108",
+          "author": "少数派编辑部",
+          "description": "特斯拉 FSD 在中国落地\n黄仁勋在美国国会受到严厉质询\n税务总局明确个人折价出售闲置物品无需缴纳个税\n美国国家安全局考虑限制 AI 密码学研究\n因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书\n《咬文嚼字》发布 2026 年十大流行语\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
+          "link": "https://sspai.com/post/120108",
+          "publishedOn": "2026-12-06T23:28:19.000Z",
+          "wordCount": 570,
+          "title": "派早报：特斯拉 FSD 在中国落地",
+          "imageUrl": "https://rssfile.sspai.com/12/7/2026/article/270891da-ddb7-ebb6-4fa5-b29a478f3034.png?imageMogr2/auto-orient/format/webp/ignore-error/1"
+        },
         {
           "id": "https://sspai.com/post/119330",
           "author": "Morax",
@@ -2980,26 +3060,6 @@
           "wordCount": 384,
           "title": "派早报：特斯拉将停产 Cybertruck",
           "imageUrl": "https://rssfile.sspai.com/11/9/2026/article/426b99a1-400b-d2af-0207-6fbb0087a3ce.png?imageMogr2/auto-orient/format/webp/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118114",
-          "author": "CG艺术实验室",
-          "description": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-          "link": "https://sspai.com/post/118114",
-          "publishedOn": "2026-11-08T03:18:54.000Z",
-          "wordCount": 395,
-          "title": "苹果产品那些不够颠覆，却值得被学习的细节",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/01/431f34e869a633a9bc00639e4187fed4.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/116750",
-          "author": "星光都死了",
-          "description": "我只想回应自己的感受，自己的记忆，只是因为那时候我满腔少年心气，对一切都充满好奇，对未来充满憧憬。查看全文",
-          "link": "https://sspai.com/post/116750",
-          "publishedOn": "2026-11-07T09:05:06.000Z",
-          "wordCount": 445,
-          "title": "一个 05 后的个人数码编年史",
-          "imageUrl": ""
         }
       ]
     },
@@ -4225,132 +4285,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://pic.yupoo.com/fotomag/d5e6879803/9e85be59.jpg"
-        },
-        {
-          "id": "idaily-261305",
-          "author": "美国 · 纽约",
-          "description": "美国纽约洛克菲勒中心，工人们竖起一棵高约23米、重约11吨的圣诞树。11月7日，洛克菲勒中心举行一年一度的圣诞树竖立活动，本年度圣诞树是一棵树龄约75年的挪威云杉，砍伐地点为纽约州的西埃德米斯顿。这棵圣诞树将装饰约5万只 LED 彩灯，顶部安装一颗重达408公斤的水晶伯利恒之星，预计12月2日举行点亮仪式。美国劳工统计局数据显示10月非农就业人数增加16.5万人，远超市场预期的6.5万人，失业率回落0.1个百分点至4.1%。摄影师：Sarah Yenesel",
-          "link": "https://m.idai.ly/se/c309n8",
-          "publishedOn": "2026-11-08T07:59:00.000Z",
-          "wordCount": 250,
-          "title": "洛克菲勒2026圣诞树竖立 - November 8, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/80ba3a0d26/ca7627f0.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/80ba3a0d26/ca7627f0.jpg"
-        },
-        {
-          "id": "idaily-261304",
-          "author": "法国 · 巴黎",
-          "description": "法国年轻人在巴黎共和国广场示威现场演奏乐器。11月7日，法国连续第4个周末爆发全国抗议活动，超过14.6万人走上街头抗议生活成本上涨。法国内政部当天共部署约7万名警察和宪兵维护治安，至少360名抗议者在与警方冲突中被捕。法国工会、学生和教师团体宣布将于11月10日发起新一轮罢课罢工。法国国家统计局公布数据显示2026年第三季度 GDP 环比下降-0.1%，连续第3个季度录得负增长，预计将无法达到全年增长0.4%的目标。摄影师：Firas Abdullah",
-          "link": "https://m.idai.ly/se/4fee70",
-          "publishedOn": "2026-11-08T07:57:00.000Z",
-          "wordCount": 250,
-          "title": "法国连续第4个周末示威抗议 - November 8, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/c84e4ba0a7/ede327e5.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/c84e4ba0a7/ede327e5.jpg"
-        },
-        {
-          "id": "idaily-261303",
-          "author": "埃及 · 吉萨",
-          "description": "埃及吉萨金字塔景区举办第6届「永恒即现在」（Forever Is Now）国际艺术展，一组中国艺术家蒋琼耳创作的装置作品正在展出。11月4日，第6届「永恒即现在」国际艺术展在吉萨金字塔景区开幕，本届共展出来自埃及、中国、英国、法国、土耳其的8位当代艺术家的作品，通过当代艺术与古埃及金字塔的跨时空对话，探讨古代知识体系对现代人类社会的影响，展期持续至11月28日。摄影师：Mohamed Hossam",
-          "link": "https://m.idai.ly/se/5aeoOQ",
-          "publishedOn": "2026-11-08T07:55:00.000Z",
-          "wordCount": 250,
-          "title": "埃及金字塔当代艺术展 - November 8, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/63c9f84bc1/a893ca56.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/63c9f84bc1/a893ca56.jpg"
-        },
-        {
-          "id": "idaily-261301",
-          "author": "美国 · 亚特兰大",
-          "description": "美国亚特兰大动物园，旅美大熊猫「福双」首次与公众见面。11月6日，旅美雄性大熊猫「平平」和雌性大熊猫「福双」结束约40天检疫隔离及环境适应期后正式与美国公众见面。这对大熊猫年龄均为6岁，目前正值青年期，它们将在亚特兰大动物园旅居10年。亚特兰大动物园已投入600万美元对大熊猫馆进行改造升级，包括扩建室内活动空间、增设攀爬设施、重新设计水池景观等。摄影师：Chen Mengtong",
-          "link": "https://m.idai.ly/se/0d3325",
-          "publishedOn": "2026-11-08T07:53:00.000Z",
-          "wordCount": 250,
-          "title": "旅美大熊猫正式亮相 - November 8, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/0dd37d4340/20f09c3b.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/0dd37d4340/20f09c3b.jpg"
-        },
-        {
-          "id": "idaily-261272",
-          "author": "英国 · 伦敦",
-          "description": "伦敦市民从英格兰银行总部大楼前经过。11月5日，英国央行时隔3年首次宣布加息，基准利率从3.75%上调25个基点至4%。英国央行在决议声明中指出，全球能源价格受中东冲突影响而持续上升，英国9月CPI增幅达到3.5%，预计2027年中期将升至5%左右，因此有必要收紧货币政策以抑制通胀。英国央行货币政策委员会本次投票共有8人支持加息25个基点，1人支持加息50个基点。摄影师：Andy Rain",
-          "link": "https://m.idai.ly/se/ae4233",
-          "publishedOn": "2026-11-07T06:59:00.000Z",
-          "wordCount": 274,
-          "title": "英国央行三年来首次加息 - November 7, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/0254eb5af8/c3357798.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/0254eb5af8/c3357798.jpg"
-        },
-        {
-          "id": "idaily-261271",
-          "author": "美国 · 华盛顿",
-          "description": "美国总统 Donald Trump 在白宫椭圆形办公室的办公桌上摆放一只绣着「否决权」（VETO）标语的红色棒球帽，华盛顿特区。11月5日，美国总统 Trump 签署行政令宣布将白宫椭圆形办公室和内阁会议室划定为「国家纪念地」（National Monument），规定未经国会批准不得进行重新设计或重大改建。Trump 在本届任期内已对白宫进行多项改造，包括在椭圆形办公室墙面上挂满肖像画和《独立宣言》复印件，并增添金色装饰等。摄影师：Andrew Harnik",
-          "link": "https://m.idai.ly/se/31e0ET",
-          "publishedOn": "2026-11-07T05:58:00.000Z",
-          "wordCount": 274,
-          "title": "特朗普签署椭圆办公室保护行政令 - November 7, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/0bcfc09595/342fd63e.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/0bcfc09595/342fd63e.jpg"
-        },
-        {
-          "id": "idaily-261270",
-          "author": "中国 · 北京",
-          "description": "中国国家主席习近平与加蓬总统 Brice Oligui Nguema 出席双边文件签署仪式，北京。11月3日，加蓬总统 Nguema 应邀对中国进行为期5天国事访问，两国元首就中加关系、中非关系以及共同关心的国际和地区问题深入交换意见，宣布将中加关系提升为「新时代中加命运共同体」，并见证签署落实全球安全倡议、零关税、产供链、中文教育等领域多项合作文件。中国是加蓬最大贸易伙伴及主要投资来源国，2025年双边贸易额为39.4亿美元，同比增长8.3%。摄影师：Maxim Shemetov",
-          "link": "https://m.idai.ly/se/71513c",
-          "publishedOn": "2026-11-07T04:57:00.000Z",
-          "wordCount": 274,
-          "title": "加蓬总统访问中国 - November 7, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/5281c9b1db/50a9a0d8.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/5281c9b1db/50a9a0d8.jpg"
-        },
-        {
-          "id": "idaily-261269",
-          "author": "日本 · 东京",
-          "description": "日本众议院表决通过食品消费税减税法案，东京。11月6日，日本众议院以执政党多数赞成通过下调食品消费税的法案，主要内容包括从2027年4月起将食品和饮料的消费税率从8%大幅下调至1%，同时按照收入水平发放总额6000亿日元的补贴。日本国会所有在野党均投下反对票，前首相石破茂等4名自民党议员提前退席抵制投票。该法案仍需提交参议院审议，如果获得通过，日本政府未来2年将减少10万亿日元（约合630亿美元）税收收入。摄影师：Kaname Yoneyama",
-          "link": "https://m.idai.ly/se/946mN2",
-          "publishedOn": "2026-11-07T04:55:00.000Z",
-          "wordCount": 274,
-          "title": "日本众议院通过食品消费减税法案 - November 7, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/6c4461224e/c963d2a4.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/6c4461224e/c963d2a4.jpg"
-        },
-        {
-          "id": "idaily-261268",
-          "author": "秘鲁 · 利马",
-          "description": "秘鲁国家林业与野生动物管理局（SERFOR）工作人员展示一只海关查获的走私捕鸟蛛（Tarantulas），利马。11月5日，秘鲁国家林业与野生动物管理局宣布在利马豪尔赫·查韦斯国际机场查获超过3000只遭非法走私的捕鸟蛛，包含卵囊、幼蛛和成蛛等不同发育阶段的个体，估计涉案总额超过150万欧元。秘鲁海关在2名德国籍和1名波兰籍嫌犯的行李箱里查获这批被藏匿的捕鸟蛛，目前嫌犯已被警方拘留并面临刑事起诉。摄影师：SERFOR",
-          "link": "https://m.idai.ly/se/9beeU6",
-          "publishedOn": "2026-11-07T04:53:00.000Z",
-          "wordCount": 274,
-          "title": "秘鲁查获走私捕鸟蛛 - November 7, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/e4f339ea59/97a5aac7.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/e4f339ea59/97a5aac7.jpg"
         }
       ]
     },
@@ -4359,6 +4293,86 @@
       "feedUrl": "https://plink.anyfeeder.com/nytimes/dual",
       "siteUrl": "http://nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/business/20261207/alice-huang-husband-nvidia/dual",
+          "author": null,
+          "description": "黄瑞黎, 孟建国, XINYUN WU2026年12月7日\nIt was one of China’s largest financial scams.\n这是中国规模最大的金融骗局之一。\nShanghai Phicomm sold wireless routers with an irresistible offer. Buy one for $60, download a finance app and get a full rebate. Through the app, customers were sold bogus investments. A million people lost nearly $2 billion.\n上海斐讯以极具诱惑力的优惠条件销售无线路由器：只需399元购买一台，下载一款理财手机应用即可获得全额返现。通过这款应用，公司向客户兜售虚假投资产品。多达100万人损失了近125亿元。\nBy the summer of 2018, hundreds of angry investors had gathered outside Phicomm’s Shanghai headquarters. They were ushered into a meeting room and introduced to a man whom local officials had put in charge of the company: Kang Wei.\n2018年夏天，数百名愤怒的投资者聚集在斐讯上海总部外。他们被领进一间会议室，见到了当地官员派来接管公司的人：康伟。\nMr. Kang listened, but said nothing. Phicomm’s founder would be sentenced to life in prison for …",
+          "link": "https://cn.nytimes.com/business/20261207/alice-huang-husband-nvidia/dual",
+          "publishedOn": "2026-12-07T06:36:05.000Z",
+          "wordCount": 2294,
+          "title": "起底黄乐丈夫康伟：游走金融灰色地带的幕后推手",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-videoLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261207/ai-china-computer-security/dual",
+          "author": null,
+          "description": "DUSTIN VOLZ, JULIAN E. BARNES, GLENN THRUSH2026年12月7日据美国官员、西方安全公司和法庭文件称，至少在过去15年里，北京的情报机构投入了大量资源，入侵美国政府敏感网络，以窃取国家安全机密等诸多方面的信息。 Hector Retamal/Agence France-Presse — Getty Images\nHackers tied to China are most likely responsible for several recent intrusions into government computer systems, including sensitive networks used by the C.I.A. and the F.B.I., in cyberattacks using an advanced artificial intelligence hacking tool, according to U.S. officials.\n美国官员称，与中国有关联的黑客很可能是近期多起政府计算机系统入侵事件的幕后黑手，其中包括中央情报局和联邦调查局使用的敏感网络，这些网络攻击动用了一种先进的人工智能黑客工具。\nThe breaches, in the view of many officials and cybersecurity experts, are a harbinger of a rapidly escalating threat environment: A.I. is turbocharging cyberattack capabilities by low-level cybercriminals and intelligence agencies alike and rearranging lo…",
+          "link": "https://cn.nytimes.com/usa/20261207/ai-china-computer-security/dual",
+          "publishedOn": "2026-12-07T05:36:03.000Z",
+          "wordCount": 1550,
+          "title": "官员称中国借助AI技术攻击多个美国机构",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-china-cyber-kvzh/04dc-china-cyber-kvzh-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/china/20261207/china-tested-space-based-weapon/dual",
+          "author": null,
+          "description": "JULIAN E. BARNES, WILLIAM J. BROAD, ZEYI YANG2026年12月7日中国使用一种天基武器拦截了一枚从地面发射的导弹。 Kevin Frayer/Getty Images\nChina used a space-based weapon to intercept a missile launched from the surface, in what was Beijing’s first use of such a munition, a top U.S. military officer said on Saturday.\n一名美国高级军官周六表示，中国使用一种天基武器拦截了一枚从地面发射的导弹，这是北京首次使用此类武器。\nThe test was a powerful signal of the dawning of a new era of space warfare. The United States has long dominated space with its own satellites, offering the military a significant advantage over its rivals. President Trump has acknowledged that the U.S. military has done its own testing on space weaponry.\n此次试验是一个强有力的信号，标志着太空战新时代的到来。长期以来，美国凭借自己的卫星主导着太空，为美军提供了超越竞争对手的显著优势。特朗普总统曾承认，美军也进行过自己的太空武器试验。\nBut the Chinese test, though masked and unacknowledged by Beijin…",
+          "link": "https://cn.nytimes.com/china/20261207/china-tested-space-based-weapon/dual",
+          "publishedOn": "2026-12-07T05:36:03.000Z",
+          "wordCount": 1010,
+          "title": "美军高官称中国测试天基武器",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261207/brooklyn-subway-attack-what-we-know/dual",
+          "author": null,
+          "description": "JIN YU YOUNG2026年12月7日示威者声援42岁的餐馆员工梁杰财（英文名杰基）。据警方称，他在地铁遇袭后于周五去世。 Ryan Murphy/Getty Images\nLiang Jiecai, 42, a Brooklyn resident and Chinese immigrant, died on Friday after being attacked by three youths on a subway train the night before Thanksgiving, according to the police.\n警方称，42岁的布鲁克林居民、中国移民梁杰财（音）于周五去世。感恩节前夜，他在地铁遭到三名青少年袭击。\nHe had been on life support after a 12-year-old boy and a 17-year-old boy repeatedly punched and kicked him in the head while he was on his way home from work, according to two law enforcement officials with knowledge of the matter. A 15-year-old girl was charged with gang assault.\n两名知情执法官员表示，他在下班回家途中被一名12岁男孩和一名17岁男孩反复拳打脚踢头部，此后一直依靠生命维持系统维持。一名15岁女孩被控团伙袭击罪。\nMr. Liang had worked at a Cantonese restaurant for the last two years to send money home to his 11-year-old son a…",
+          "link": "https://cn.nytimes.com/usa/20261207/brooklyn-subway-attack-what-we-know/dual",
+          "publishedOn": "2026-12-07T03:36:03.000Z",
+          "wordCount": 1001,
+          "title": "华裔厨师在纽约地铁被殴打致死：目前我们所知的",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/06/multimedia/06xp-subway-wwk-01-fpct/06xp-subway-wwk-01-fpct-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/china/20261207/sympathy-china-huang-congress/dual",
+          "author": null,
+          "description": "郭莉莉2026年12月7日周四，黄仁勋在国会山参议院银行委员会听证会上作证后。 Haiyun Jiang/The New York Times\nThe grilling of the Nvidia C.E.O. Jensen Huang by members of Congress this week earned him sympathy and concern in China, with some commentators saying it was evidence of extreme U.S. hostility toward their country and anyone of Chinese heritage.\n英伟达首席执行官黄仁勋在国会接受议员们的严厉质询，这为他在中国赢得了同情与关切，一些评论人士表示，这证明了美国对中国以及任何华裔人士抱有极端敌意。\nMr. Huang, an American citizen who was born in Taiwan and raised in the United States, is popular in China not just because he has lobbied against U.S. restrictions on exports of advanced artificial intelligence to the country. On visits to China, he has been known to frequent street food stalls and pose for selfies with fans, and he has occasionally delivered remarks in Mandarin. His affair with a woman…",
+          "link": "https://cn.nytimes.com/china/20261207/sympathy-china-huang-congress/dual",
+          "publishedOn": "2026-12-07T02:36:04.000Z",
+          "wordCount": 686,
+          "title": "中国人如何如何看待黄仁勋遭严厉质询：同情与关切",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261207/ratcliffe-cia-alice-huang-chinese-intelligence/dual",
+          "author": null,
+          "description": "JULIAN E. BARNES, MAGGIE HABERMAN2026年12月7日\nJohn Ratcliffe, the C.I.A. director, broadly confirmed the ties between Chinese intelligence and the Chinese businesswoman who is suspected of stealing secrets from Nvidia, saying it was helpful that the issue came to light while the U.S. had a lead in the race for ever-better artificial intelligence models.\n中央情报局局长约翰·拉特克利夫大致证实了中国情报部门与涉嫌窃取英伟达机密的中国女商人之间的联系，并表示，美国在研发日益先进的人工智能模型的竞赛中仍保持领先之际，这一问题得以曝光是有益的。\n“I am glad this is getting attention and we are having this conversation now, as opposed to a year from now,” he said on Saturday at the Reagan National Defense Forum in California, where he was interviewed by Bret Baier, the Fox News host.\n“我很高兴这件事正在引起关注，而且我们现在就在进行这场讨论，而不是在一年之后，”他周六在加利福尼亚州举行的里根国防论坛上接受福克斯新闻主持人布雷特·拜尔采访时说。\nIt was the first time Mr. Rat…",
+          "link": "https://cn.nytimes.com/usa/20261207/ratcliffe-cia-alice-huang-chinese-intelligence/dual",
+          "publishedOn": "2026-12-07T02:36:04.000Z",
+          "wordCount": 824,
+          "title": "CIA局长大致证实黄乐与中国情报部门的联系",
+          "imageUrl": "https://static01.nyt.com/images/2026/05/14/multimedia/05dc-spy-chip/14dc-cia-cuba-tgzb-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/china/20261207/nvidia-congress-communist-party-china/dual",
+          "author": null,
+          "description": "郭莉莉, PEI-LIN WU2026年12月7日在中国领导人习近平执政期间，通过了两部要求中国公民配合情报部门工作人员工作的法律。 Greg Baker/Agence France-Presse — Getty Images\nWhen the Nvidia C.E.O. Jensen Huang was being grilled last week over his relationship with a woman believed to be a Chinese intelligence asset, one congressman asked a pointed question: Did he not realize that Chinese nationals are required by law to “report any information that the Chinese Communist Party asks of them?”\n上周，当英伟达首席执行官黄仁勋因与一名被怀疑是中国情报线人的女性有染而接受国会质询时，一位国会议员提出了一个尖锐的问题：他难道没有意识到，根据法律规定，中国公民必须“向中国共产党报告其要求提供的任何信息”吗？\n“Basically they are in violation of national security laws if they do not do that,” Representative John Moolenaar, Republican of Michigan, said by way of explaining his question. Mr. Huang said that he did “not recall\" being aware of that.\n“基本上，如果他们不这样做，就违反了…",
+          "link": "https://cn.nytimes.com/china/20261207/nvidia-congress-communist-party-china/dual",
+          "publishedOn": "2026-12-07T02:36:04.000Z",
+          "wordCount": 971,
+          "title": "中国公民必须向共产党报告一切吗？",
+          "imageUrl": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261207/jensen-huang-china-blind-spot/dual",
+          "author": null,
+          "description": "DAVID E. SANGER2026年12月7日\nTo break one of the many tense moments in his brutal session in front of a Senate committee on Thursday, Jensen Huang, the embattled chief executive of Nvidia, described new security measures at the company. He marveled that five years ago, he never could have imagined that he would need to create an internal intelligence unit.\n周四，身陷风波的英伟达首席执行官黄仁勋在参议院一个委员会的听证会上遭到严厉质询。为了缓和一度十分紧张的气氛，他谈起了公司采取的新安全措施。他不无感慨地说，五年前，他怎么也想不到自己有朝一日竟需要在公司内部设立一个情报部门。\nIt is “clear to me now that Nvidia is an important company,” he said. “We are clearly a company that is involved in geopolitics today.”\n“现在我清楚地认识到，英伟达是一家重要的公司，”他说。“显然，我们如今已经是一家卷入地缘政治的公司。”\nTo many on the front lines of two decades of battles with China’s intelligence services, its military and their armies of hackers, Mr. Huang’s s…",
+          "link": "https://cn.nytimes.com/usa/20261207/jensen-huang-china-blind-spot/dual",
+          "publishedOn": "2026-12-07T01:06:03.000Z",
+          "wordCount": 1340,
+          "title": "黄仁勋对中美科技战的“无知”是天真还是故意视而不见",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-HUANG-ASSESS-pgzf/04dc-HUANG-ASSESS-pgzf-videoLarge.jpg"
+        },
         {
           "id": "https://cn.nytimes.com/opinion/20261204/jensen-huang-nvidia-testimony-hearing/dual",
           "author": null,
@@ -5687,6 +5701,36 @@
       "siteUrl": "http://weixin.sogou.com/weixin?type=1&s_from=input&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A",
       "articles": [
         {
+          "id": "9c67c7890a11e34326e8a6228817e0b3",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E6%97%A5%E6%9C%AC%E4%BC%A0%E7%BB%9F%E7%99%BD%E9%A2%86%E5%B7%A5%E4%BD%9C%E6%AD%A3%E5%9C%A8%E6%B6%88%E5%A4%B1%EF%BC%9F",
+          "publishedOn": "2026-12-07T02:30:00.000Z",
+          "wordCount": 1,
+          "title": "日本传统白领工作正在消失？",
+          "imageUrl": null
+        },
+        {
+          "id": "a55b806c6a24adfe1d8a92226157907a",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E8%8D%80%E5%AD%A6%E7%9A%84%E2%80%9C%E9%9A%90%E8%BA%AB%E6%9C%AF%E2%80%9D%EF%BC%9A%E9%81%93%E5%BE%B7%E6%95%99%E5%8C%96%E8%83%8C%E5%90%8E%E7%9A%84%E6%9D%83%E5%8A%9B%E9%80%BB%E8%BE%91",
+          "publishedOn": "2026-12-07T02:30:00.000Z",
+          "wordCount": 1,
+          "title": "荀学的“隐身术”：道德教化背后的权力逻辑",
+          "imageUrl": null
+        },
+        {
+          "id": "0bf70343f3c193c2b7ef0ddc8291ffee",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E5%A5%B9%E4%B8%8D%E6%98%AF%E2%80%9C%E5%A4%A7%E5%A5%B3%E4%B8%BB%E2%80%9D%EF%BC%8C%E5%8F%AA%E6%98%AF%E5%90%8D%E5%AD%97%E8%A2%AB%E9%81%97%E5%BF%98%E4%BA%86%E4%B8%89%E5%8D%83%E5%B9%B4%20%7C%20%E6%AE%B7%E5%95%86%E5%A6%87%E5%A5%BD%E5%A2%93%E5%8F%91%E7%8E%B0%E4%BA%94%E5%8D%81%E5%91%A8%E5%B9%B4",
+          "publishedOn": "2026-12-07T02:30:00.000Z",
+          "wordCount": 1,
+          "title": "她不是“大女主”，只是名字被遗忘了三千年 | 殷商妇好墓发现五十周年",
+          "imageUrl": null
+        },
+        {
           "id": "028694df0c0f13b05a8fcb439fcde68d",
           "author": null,
           "description": "",
@@ -6594,36 +6638,6 @@
           "publishedOn": "2026-11-09T02:51:00.000Z",
           "wordCount": 262,
           "title": "齐泽克《自由是种没治的病》：在数字时代的绝症中开辟出一条生路",
-          "imageUrl": null
-        },
-        {
-          "id": "c596419c7baeed2aa0227242c8673825",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E6%9C%89%E4%B8%80%E7%A7%8D%E5%A5%BD%E5%9B%BE%E7%94%BB%E4%B9%A6%EF%BC%8C%E8%AE%A9%E6%88%90%E5%B9%B4%E4%BA%BA%E8%AF%BB%E5%87%BA%E5%A4%8D%E6%9D%82%E5%86%B5%E5%91%B3%EF%BD%9C%E6%89%93%E6%8D%9E%E7%AB%A5%E4%B9%A6%E9%81%97%E7%8F%A0",
-          "publishedOn": "2026-11-08T02:58:00.000Z",
-          "wordCount": 298,
-          "title": "有一种好图画书，让成年人读出复杂况味｜打捞童书遗珠",
-          "imageUrl": null
-        },
-        {
-          "id": "e1ce0083fc3dc7cdead3a001f6e89835",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E7%90%86%E6%80%A7%E7%9A%84%E9%97%AA%E5%85%89%E6%9D%A5%E8%87%AA%E5%AF%B9%E7%90%86%E6%80%A7%E7%9A%84%E6%80%80%E7%96%91%20%7C%20%E5%A4%A7%E5%8D%AB%C2%B7%E4%BC%91%E8%B0%9F%E9%80%9D%E4%B8%96250%E5%91%A8%E5%B9%B4",
-          "publishedOn": "2026-11-08T02:58:00.000Z",
-          "wordCount": 317,
-          "title": "理性的闪光来自对理性的怀疑 | 大卫·休谟逝世250周年",
-          "imageUrl": null
-        },
-        {
-          "id": "332f0f1c04574776a4a111fb751a7082",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E4%BC%91%E8%B0%9F%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%AD%A6%EF%BC%9A%E4%B8%80%E9%A1%B9%E5%85%B3%E4%B9%8E%E7%BE%8E%E5%BE%B7%E4%B8%8E%E4%BA%BA%E6%80%A7%E7%9A%84%E7%A7%91%E5%AD%A6",
-          "publishedOn": "2026-11-08T02:58:00.000Z",
-          "wordCount": 302,
-          "title": "休谟的经济学：一项关乎美德与人性的科学",
           "imageUrl": null
         }
       ]
