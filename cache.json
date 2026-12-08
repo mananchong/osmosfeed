@@ -34,16 +34,6 @@
           "wordCount": 6358,
           "title": "R Weekly 2026-W47 Friction Worth Keeping, Balloon Accidents, Semantic Segmentation",
           "imageUrl": "https://rweekly.org/public/facebook.png"
-        },
-        {
-          "id": "https://rweekly.org/2026-W46.html",
-          "author": null,
-          "description": "Hello and welcome to this new issue!\nHow to have (my) content shared by R Weekly?\nThis week’s release was curated by Jonathan Carroll, with help from the R Weekly team members and contributors.\nHighlight\nmizu: thread-speed parallel R and Python over shared memory\nBring your own agent to Positron with the Positron MCP\nModelling cell-type proportions in repeated-measures designs with sccomp: a TMA case study\nInsights\nInteractive, reproducible figures inside teal\nSAS to R: Why R, and Where Your Migration Budget Should Go\nAgents in Production: Build Your First AI Agent in R with {ellmer}\nR Consortium Awards Second Round of 2026 Technical Grants\nPostal codes and tessellations\nBring your own agent to Positron with the Positron MCP\nposit::glimpse() Newsletter – November 2026\nWhat’s New in R: Nove…",
-          "link": "https://rweekly.org/2026-W46.html",
-          "publishedOn": "2026-11-09T00:00:00.000Z",
-          "wordCount": 6319,
-          "title": "R Weekly 2026-W46 Mizu, MCP, Modelling",
-          "imageUrl": "https://rweekly.org/public/facebook.png"
         }
       ]
     },
@@ -64,6 +54,46 @@
       "feedUrl": "https://www.nationalreview.com/feed/",
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
+        {
+          "id": "https://www.nationalreview.com/?p=77f9ced9-87ea-43d5-872a-04862dc7b3d6",
+          "author": "The Editors",
+          "description": "A simple lesson from the tragic subway murder of Jie Cai Liang.",
+          "link": "https://www.nationalreview.com/article/new-york-needs-to-keep-repeat-offenders-behind-bars",
+          "publishedOn": "2026-12-08T18:47:28.000Z",
+          "wordCount": null,
+          "title": "New York Needs to Keep Repeat Offenders Behind Bars",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=15930c86-99e8-481f-abcc-57b0f543180f",
+          "author": "Caroline Downey",
+          "description": "The left is reaching for far-fetched explanations to account for the barbaric act of individuals.",
+          "link": "https://www.nationalreview.com/article/society-is-not-to-blame-for-jacky-liang-s-death",
+          "publishedOn": "2026-12-08T17:16:39.000Z",
+          "wordCount": null,
+          "title": "‘Society’ Is Not to Blame for Jacky Liang’s Death",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=7d263b4b-609e-4957-8f34-cbb815d4bd6c",
+          "author": "Deirdre Nansen McCloskey",
+          "description": "‘Add institutions and stir’ is not, by itself, a recipe for success.",
+          "link": "https://www.nationalreview.com/article/the-trouble-with-a-politics-without-good-people",
+          "publishedOn": "2026-12-08T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The Trouble with a Politics Without Good People",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=5060cd9f-bcef-402f-8e22-6e3f2d3e4d67",
+          "author": "John Fund",
+          "description": "Over the years, the former ‘angry centrist’ has had to retreat on many of his views to make himself palatable to the woke progressives of his party.",
+          "link": "https://www.nationalreview.com/article/the-metamorphosis-of-chuck-schumer",
+          "publishedOn": "2026-12-08T00:51:55.000Z",
+          "wordCount": null,
+          "title": "The Metamorphosis of Chuck Schumer",
+          "imageUrl": null
+        },
         {
           "id": "https://www.nationalreview.com/?p=20079c3a-cf37-4799-bf6a-bae5365bf40b",
           "author": "Noah Rothman",
@@ -2013,56 +2043,6 @@
           "wordCount": null,
           "title": "The Last Internationalists",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2073612",
-          "author": "Becket Adams",
-          "description": "There is nothing these markets can tell us that the polls did not already say.",
-          "link": "https://www.nationalreview.com/2026/11/newsrooms-made-a-dumb-bet-on-gambling-partnerships/",
-          "publishedOn": "2026-11-08T11:30:54.000Z",
-          "wordCount": null,
-          "title": "Newsrooms Made a Dumb Bet on Gambling Partnerships",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2073944",
-          "author": "Jianli Yang",
-          "description": "Carelessly calling political opponents communists or fascists sows confusion and hurts democracy.",
-          "link": "https://www.nationalreview.com/2026/11/were-using-ideological-labels-all-wrong/",
-          "publishedOn": "2026-11-08T11:30:49.000Z",
-          "wordCount": null,
-          "title": "We’re Using Ideological Labels All Wrong",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2073460",
-          "author": "James Lileks",
-          "description": "We defeated fascism — time for Musk to stand trial! Or something like that.",
-          "link": "https://www.nationalreview.com/2026/11/its-all-elons-fault/",
-          "publishedOn": "2026-11-08T11:30:31.000Z",
-          "wordCount": null,
-          "title": "It’s All Elon’s Fault",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2071077",
-          "author": "Chelsea Follett",
-          "description": "Despite the prevailing narrative, things have never been better for aging adults.",
-          "link": "https://www.nationalreview.com/2026/11/its-a-golden-age-for-the-golden-years/",
-          "publishedOn": "2026-11-08T11:30:14.000Z",
-          "wordCount": null,
-          "title": "It’s a Golden Age for the Golden Years",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2074016",
-          "author": "Chris Sharp and Caleb Jacobs",
-          "description": "Homelessness programs should be judged not just by how many people they serve, but on outcomes.",
-          "link": "https://www.nationalreview.com/2026/11/big-homeless-grows-richer-while-americas-homelessness-problem-worsens/",
-          "publishedOn": "2026-11-08T11:30:11.000Z",
-          "wordCount": null,
-          "title": "‘Big Homeless’ Grows Richer While America’s Homelessness Problem Worsens",
-          "imageUrl": null
         }
       ]
     },
@@ -2071,6 +2051,46 @@
       "feedUrl": "https://sspai.com/feed",
       "siteUrl": "https://sspai.com",
       "articles": [
+        {
+          "id": "https://sspai.com/post/120201",
+          "author": "Matrix机器人",
+          "description": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+          "link": "https://sspai.com/post/120201",
+          "publishedOn": "2026-12-08T09:00:00.000Z",
+          "wordCount": 1082,
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "imageUrl": "https://rssfile.sspai.com/2026/6/30/article/831096df-1239-9d40-8cb1-c42319e8f9f3.png?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120162",
+          "author": "SIMON_",
+          "description": "完美的商品并不存在。查看全文",
+          "link": "https://sspai.com/post/120162",
+          "publishedOn": "2026-12-08T07:21:28.000Z",
+          "wordCount": 557,
+          "title": "我的 2026 年度好物",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/07/8c413b5eace4503e1f6c0967782903a5.png?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120065",
+          "author": "胡拉图说",
+          "description": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "link": "https://sspai.com/post/120065",
+          "publishedOn": "2026-12-08T03:09:47.000Z",
+          "wordCount": 675,
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/05/7000133a5750e4e6c57edf9549dc08e5.jpg?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120177",
+          "author": "少数派编辑部",
+          "description": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
+          "link": "https://sspai.com/post/120177",
+          "publishedOn": "2026-12-08T00:15:21.000Z",
+          "wordCount": 418,
+          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/8/article/4c5d725e-b505-856f-7d64-ac4ed502c86e.png?imageMogr2/auto-orient/ignore-error/1"
+        },
         {
           "id": "https://sspai.com/post/120157",
           "author": "少数派编辑部",
@@ -3020,46 +3040,6 @@
           "wordCount": 1204,
           "title": "双十一 | 少数派会员、正版软件、付费栏目限时优惠",
           "imageUrl": "https://rssfile.sspai.com/11/8/2026/article/e6fbebdf-451c-fc9e-dc0a-a66f8e45fce9.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118227",
-          "author": "一只兔子先生",
-          "description": "本文是少数派联合Sonos发起的SonosPlay众测活动（第二期）「最佳体验官」奖项获奖文章，奖品为免费保留送测的SonosAceUltra。除本文外，本期获得优秀体验官的作者及文章是：mivans ...查看全文",
-          "link": "https://sspai.com/post/118227",
-          "publishedOn": "2026-11-09T07:40:22.000Z",
-          "wordCount": 462,
-          "title": "一家人的客厅，和一个人的深夜 — Sonos Beam Ultra 与 Ace Ultra 体验",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/02/6f0a39490d913e87dcf5981d0d5177e0.JPG?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118029",
-          "author": "时光旅行者",
-          "description": "2026 年 11 月 9 日是第 35 个全国消防日。我们来学点消防知识。查看全文",
-          "link": "https://sspai.com/post/118029",
-          "publishedOn": "2026-11-09T07:02:44.000Z",
-          "wordCount": 251,
-          "title": "天花板上的白色盒子，是怎样保护我们的安全的？",
-          "imageUrl": "https://rssfile.sspai.com/2026/10/31/94b13a0dd5b73fbdcd8e514540b89161.jpeg?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118612",
-          "author": "水獭Store",
-          "description": "从墨水屏到手机壳，从磁吸信息屏到CD播放器，这些看似平常的数码产品，经过一些新的设计和尝试，也能带来不太一样的使用体验。今年双十一，各大平台的促销活动陆续开始，不过满减、凑单等规则可能还是有些繁琐。所 ...查看全文",
-          "link": "https://sspai.com/post/118612",
-          "publishedOn": "2026-11-09T03:00:00.000Z",
-          "wordCount": 441,
-          "title": "双十一好物精选：Sonos Play 85 折送充电套装，CD 机加赠透明面盖",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/06/b0e118eb4cdc777726b7e338a073f497.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118805",
-          "author": "少数派编辑部",
-          "description": "特斯拉将停产 Cybertruck\n深圳在 APEC 前夕整顿非法市场\n美国数据中心股持续遭抛售，大量建设项目被取消\n京津冀三地消协组织敦促航司、平台规范机票退改签\nFBI 警告冰柜网络安全攻击风险\n广电总局部署开展新一轮微短剧专项治理工作\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
-          "link": "https://sspai.com/post/118805",
-          "publishedOn": "2026-11-08T22:41:56.000Z",
-          "wordCount": 384,
-          "title": "派早报：特斯拉将停产 Cybertruck",
-          "imageUrl": "https://rssfile.sspai.com/11/9/2026/article/426b99a1-400b-d2af-0207-6fbb0087a3ce.png?imageMogr2/auto-orient/format/webp/ignore-error/1"
         }
       ]
     },
@@ -4271,20 +4251,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://pic.yupoo.com/fotomag/4ecb3d616a/0b199176.jpg"
-        },
-        {
-          "id": "idaily-261306",
-          "author": "地球",
-          "description": "欧空局公布一张「MTG-I2」气象卫星拍摄的地球照片。11月6日，欧空局发布欧洲第三代气象卫星系统第2颗成像卫星「MTG-I2」传回的首批图像。这颗新卫星搭载「闪电成像仪」和「柔性组合成像仪」，能够每2.5分钟对欧洲和北非地区天气进行一次完整扫描，主要用于长期气候监测和极端天气预警，设计使用寿命为8.5年。该卫星目前仍处于校准调试阶段，预计2027年第2季度正式投入使用。摄影师：ESA",
-          "link": "https://m.idai.ly/se/30eR2I",
-          "publishedOn": "2026-11-08T08:59:00.000Z",
-          "wordCount": 252,
-          "title": "欧洲 MTG-I2 气象卫星拍摄地球 - November 8, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/d5e6879803/9e85be59.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/d5e6879803/9e85be59.jpg"
         }
       ]
     },
@@ -4293,6 +4259,76 @@
       "feedUrl": "https://plink.anyfeeder.com/nytimes/dual",
       "siteUrl": "http://nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/usa/20261208/subway-attack-chef-brooklyn-murder-charge/dual",
+          "author": null,
+          "description": "MILES G. COHEN, NATE SCHWEBER2026年12月8日周六的一场游行中，许多亚裔美国人抗议梁杰财的遇害。 Ryan Murphy/Getty Images\nA 17-year-old and a 13-year-old were charged with second-degree murder on Monday in the killing of Liang Jiecai, whose death has led to demands for improved safety on the New York City subway.\n周一，两名年龄分别为17岁和13岁的少年因梁杰财（音）遇害案被控二级谋杀罪。梁杰财的遇害引发了人们对改善纽约市地铁安全的呼吁。\nThe 17-year-old boy was indicted in State Supreme Court while the younger boy was charged in family court. They are accused of fatally beating Mr. Liang on Nov. 25 on a subway platform in Brooklyn, a spokesman for the Brooklyn district attorney’s office said. They have not been named by officials because they are minors.\n17岁少年在州最高法院被起诉，年龄较小的男孩则在家庭法院被起诉。布鲁克林地区检察官办公室的一名发言人表示，他们被控于11月25日在布鲁克林的一个地铁站台上将梁杰财殴打致死。由于他们是未成年人，官方未公布其姓名。\nA 15-year-old girl has a…",
+          "link": "https://cn.nytimes.com/usa/20261208/subway-attack-chef-brooklyn-murder-charge/dual",
+          "publishedOn": "2026-12-08T06:36:03.000Z",
+          "wordCount": 1053,
+          "title": "华裔厨师被殴致死案：亚裔要求伸张正义，凶手被控谋杀",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/07/multimedia/07met-subway-killing-qzwb/07met-subway-killing-qzwb-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/technology/20261208/taiwan-tsmc-ai-chips-arizona-trump/dual",
+          "author": null,
+          "description": "DON CLARK2026年12月8日2025年，英伟达首席执行官黄仁勋在台积电位于菲尼克斯的生产基地发表讲话后，为台积电员工签名。 Loren Elliott for The New York Times\nIn October 2025, Nvidia’s chief executive, Jensen Huang, flew to Phoenix to visit a manufacturing site owned by his company’s most important partner, Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips.\n2025年10月，英伟达首席执行官黄仁勋飞往菲尼克斯，参观该公司最重要的合作伙伴、全球领先的先进芯片制造商台积电的一处生产基地。\nWith hundreds of TSMC employees looking on, Mr. Huang ceremonially signed a black disk, which was the size of a dinner plate and held more than 60 Nvidia artificial intelligence chips.\n在数百名台积电员工的注视下，黄仁勋郑重地在一块餐盘大小的黑色圆片上签名，这块圆片上有60多颗英伟达人工智能芯片。\nThe silicon wafer was the first concrete proof that TSMC could build Nvidia’s flagship Blackwell chip at its Arizona complex, a milestone in a long…",
+          "link": "https://cn.nytimes.com/technology/20261208/taiwan-tsmc-ai-chips-arizona-trump/dual",
+          "publishedOn": "2026-12-08T05:36:23.000Z",
+          "wordCount": 1529,
+          "title": "芯片之争日益激烈，特朗普参观台积电菲尼克斯工厂",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/science/20261208/china-asteroid-sample-tianwen/dual",
+          "author": null,
+          "description": "ROBIN GEORGE ANDREWS2026年12月8日 China National Space Administration\nChina quietly announced on Saturday that it had made spaceflight history. The Tianwen-2 spacecraft scooped up pristine shards of an asteroid for eventual return to Earth, making China the third nation ever to do so, after Japan and the United States.\n中国周六低调宣布了一项载入航天史的成就。天问二号探测器采集了一颗小行星的原始碎片，以供最终带回地球，使中国成为继日本和美国之后有史以来第三个做到这一点的国家。\nAsteroids are relics from the chaotic early days of the solar system and rocky projectiles that can occasionally strike Earth. By gathering grains directly from the source, scientists can better understand how planets are pieced together and work out ways to defend our world from lethal impacts.\n小行星是太阳系早期混沌时期的遗迹，也是偶尔可能撞击地球的岩石抛射体。通过直接从源头收集颗粒，科学家可以更好地理解行星是如何拼合而成的，并研究出保护我们的世界免受致命撞击的方法。\nAfter launching …",
+          "link": "https://cn.nytimes.com/science/20261208/china-asteroid-sample-tianwen/dual",
+          "publishedOn": "2026-12-08T05:06:03.000Z",
+          "wordCount": 1080,
+          "title": "天问二号探测器首次成功进行小行星采样",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/07/07SCI-CHINA-SAMPLE-39198-cover/07SCI-CHINA-SAMPLE-39198-cover-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/technology/20261208/tim-teter-nvidia-lawyer-testimony/dual",
+          "author": null,
+          "description": "DAVID McCABE, TRIPP MICKLE, EMMY MARTIN, KALLEY HUANG2026年12月8日英伟达总法律顾问蒂姆·泰特上周抵达国会山。 Alex Kent/The New York Times\nNvidia’s top lawyer told lawmakers in a closed-door session last week that he was reconsidering the decisions his boss, Jensen Huang, made in light of an affair Mr. Huang had with a woman linked to Chinese intelligence.\n英伟达首席律师上周在闭门会议上告诉议员们，鉴于黄仁勋与一名与中国情报机构有关联的女性有婚外情，他正在重新考虑老板黄仁勋所做的一些决定。\nSpeaking with members of the House Foreign Affairs Committee and the Select Committee on China, Tim Teter, Nvidia’s general counsel, frequently contradicted what Mr. Huang told the lawmakers a day earlier, according to a 183-page transcript of Mr. Teter’s meeting that was released on Monday. He also, for the first time, explained why Nvidia has never appeared overly concerned about export contro…",
+          "link": "https://cn.nytimes.com/technology/20261208/tim-teter-nvidia-lawyer-testimony/dual",
+          "publishedOn": "2026-12-08T05:06:03.000Z",
+          "wordCount": 1614,
+          "title": "英伟达首席律师证词多次与黄仁勋矛盾",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/business/20261208/nvidia-chips-wall-street-china-southeast-asia/dual",
+          "author": null,
+          "description": "AARON KROLIK, DANIEL WOOD, ADAM SATARIANO, ANA SWANSON, 孟建国2026年12月8日 \nFor years, the United States has blocked sales of powerful artificial intelligence chips to China, hoping to slow the country’s development of cutting-edge A.I.\n多年来，美国一直阻止向中国出售强大的人工智能芯片，希望借此减缓中国发展尖端人工智能的步伐。\nBut in trying to hamper Beijing, the restrictions transformed parts of Southeast Asia into a giant computing hub for China’s biggest tech firms, including ones with ties to the military. The hub, unburdened by the same U.S. export controls that block chips from entering China, has been backed by billions of dollars from American investors eager to cash in on the boom.\n然而，这些旨在遏制北京的限制措施却把东南亚部分地区变成了中国各大科技巨头的庞大算力中心，其中一些企业与中国军方存在关联。这里不受美国阻止芯片进入中国的出口管制措施的限制，而美国投资者为了从热潮中获利，向这里投入了数十亿美元。\nAt least 29 out of 85 large-scale data…",
+          "link": "https://cn.nytimes.com/business/20261208/nvidia-chips-wall-street-china-southeast-asia/dual",
+          "publishedOn": "2026-12-08T03:06:03.000Z",
+          "wordCount": 2052,
+          "title": "英伟达芯片与华尔街资金：东南亚成为中国AI“灰色枢纽”",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/07/multimedia/c08nvidia-loophole-01/c08nvidia-loophole-articleLarge.png"
+        },
+        {
+          "id": "https://cn.nytimes.com/business/20261208/jensen-huang-nvidia-taxes/dual",
+          "author": null,
+          "description": "JESSE DRUCKER2026年12月8日黄仁勋与妻子洛丽。尽管过去25年里，经通胀调整后美国最富有的0.1%人群的财富增至原来的三倍，但由于黄仁勋所使用的这类手段，遗产税收入却有所下降。 Carolyn Kaster/Associated Press\nJensen Huang was facing a billionaire’s dilemma.\n黄仁勋陷入了一种亿万富翁困境。\nIt was early 2025, and his wealth had skyrocketed past $100 billion as Nvidia, the chip maker he founded and led, became the engine of the artificial intelligence boom. His soaring fortune, and the scrutiny that came with it, was making his tax strategy harder to pull off: The New York Times had recently reported that he was on pace to avoid paying roughly $8 billion in gift and estate taxes, one of the biggest such dodges in U.S. history.\n那是2025年初，随着他创立并领导的芯片制造商英伟达成为人工智能热潮的引擎，他的财富飙升突破了1000亿美元。他暴涨的身家以及随之而来的审视让他的避税策略更难实施：《纽约时报》此前不久报道称，他有望规避约80亿美元的赠与税和遗产税——这是美国历史上最大规模的此类避税行为之一。\nHe turned to a differen…",
+          "link": "https://cn.nytimes.com/business/20261208/jensen-huang-nvidia-taxes/dual",
+          "publishedOn": "2026-12-08T02:36:03.000Z",
+          "wordCount": 1052,
+          "title": "随着财富飙升，黄仁勋避税手段也更为隐秘",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261208/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality/dual",
+          "author": null,
+          "description": "PETER BAKER2026年12月8日周五，特朗普总统离开白宫，前往安德鲁斯联合基地。 Alex Kent/The New York Times\nFor years, President Trump has blown past one furor after another with the help of a compliant party and the short attention span of the political-media culture. But his move-along-nothing-to-see-here approach to controversy has unraveled in the face of a sex-and-spying scandal that has emboldened even allies to defy their president.\n这些年来，特朗普总统凭借一个唯命是从的政党，以及政治媒体文化中人们注意力不集中的特点，接连挺过一场又一场风波。但他那种“散了吧，没什么可看”的应对争议方式在一桩性丑闻加间谍丑闻面前失灵了——这桩丑闻甚至让他的盟友们也胆敢违抗总统。\nMr. Trump misjudged the politics of the Nvidia case so utterly that it has left him isolated, even as he is already struggling to find his way in a post-midterm Washington where power is shifting and both parties are starting to look beyond him. If he thought he could simp…",
+          "link": "https://cn.nytimes.com/usa/20261208/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality/dual",
+          "publishedOn": "2026-12-08T01:06:03.000Z",
+          "wordCount": 1687,
+          "title": "特朗普误判黄仁勋事件政治形势，在华盛顿陷入孤立",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-trump-assess-vltw/06dc-trump-assess-vltw-articleLarge.jpg"
+        },
         {
           "id": "https://cn.nytimes.com/business/20261207/alice-huang-husband-nvidia/dual",
           "author": null,
@@ -5632,66 +5668,6 @@
           "wordCount": 1106,
           "title": "北京否认与黄仁勋有亲密关系的女性为中国间谍",
           "imageUrl": "https://static01.nyt.com/images/2026/11/09/multimedia/09biz-china-huang-jvhc/09biz-china-huang-jvhc-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/asia-pacific/20261109/thailand-kfc-curse-doctors/dual",
-          "author": null,
-          "description": "MAX KIM2026年11月9日在曼谷哇集拉医院工作的外科医生塔纳·坦提南开展了一项研究，测试一项与肯德基有关的流行医学迷信。 Lauren DeCicca for The New York Times\nThanat Tantinam, a colorectal surgeon in Thailand, knows a lot of things from his medical training, like the ins and outs of the human digestive system, or bowel cancer rates. But also: Never eat Kentucky Fried Chicken at work.\n泰国结直肠外科医生塔纳·坦提南从他的医学训练中了解到了许多事情，比如人体消化系统的细节，或是肠癌的发病率。但除此以外，还有一条准则：绝对不要在上班时吃肯德基。\nSince he was a medical student, around a decade ago, the American fast food franchise has been the subject of an odd superstition among Thai doctors, many of whom believe that eating its chicken at work will lead to intolerably busy shifts.\n大约十年前，他还是医学生的时候，这家美国快餐连锁就已经是泰国医生群体中一个离奇迷信的主题。他们中的许多人深信，在工作时吃肯德基会导致班次极其繁忙，令人难以忍受。\n“It’s a serious superstition in some hospitals,” said Dr. Thanat, 3…",
-          "link": "https://cn.nytimes.com/asia-pacific/20261109/thailand-kfc-curse-doctors/dual",
-          "publishedOn": "2026-11-09T06:36:02.000Z",
-          "wordCount": 1369,
-          "title": "为什么泰国医生“害怕”肯德基",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/04/multimedia/04int-thailand-kfc-01-zbgh/04int-thailand-kfc-01-zbgh-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261109/nvidia-chips-chinese-firms/dual",
-          "author": null,
-          "description": "ANA SWANSON, KALLEY HUANG, KEITH BRADSHER2026年11月9日北京的一处高科技企业工业园区。新矩阵公司将该建筑列为其地址，但园区公司名录中并未收录该企业。 The New York Times\nIn a recently built industrial park on the northwest fringe of Beijing, the listed address of a company called New Matrix stands empty, a hollow gray shell with wires dangling from the ceiling where lights should be.\n在北京西北郊一个最近建成的工业园区里，一家名为新矩阵的公司登记地址空无一人，那是一个空荡荡的灰色房间，天花板上本该装灯的地方垂着电线。\nEarlier this year, the Trump administration approved this Chinese firm to assemble Nvidia’s advanced chips into the computers that create artificial intelligence. President Trump allowed the sale of the chips, called the H200, to China late last year. But before they could be sold, the Commerce Department was required to review the companies involved for national security risks.\n今年早些时候，特朗普政府批准这家…",
-          "link": "https://cn.nytimes.com/business/20261109/nvidia-chips-chinese-firms/dual",
-          "publishedOn": "2026-11-09T06:06:02.000Z",
-          "wordCount": 1635,
-          "title": "英伟达先进芯片流向中国“空壳”公司",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/07/multimedia/07dc-china-chips-01-fjhg/07dc-china-chips-01-fjhg-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261109/chinese-spy-agency-nvidia-jensen-huang/dual",
-          "author": null,
-          "description": "JULIAN E. BARNES, TRIPP MICKLE, 孟建国, MAGGIE HABERMAN2026年11月9日英伟达首席执行官黄仁勋是特朗普总统颇具影响力的盟友，也是全球围绕人工智能主导地位的激烈竞争中的关键人物。 Manuel Orbegozo for The New York Times\nA memo that circulated among top policymakers in the Trump administration last spring cited intelligence that a Chinese businesswoman who had a close relationship with Nvidia’s chief executive was a spy for China’s Ministry of State Security, according to people briefed on the intelligence.\n据听取过相关情报简报的人士透露，今年春天，一份在特朗普政府高级决策官员之间传阅的备忘录援引情报称，一名与英伟达首席执行官关系密切的中国女商人是中国国家安全部的间谍。\nThe businesswoman, Alice Huang, was recruited to collect intelligence on Jensen Huang, Nvidia’s chief executive, as part of a drive by Beijing’s top spy agency to learn more about American A.I. chips and potentially influence the company to push for its most advanced chi…",
-          "link": "https://cn.nytimes.com/usa/20261109/chinese-spy-agency-nvidia-jensen-huang/dual",
-          "publishedOn": "2026-11-09T05:06:02.000Z",
-          "wordCount": 1694,
-          "title": "接近黄仁勋的女间谍由中国国安部招募",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/06/multimedia/06dc-Spy-Chip-qtkm/06dc-Spy-Chip-qtkm-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261109/rubio-nvidia-ceo-chinese-spy/dual",
-          "author": null,
-          "description": "MAGGIE HABERMAN, JONATHAN SWAN, JULIAN E. BARNES, TRIPP MICKLE2026年11月9日今年春天，一份备忘录在特朗普政府高层官员中传阅，警告称英伟达首席执行官黄仁勋与一名中国间谍关系密切。 Lisi Niesner/Reuters\nSecretary of State Marco Rubio oversaw the drafting of the highly classified memo this past spring warning top Trump administration officials that Nvidia’s chief executive, Jensen Huang, was in a close relationship with a Chinese spy, multiple people briefed on the matter said.\n多位听取了相关简报的人士表示，今年春天，国务卿马尔科·鲁比奥监督起草了一份高度机密的备忘录，向特朗普政府高层发出警告，指出英伟达首席执行官黄仁勋与一名中国间谍关系密切。\nThe document was based on classified intelligence from electronic surveillance of Alice Huang, a Chinese citizen who was a senior executive at a Singapore-based company that was buying Nvidia’s advanced artificial intelligence chips and being investigated for illegally smuggling them into Ch…",
-          "link": "https://cn.nytimes.com/usa/20261109/rubio-nvidia-ceo-chinese-spy/dual",
-          "publishedOn": "2026-11-09T03:06:02.000Z",
-          "wordCount": 1067,
-          "title": "鲁比奥曾对黄仁勋与中国间谍的关系提出警告",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/08/multimedia/08dc-spy-chip-lkzp/08dc-spy-chip-lkzp-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/technology/20261109/nvidia-investigation-jensen-huang-china/dual",
-          "author": null,
-          "description": "TRIPP MICKLE, MAGGIE HABERMAN, JONATHAN SWAN, JULIAN E. BARNES, ANA SWANSON2026年11月9日英伟达首席执行官黄仁勋是人工智能革命中最有影响力的人物之一，也是特朗普总统颇具影响力的盟友。 Demetrius Freeman for The New York Times\nNvidia said on Sunday that it was opening an investigation into Jensen Huang, its chief executive and co-founder, after he acknowledged to the company’s board that he had been intimate with a business executive who U.S. intelligence determined was a Chinese spy.\n英伟达周日表示，已对公司首席执行官兼联合创始人黄仁勋展开调查。此前，黄仁勋向公司董事会承认，他曾与一名企业高管发生亲密关系，而美国情报部门认定，该女子是中国间谍。\nMr. Huang’s relationship with the woman, who goes by Alice Huang, became a U.S. government concern after surveillance revealed that she was feeding information directly to Beijing. The revelation raised troubling possibilities because Mr. Huang is one of the most powerful figures i…",
-          "link": "https://cn.nytimes.com/technology/20261109/nvidia-investigation-jensen-huang-china/dual",
-          "publishedOn": "2026-11-09T02:36:02.000Z",
-          "wordCount": 1641,
-          "title": "黄仁勋与中国间谍发生婚外情，英伟达展开调查",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/08/multimedia/08biz-jensen-bqpz/08biz-jensen-bqpz-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/world/20261109/china-trump-putin-xi-summit/dual",
-          "author": null,
-          "description": "DAVID PIERSON, BERRY WANG2026年11月9日今年9月，中国领导人习近平与美国总统特朗普在华盛顿的美国国家档案馆。 Haiyun Jiang/The New York Times\nIn early 1945, the leaders of the United States, the Soviet Union and Britain met in the Crimean city of Yalta and struck a secret deal promising Moscow special rights in China in return for joining the war against Japan.\n1945年初，美国、苏联和英国领导人在克里米亚城市雅尔塔举行会晤，达成了一项秘密协议：作为苏联加入对日作战的交换条件，美英同意给予莫斯科在中国的特殊权益。\nBut China was not at the table.\n但中国没有参与谈判。\n“It is a historical lesson of great-power politics that China will never forget,” said Xin Qiang, a U.S.-China expert at Fudan University in Shanghai. “It was all done behind China’s back and at the expense of Chinese interests.”\n“这是中国永远不会忘记的大国政治历史教训，”上海复旦大学研究中美关系的专家信强说。“这一切都是背着中国进行的，牺牲的是中国的利益。” \nMore than eight decades later, Beijing is weighing whethe…",
-          "link": "https://cn.nytimes.com/world/20261109/china-trump-putin-xi-summit/dual",
-          "publishedOn": "2026-11-09T01:06:02.000Z",
-          "wordCount": 1399,
-          "title": "美、中、俄三国首脑在深圳会晤？习近平的雄心与顾虑",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/06/multimedia/06int-china-trilateral-01-tcfb/06int-china-trilateral-01-tcfb-articleLarge.jpg"
         }
       ]
     },
@@ -5700,6 +5676,36 @@
       "feedUrl": "https://plink.anyfeeder.com/weixin/ibookreview",
       "siteUrl": "http://weixin.sogou.com/weixin?type=1&s_from=input&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A",
       "articles": [
+        {
+          "id": "2ac0477670346d07dd3b798c8613dca2",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E5%82%A8%E7%A7%80%E5%AE%AB%E5%92%8C%E6%85%88%E7%A6%A7%E7%9A%84%E6%97%A5%E5%B8%B8%E7%94%9F%E6%B4%BB%E4%B8%A8%E4%BA%AC%E5%8D%8E%E7%89%A9%E8%AF%AD",
+          "publishedOn": "2026-12-08T01:48:00.000Z",
+          "wordCount": 1,
+          "title": "储秀宫和慈禧的日常生活丨京华物语",
+          "imageUrl": null
+        },
+        {
+          "id": "0c342c520ece455c08b4907e7671ec20",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E5%8D%A1%E5%A4%AB%E5%8D%A1%EF%BC%9A%E2%80%9C%E6%9C%89%E4%B8%80%E4%B8%AA%E7%9B%AE%E6%A0%87%EF%BC%8C%E5%8D%B4%E6%97%A0%E9%81%93%E8%B7%AF%EF%BC%8C%E6%88%91%E4%BB%AC%E7%A7%B0%E4%B9%8B%E4%B8%BA%E2%80%98%E9%81%93%E8%B7%AF%E2%80%99%E7%9A%84%E6%98%AF%E7%8A%B9%E8%B1%AB%E2%80%9D",
+          "publishedOn": "2026-12-08T01:48:00.000Z",
+          "wordCount": 1,
+          "title": "卡夫卡：“有一个目标，却无道路，我们称之为‘道路’的是犹豫”",
+          "imageUrl": null
+        },
+        {
+          "id": "e19fc5967dba5d1dc657090170200b3f",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E7%A5%96%E5%B3%B0%EF%BC%9A%E6%B4%BB%E7%9D%80%E6%B4%BB%E7%9D%80%EF%BC%8C%E5%B0%B1%E5%AF%B9%E4%BA%86",
+          "publishedOn": "2026-12-08T01:48:00.000Z",
+          "wordCount": 1,
+          "title": "祖峰：活着活着，就对了",
+          "imageUrl": null
+        },
         {
           "id": "9c67c7890a11e34326e8a6228817e0b3",
           "author": null,
@@ -6608,36 +6614,6 @@
           "publishedOn": "2026-11-10T01:55:00.000Z",
           "wordCount": 262,
           "title": "《夜奔：客栈里的武林》：鱼坚强和小狗“宝爷”",
-          "imageUrl": null
-        },
-        {
-          "id": "625f6116b6be795dae42f72f1b8f62b7",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E2%80%9C%E8%A7%A3%E9%9B%87%E2%80%9D%E5%B0%8F%E9%BC%A0%EF%BC%9A%E4%BA%BA%E7%B1%BB%E5%AD%A6%E8%80%85%E8%B5%B0%E8%BF%9B%E8%82%A0%E9%81%93%E5%AE%9E%E9%AA%8C%E5%AE%A4",
-          "publishedOn": "2026-11-09T02:51:00.000Z",
-          "wordCount": 294,
-          "title": "“解雇”小鼠：人类学者走进肠道实验室",
-          "imageUrl": null
-        },
-        {
-          "id": "e2269b34d765a14c8e08f7bfddd2589b",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E4%BC%91%E8%B0%9F%E4%B8%8E%E6%96%AF%E5%AF%86%EF%BC%9A%E4%B8%80%E5%AF%B9%E7%9B%B8%E7%88%B1%E7%9B%B8%E6%9D%80%E7%9A%84%E6%8C%9A%E5%8F%8B%EF%BC%8C%E5%A6%82%E4%BD%95%E5%AD%95%E8%82%B2%E4%BA%86%E7%8E%B0%E4%BB%A3%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%90%86%E8%AE%BA%E7%9A%84%E4%B8%A4%E6%9E%81%EF%BC%9F",
-          "publishedOn": "2026-11-09T02:51:00.000Z",
-          "wordCount": 301,
-          "title": "休谟与斯密：一对相爱相杀的挚友，如何孕育了现代经济学理论的两极？",
-          "imageUrl": null
-        },
-        {
-          "id": "75275e209e8201dcfe1daa28f9a1355f",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E9%BD%90%E6%B3%BD%E5%85%8B%E3%80%8A%E8%87%AA%E7%94%B1%E6%98%AF%E7%A7%8D%E6%B2%A1%E6%B2%BB%E7%9A%84%E7%97%85%E3%80%8B%EF%BC%9A%E5%9C%A8%E6%95%B0%E5%AD%97%E6%97%B6%E4%BB%A3%E7%9A%84%E7%BB%9D%E7%97%87%E4%B8%AD%E5%BC%80%E8%BE%9F%E5%87%BA%E4%B8%80%E6%9D%A1%E7%94%9F%E8%B7%AF",
-          "publishedOn": "2026-11-09T02:51:00.000Z",
-          "wordCount": 262,
-          "title": "齐泽克《自由是种没治的病》：在数字时代的绝症中开辟出一条生路",
           "imageUrl": null
         }
       ]
