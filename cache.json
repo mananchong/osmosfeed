@@ -55,6 +55,106 @@
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
         {
+          "id": "https://www.nationalreview.com/?p=84cf443a-56f6-4d84-9f47-cc8ad5bacab5",
+          "author": "The Editors",
+          "description": "Benjamin Netanyahu is out of power, but it would be silly to write him off for good.",
+          "link": "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel",
+          "publishedOn": "2026-12-11T00:08:32.000Z",
+          "wordCount": null,
+          "title": "Gadi Eisenkot’s Fragile Government in Israel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=aa988bc6-6f22-4c44-9d5a-c7f3a6ca21a0",
+          "author": "Inez Feltscher Stepman",
+          "description": "A professional activism organization for the left loses its clout.",
+          "link": "https://www.nationalreview.com/article/trump-breaks-the-aba-monopoly-over-law-schools",
+          "publishedOn": "2026-12-10T19:45:29.000Z",
+          "wordCount": null,
+          "title": "Trump Breaks the ABA Monopoly over Law Schools",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=0a35015a-4611-4ac4-a782-5f388a5dd0cd",
+          "author": "Abigail Anthony",
+          "description": "Free speech and open inquiry are not alive and well on campus.",
+          "link": "https://www.nationalreview.com/article/the-battle-of-oriel-college-my-harrowing-experience-at-a-nathan-cofnas-lecture",
+          "publishedOn": "2026-12-10T19:20:17.000Z",
+          "wordCount": null,
+          "title": "The Battle of Oriel College: My Harrowing Experience at a Nathan Cofnas Lecture",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=e770b53a-19d8-47c4-955d-b0953990b1ed",
+          "author": "Daniel Foster",
+          "description": "Trump and his allies feel compelled to support Huang for a variety of reasons but must also show they’re taking the China threat seriously.",
+          "link": "https://www.nationalreview.com/article/beyond-occam-s-razor-why-the-trump-administration-is-backing-jensen-huang",
+          "publishedOn": "2026-12-10T17:03:34.000Z",
+          "wordCount": null,
+          "title": "Beyond Occam’s Razor: Why the Trump Administration Is Backing Jensen Huang",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=4f3c530d-db48-4e05-8517-0e99355a51a1",
+          "author": "Amity Shlaes",
+          "description": "The lessons of rent control, from Berlin to Ed Koch.",
+          "link": "https://www.nationalreview.com/article/not-free",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Not Free",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=b99cbf63-39ff-4f23-afe0-70a030f87fa4",
+          "author": "Christian Schneider",
+          "description": "The proposals that progressives are waving around will only make life more expensive.",
+          "link": "https://www.nationalreview.com/article/democrats-affordability-agenda-hold-on-to-your-wallet",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Democrats’ Affordability Agenda: Hold on to Your Wallet",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=6a39ed51-0157-41e2-8855-aaacdb4f2b62",
+          "author": "The Editors",
+          "description": "The New York City mayor predicted that National Review would fight his ‘tax the rich’ scheme. For once, he was correct.",
+          "link": "https://www.nationalreview.com/article/this-is-the-editorial-zohran-mamdani-warned-you-about",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": null,
+          "title": "This Is the Editorial Zohran Mamdani Warned You About",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=bbb7aa66-b54b-4c16-a374-56a35edac697",
+          "author": "Brian T. Allen",
+          "description": "A visit to the city of my birth finds good memories and Yale behaving badly, but what’s new about that?",
+          "link": "https://www.nationalreview.com/article/art-theater-pizza-and-massive-resistance",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Art, Theater, Pizza, and Massive Resistance",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=6d1f1e06-1164-4d9b-8195-2ba43a58f20c",
+          "author": "Christine Rosen",
+          "description": "How the ubiquity of AI slop harms our politics and public.",
+          "link": "https://www.nationalreview.com/article/slopaganda-the-word-for-our-times",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": null,
+          "title": "‘Slopaganda,’ the Word for Our Times",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=83ea3f87-5095-4efc-94fc-a9309a1cd46c",
+          "author": "Eric Patterson",
+          "description": "Despite a supposed commitment to racial equality, the left has a long history of violence toward Jews.",
+          "link": "https://www.nationalreview.com/article/communism-has-always-been-antisemitic",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Communism Has Always Been Antisemitic",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.nationalreview.com/?p=35649c6a-23ba-463f-9f77-4b342d1875bf",
           "author": "Charles C. W. Cooke",
           "description": "It is the result of comprehensible judgments about the man that have been built up over years.",
@@ -1773,186 +1873,6 @@
           "wordCount": null,
           "title": "The Logic-less Crusade That Just Killed a Data Center",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=a4a5f223-a7af-44fd-a47e-6b604a9cc348",
-          "author": "The Editors",
-          "description": "The efforts that the Chinese appear to be making to get hold of a U.S. product make the case for not selling it to them.",
-          "link": "https://www.nationalreview.com/article/the-nvidia-scandal-is-a-warning-shot",
-          "publishedOn": "2026-11-11T09:00:00.000Z",
-          "wordCount": null,
-          "title": "The Nvidia Scandal Is a Warning Shot",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=8b49a46a-0f29-481e-b77b-ac4cc4622b55",
-          "author": "Michael Brendan Dougherty",
-          "description": "And we’ll all be poorer for it.",
-          "link": "https://www.nationalreview.com/article/ai-will-dehumanize-the-job-hunt",
-          "publishedOn": "2026-11-11T09:00:00.000Z",
-          "wordCount": null,
-          "title": "AI Will Dehumanize the Job Hunt",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=452abea8-abc1-4c29-ae96-c3c6feac93e8",
-          "author": "Armond White",
-          "description": "Queen at Sea resists political cliché.",
-          "link": "https://www.nationalreview.com/article/binoche-triumphs-over-feminism",
-          "publishedOn": "2026-11-11T09:00:00.000Z",
-          "wordCount": null,
-          "title": "Binoche Triumphs over Feminism",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=dcd80487-f624-4157-a381-6116494a5698",
-          "author": "Elliott Abrams",
-          "description": "Opposition to Israel now has a toehold in both parties.",
-          "link": "https://www.nationalreview.com/article/where-does-the-u-s-israel-relationship-go-from-here",
-          "publishedOn": "2026-11-11T09:00:00.000Z",
-          "wordCount": null,
-          "title": "Where Does the U.S.-Israel Relationship Go from Here?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2e1de142-00e4-4289-8a01-787f24525724",
-          "author": "Daniel Foster",
-          "description": "It would be a mistake to think the electorate’s political disposition in former GOP bastions has turned blue.",
-          "link": "https://www.nationalreview.com/article/the-rise-of-the-ros-states",
-          "publishedOn": "2026-11-11T09:00:00.000Z",
-          "wordCount": null,
-          "title": "The Rise of the Rosé States",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075776",
-          "author": "John R. Puri",
-          "description": "Fiscal conservatives’ aim should be the same as for other taxes: broaden the base, reduce the rate.",
-          "link": "https://www.nationalreview.com/articles/not-all-property-tax-cuts-are-created-equal",
-          "publishedOn": "2026-11-10T22:11:33.000Z",
-          "wordCount": null,
-          "title": "Not All Property Tax Cuts Are Created Equal",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075775",
-          "author": "Rich Lowry",
-          "description": "Being in a different place on a hugely important policy question is particularly treacherous for the VP.",
-          "link": "https://www.nationalreview.com/articles/a-trump-vance-fissure",
-          "publishedOn": "2026-11-10T21:46:40.000Z",
-          "wordCount": null,
-          "title": "A Trump-Vance Fissure",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075775",
-          "author": "Rich Lowry",
-          "description": "Being in a different place on a hugely important policy question is particularly treacherous for the VP.",
-          "link": "https://www.nationalreview.com/2026/11/a-trump-vance-fissure/",
-          "publishedOn": "2026-11-10T21:46:40.000Z",
-          "wordCount": null,
-          "title": "A Trump-Vance Fissure",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075562",
-          "author": "Abigail Anthony",
-          "description": "Nobody could have seen this coming, except all the conservatives who said it would happen.",
-          "link": "https://www.nationalreview.com/articles/california-city-approves-protections-for-polyamorous-arrangements",
-          "publishedOn": "2026-11-10T16:12:09.000Z",
-          "wordCount": null,
-          "title": "California City Approves Protections for Polyamorous Arrangements",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075562",
-          "author": "Abigail Anthony",
-          "description": "Nobody could have seen this coming, except all the conservatives who said it would happen.",
-          "link": "https://www.nationalreview.com/2026/11/california-city-approves-protections-for-polyamorous-arrangements/",
-          "publishedOn": "2026-11-10T16:12:09.000Z",
-          "wordCount": null,
-          "title": "California City Approves Protections for Polyamorous Arrangements",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075534",
-          "author": "Amity Shlaes",
-          "description": "A new book recounts how Roosevelt pinned the Depression on a banker-turned-Treasury secretary to hasten the age of big government.",
-          "link": "https://www.nationalreview.com/articles/the-scapegoat",
-          "publishedOn": "2026-11-10T15:14:51.000Z",
-          "wordCount": null,
-          "title": "The Scapegoat",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075534",
-          "author": "Amity Shlaes",
-          "description": "A new book recounts how Roosevelt pinned the Depression on a banker-turned-Treasury secretary to hasten the age of big government.",
-          "link": "https://www.nationalreview.com/2026/11/the-scapegoat/",
-          "publishedOn": "2026-11-10T15:14:51.000Z",
-          "wordCount": null,
-          "title": "The Scapegoat",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075454",
-          "author": "The Editors",
-          "description": "It’s hard to see how there’d be any deal in the offing with Democrats.",
-          "link": "https://www.nationalreview.com/articles/trumps-amnesty-talk",
-          "publishedOn": "2026-11-10T13:31:29.000Z",
-          "wordCount": null,
-          "title": "Trump’s Amnesty Talk",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075454",
-          "author": "The Editors",
-          "description": "It’s hard to see how there’d be any deal in the offing with Democrats.",
-          "link": "https://www.nationalreview.com/2026/11/trumps-amnesty-talk/",
-          "publishedOn": "2026-11-10T13:31:29.000Z",
-          "wordCount": null,
-          "title": "Trump’s Amnesty Talk",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075161",
-          "author": "John Gustavsson",
-          "description": "Rearmament isn’t just for the battlefield — civil defense matters, too.",
-          "link": "https://www.nationalreview.com/articles/why-russia-is-targeting-european-freezers",
-          "publishedOn": "2026-11-10T11:30:12.000Z",
-          "wordCount": null,
-          "title": "Why Russia Is Targeting European Freezers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075161",
-          "author": "John Gustavsson",
-          "description": "Rearmament isn’t just for the battlefield — civil defense matters, too.",
-          "link": "https://www.nationalreview.com/2026/11/why-russia-is-targeting-european-freezers/",
-          "publishedOn": "2026-11-10T11:30:12.000Z",
-          "wordCount": null,
-          "title": "Why Russia Is Targeting European Freezers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075140",
-          "author": "Mackenzie Eaglen and Daniel Flesch",
-          "description": "We must combine American and allied innovation and manufacturing to take on the threats we share.",
-          "link": "https://www.nationalreview.com/articles/america-needs-an-arsenal-of-democracies",
-          "publishedOn": "2026-11-10T11:30:00.000Z",
-          "wordCount": null,
-          "title": "America Needs an Arsenal of Democracies",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2075140",
-          "author": "Mackenzie Eaglen and Daniel Flesch",
-          "description": "We must combine American and allied innovation and manufacturing to take on the threats we share.",
-          "link": "https://www.nationalreview.com/2026/11/america-needs-an-arsenal-of-democracies/",
-          "publishedOn": "2026-11-10T11:30:00.000Z",
-          "wordCount": null,
-          "title": "America Needs an Arsenal of Democracies",
-          "imageUrl": null
         }
       ]
     },
@@ -1961,6 +1881,36 @@
       "feedUrl": "https://sspai.com/feed",
       "siteUrl": "https://sspai.com",
       "articles": [
+        {
+          "id": "https://sspai.com/post/117393",
+          "author": "Leshao",
+          "description": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
+          "link": "https://sspai.com/post/117393",
+          "publishedOn": "2026-12-10T06:10:09.000Z",
+          "wordCount": 485,
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "imageUrl": "https://rssfile.sspai.com/2026/10/25/25ca8ea59bc324d7ff6fa5085905af81.jfif?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/93614",
+          "author": "烟酸Niacin",
+          "description": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文",
+          "link": "https://sspai.com/post/93614",
+          "publishedOn": "2026-12-10T03:32:51.000Z",
+          "wordCount": 380,
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "imageUrl": "https://rssfile.sspai.com/2024/11/06/cc115ca5ff266264ef3b4cac9df622cd.jpg?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120288",
+          "author": "少数派编辑部",
+          "description": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
+          "link": "https://sspai.com/post/120288",
+          "publishedOn": "2026-12-10T00:15:46.000Z",
+          "wordCount": 447,
+          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+          "imageUrl": "https://rssfile.sspai.com/09/12/2026/article/795a1c12-0335-e20b-b226-efe6d549464d.jpeg?imageMogr2/auto-orient/ignore-error/1"
+        },
         {
           "id": "https://sspai.com/post/120244",
           "author": "waychane",
@@ -2890,46 +2840,6 @@
           "wordCount": 517,
           "title": "派早报：Apple 公布 Swift Student Challenge 安排、微软发布 Auto SR 等",
           "imageUrl": "https://rssfile.sspai.com/11/11/2026/article/38fd9391-3bee-88b5-2c0d-aca3c56480cb.jpeg?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118781",
-          "author": "程天冲",
-          "description": "原本今年夏天的旅行是要在佛罗伦萨结束的，但突发状况导致我不用上班了，就顺势使用了我的国际机票退改券，增加了一段安特卫普的行程。打卡安特卫普的理由跟意大利一样奇怪——因为这个地方举办过好几届体操世锦赛（ ...查看全文",
-          "link": "https://sspai.com/post/118781",
-          "publishedOn": "2026-11-11T09:30:00.000Z",
-          "wordCount": 282,
-          "title": "城市漫步指南 | 安特卫普，时尚就在生活中",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/08/9bedd5cb7e0e03e377cfbdb7bad8729e.jpeg?imageMogr2/auto-orient/format/webp/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118175",
-          "author": "StephenFang",
-          "description": "陪伴 Mac 用户十余年的加州风景，走出屏幕后究竟是什么模样？查看全文",
-          "link": "https://sspai.com/post/118175",
-          "publishedOn": "2026-11-11T06:50:39.000Z",
-          "wordCount": 886,
-          "title": "从优胜美地到金门大桥：跟着 macOS 游览加州",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/03/44f2d5a7a431d532af80e72846494209.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118458",
-          "author": "bakamio",
-          "description": "复古游戏机风格的界面和「手柄」设计，希望可以唤起你的一些回忆。查看全文",
-          "link": "https://sspai.com/post/118458",
-          "publishedOn": "2026-11-11T03:13:04.000Z",
-          "wordCount": 348,
-          "title": "RetroSweeper Go：复古外观、更有手感的扫雷游戏",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/05/5f6133903d0f68372790ffef54e341f4.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118905",
-          "author": "少数派编辑部",
-          "description": "卫星导航基准站网安全国标发布，影目召回 4701 副 AIR3 眼镜等。查看全文",
-          "link": "https://sspai.com/post/118905",
-          "publishedOn": "2026-11-11T00:26:34.000Z",
-          "wordCount": 770,
-          "title": "派早报：700 号段保护服务试点获批、Claude Code 设置文件泄露凭据等",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/11/article/d7d7343e-7256-94c8-51fa-ff4dc8f4b55a.jpeg?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
@@ -3861,90 +3771,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://pic.yupoo.com/fotomag/7f8df310bb/1fb5a281.jpg"
-        },
-        {
-          "id": "idaily-261468",
-          "author": "国际空间站",
-          "description": "加拿大宇航员 Joshua Kutryk 正在执行太空行走任务，国际空间站。11月5日，美国宇航员 Anil Menon 与加拿大宇航员 Joshua Kutryk 一同执行2026年第9次太空行走任务，历时6小时59分钟，成功为国际空间站安装最后一组新太阳能电池阵列。本次任务标志着国际空间站自2021年开始的电力系统升级工作全部完成，累计安装8组新太阳能电池阵列，总发电量从160千瓦提升至215千瓦。摄影师：NASA",
-          "link": "https://m.idai.ly/se/0f4032",
-          "publishedOn": "2026-11-11T08:59:00.000Z",
-          "wordCount": 253,
-          "title": "国际空间站新电池安装完成 - November 11, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/bb8711f0c0/24ca46a0.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/bb8711f0c0/24ca46a0.jpg"
-        },
-        {
-          "id": "idaily-261467",
-          "author": "中国 · 连云港",
-          "description": "江苏连云港码头准备装船出口的集装箱。11月10日，中国海关总署公布2026年1至10月贸易顺差已突破1万亿美元，全国货物贸易进出口总值达6.52万亿美元，同比增长25.3%；其中出口增长22.7%至3.78万亿美元，进口增长29%至2.74万亿美元。2026年前10个月中国前三大贸易伙伴依次为东盟、欧盟和美国，其中对东盟贸易增长29.6%，对欧盟增长13.1%，对美国增长11%。摄影师：iDaily Media",
-          "link": "https://m.idai.ly/se/be5q0t",
-          "publishedOn": "2026-11-11T07:58:00.000Z",
-          "wordCount": 253,
-          "title": "中国1至10月贸易顺差1万亿美元 - November 11, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/8163ee3477/136b9bc9.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/8163ee3477/136b9bc9.jpg"
-        },
-        {
-          "id": "idaily-261466",
-          "author": "阿联酋 · 阿布扎比",
-          "description": "美国、俄罗斯和乌克兰代表团在阿布扎比举行会谈，阿联酋。11月10日，美俄乌在阿布扎比举行2026年2月以来的首次三方会谈，首日谈判持续约4小时。美方代表称本次会谈具有建设性，首批成果令美方感到鼓舞，目前已确认俄乌主要分歧点，有可能在部分议题上取得进展。俄罗斯外交部长 Sergey Lavrov 当天在集安组织外长会上强调，在未明确停火后续安排的前提下，俄方不会同意与乌克兰达成新一轮停火协议。摄影师：Grigory Sysoyev",
-          "link": "https://m.idai.ly/se/9795K1",
-          "publishedOn": "2026-11-11T06:57:00.000Z",
-          "wordCount": 253,
-          "title": "美俄乌重启三方会谈 - November 11, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/f2f772375d/29f1d94a.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/f2f772375d/29f1d94a.jpg"
-        },
-        {
-          "id": "idaily-261465",
-          "author": "法国 · 巴黎",
-          "description": "法国学生和教师在先贤祠前示威游行，巴黎。11月10日，法国各地教师工会及学生团体发起新一轮罢工、罢课抗议，法国教育部通报共有49所高中校门遭到抗议者封堵，占全国高中总数的1.3%。法国学生组织及工会本周发表联合声明称「将加强动员以继续对政府施压」，并呼吁在11月17日再次举行全国总罢工。摄影师：Guillaume Saligot",
-          "link": "https://m.idai.ly/se/945WgV",
-          "publishedOn": "2026-11-11T06:55:00.000Z",
-          "wordCount": 253,
-          "title": "法国新一轮罢课罢工抗议 - November 11, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/f7595c3e3a/518bf6c7.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/f7595c3e3a/518bf6c7.jpg"
-        },
-        {
-          "id": "idaily-261464",
-          "author": "葡萄牙 · 里斯本",
-          "description": "2026年全球网络峰会（Web Summit），一台中国 UBTECH 公司研发的人形机器人作为演讲者出现在会场，里斯本。11月9日，第10届全球网络峰会在葡萄牙首都里斯本开幕，本届峰会以「重建对科技的信任」为主题，聚焦人工智能、机器人技术、网络安全以及欧洲数字经济发展等议题，共有来自164个国家的约7万名行业人士及投资者参加。本届峰会共邀请800位演讲嘉宾，其中包括4台中国企业制造的人形机器人。摄影师：Patricia de Melo Moreira",
-          "link": "https://m.idai.ly/se/ffeYT4",
-          "publishedOn": "2026-11-11T06:53:00.000Z",
-          "wordCount": 253,
-          "title": "2026年里斯本网络峰会 - November 11, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/9aa8f0b93d/70940d7d.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/9aa8f0b93d/70940d7d.jpg"
-        },
-        {
-          "id": "idaily-261463",
-          "author": "日本 · 东京",
-          "description": "东京墨田水族馆的花园鳗（Garden eel）展缸。11月11日，墨田水族馆连续第13年举办「花园鳗日」庆祝活动，通过展览、喂食讲解和趣味问答活动，向游客介绍不同花园鳗品种的生态习性和特征。花园鳗是一种栖息于珊瑚礁沙质海底的小型海水鱼，主要以浮游生物为食，平日将大部分身体藏在沙子中，仅露出头胸部随水流摆动，形状如同阿拉伯数字「1」，因此11月11日被日本纪念日协会指定为「花园鳗日」。摄影师：iDaily Media",
-          "link": "https://m.idai.ly/se/41a5fc",
-          "publishedOn": "2026-11-11T06:51:00.000Z",
-          "wordCount": 253,
-          "title": "东京水族馆花园鳗日 - November 11, 2026",
-          "enclosure": {
-            "url": "http://pic.yupoo.com/fotomag/5cb92d955f/4fc327e8.jpg",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://pic.yupoo.com/fotomag/5cb92d955f/4fc327e8.jpg"
         }
       ]
     },
@@ -3953,6 +3779,86 @@
       "feedUrl": "https://plink.anyfeeder.com/nytimes/dual",
       "siteUrl": "http://nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/usa/20261210/mamdani-jacky-liang-asian-leaders-subway-attack/dual",
+          "author": null,
+          "description": "JEFFERY C. MAYS, EMMA G. FITZSIMMONS2026年12月10日中国移民梁杰财在地铁遇袭身亡后，市长佐兰·马姆达尼周三邀请亚裔美国人团体与他会面。 Angelina Katsanis/Reuters\nMayor Zohran Mamdani apologized to Asian American leaders at City Hall on Wednesday, saying he responded inadequately to the fatal subway attack on a Chinese immigrant that has revived safety concerns in the community.\n周三，佐兰·马姆达尼市长在市政厅向亚裔美国人社区领袖致歉，称自己对一名中国移民在地铁遇袭身亡事件的回应不够充分。这一事件在社区中重新引发了安全担忧。\nMr. Mamdani has called the attack on Liang Jiecai, a 42-year-old chef who went by Jacky, “horrific and despicable.” But he has also received criticism for his initial response, which some felt was lacking in empathy, immediacy and recognition of the increasing concerns over violence on the subway.\n马姆达尼称针对42岁厨师梁杰财的袭击“骇人听闻且卑鄙无耻”。但他也因最初的回应受到批评，一些人认为他的回应缺乏共情，不够及时，且对人们日益加剧的地铁暴力担忧缺乏认识。\nVideo of…",
+          "link": "https://cn.nytimes.com/usa/20261210/mamdani-jacky-liang-asian-leaders-subway-attack/dual",
+          "publishedOn": "2026-12-10T06:36:04.000Z",
+          "wordCount": 1507,
+          "title": "纽约市长马姆达尼就梁杰财案道歉",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/09met-outreach-thqc/09met-outreach-thqc-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/technology/20261210/anthropic-ai-encryption-internet-security/dual",
+          "author": null,
+          "description": "DUSTIN VOLZ, KATE CONGER2026年12月10日上周三，Anthropic的研究人员在位于旧金山的公司总部向顶级互联网公司以及美国国家安全局等政府机构做情况说明。 Santiago Mejia/San Francisco Chronicle, via Associated Press\nThe mood was unusually anxious among a group of Anthropic’s researchers responsible for examining the risks of artificial intelligence. Addressing top internet companies and government agencies at its headquarters and over video call last Wednesday, the researchers delivered startling news: They had found weaknesses in a form of encryption that keeps data private, raising the possibility that A.I. could soon break a standard that had long been assumed to be virtually impenetrable.\n在Anthropic负责审查人工智能风险的一群研究人员中，气氛显得异常焦虑。上周三，在公司总部以及通过视频通话向顶级互联网公司和政府机构通报情况时，这些研究人员带来了一个令人震惊的消息：他们发现，一种保护数据隐私的加密方式存在弱点，这意味着人工智能可能很快将有能力破解一项长期被视为几乎牢不可破的标准。\nAnthropi…",
+          "link": "https://cn.nytimes.com/technology/20261210/anthropic-ai-encryption-internet-security/dual",
+          "publishedOn": "2026-12-10T06:06:04.000Z",
+          "wordCount": 1470,
+          "title": "Anthropic和OpenAI称发现互联网加密技术漏洞",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/dual",
+          "author": null,
+          "description": "SHAWN McCREESH2026年12月10日去年，白宫通讯主任张振熙在“空军一号”上。 Al Drago for The New York Times\nHow to write this article in such a way that is fit to print in a family newspaper?\n这篇文章该怎么写才能登在一份阖家共读的报纸上呢？\nLet’s see.\n试试看吧。\nOn Tuesday, Steven Cheung, the White House communications director, resigned from his position. His primary contribution to national political life — that for which he will be most remembered — was his genuinely unparalleled commitment to profanity.\n周二，美国白宫通讯主任张振熙(Steven Cheung)辞职。他对国家政治生活的主要贡献——也是他最会被记住的地方——就是对污言秽语真正无人能及的执着。\nHanded what is arguably the top communications job in the U.S. government, Mr. Cheung used it almost entirely to attack the administration’s critics, dragging the conversation into the gutter, where he liked to play. He relied on crude and deeply offensive language i…",
+          "link": "https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/dual",
+          "publishedOn": "2026-12-10T05:36:04.000Z",
+          "wordCount": 1049,
+          "title": "白宫通讯主任张振熙辞职：特朗普政府的“斗犬”",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cheung-bljt/09dc-cheung-bljt-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/business/20261210/nvidia-risks-business-filing/dual",
+          "author": null,
+          "description": "KALLEY HUANG, TRIPP MICKLE2026年12月10日英伟达发布这份报告之际，该公司刚刚经历了一个月的动荡，目前正因其在美国国家安全及芯片走私事件中的角色而面临日益严厉的审查。 Eric Lee for The New York Times\nNvidia on Wednesday outlined a series of new risks for the company, saying its turmoil in recent weeks could hurt employee morale and investor confidence, as the chip maker grapples with scrutiny over its leadership and role in U.S. national security.\n英伟达周三概述了公司面临的一系列新风险，称近几周的动荡可能打击员工士气和投资者信心。这家芯片制造商正艰难应对外界对其领导层及该公司在美国国家安全中所扮演角色的审视。\nIn a filing detailing its quarterly financial performance, the Silicon Valley chip maker enumerated risks including a volatile stock price and said its international sales and operations could harm its business. Nvidia had not used such language in previous corporate filings. In total, the company added nearly 7,000 more words about…",
+          "link": "https://cn.nytimes.com/business/20261210/nvidia-risks-business-filing/dual",
+          "publishedOn": "2026-12-10T03:36:04.000Z",
+          "wordCount": 931,
+          "title": "英伟达概述公司面临的一系列新风险",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-nvidia-10q-qczm/09biz-nvidia-10q-qczm-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/dual",
+          "author": null,
+          "description": "AMY QIN2026年12月10日42岁的厨师梁杰财在乘坐纽约市地铁回家途中遭一群青少年殴打致死后，抗议的民众步行穿过布鲁克林大桥。 Ryan Murphy/Getty Images\nNot since the coronavirus pandemic has an attack so shaken Asian Americans across the country.\n自新冠疫情以来，还没有哪起袭击事件像这样令全国的亚裔美国人深感震动。\nThere was a march across the Brooklyn Bridge, vigils in San Francisco and Chicago, angry and tearful posts all over social media — with more rallies planned nationwide this weekend.\n人们游行穿过布鲁克林大桥，在旧金山和芝加哥举行守夜悼念活动，社交媒体上遍布愤怒与悲伤的帖子。本周末全国各地还计划举行更多集会。\nAmericans of Asian descent are demanding justice for Liang Jiecai, 42, a Chinese immigrant and chef who was fatally beaten by a group of minors during his commute home on the New York City subway.\n亚裔美国人正要求为42岁的中国移民厨师梁杰财伸张正义，他在乘坐纽约市地铁回家途中遭一群未成年人殴打致死。\nBut what should justice look like?\n但正义应当是什么样的？\nThe killing has resurfaced longsta…",
+          "link": "https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/dual",
+          "publishedOn": "2026-12-10T03:06:04.000Z",
+          "wordCount": 1612,
+          "title": "何为正义？如何应对暴力？粱杰财案引发亚裔思考与辩论",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/00nat-asianreaction-pchb/00nat-asianreaction-pchb-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261210/congress-china-car-ban/dual",
+          "author": null,
+          "description": "JACK EWING2026年12月10日一项禁止中国汽车在美国销售的法案得到了美国国会两党议员的大力支持。 Agence France-Presse — Getty Images\nThe House of Representatives voted Wednesday to ban the sale of Chinese cars in the United States in an attempt to insulate American automakers from competition that has put immense pressure on their businesses elsewhere in the world.\n美国众议院周三通过一项禁止中国汽车在美国销售的法案，试图保护美国汽车制造商免受中国汽车的竞争冲击。这种竞争已给美国汽车制造商在全球其他市场的业务带来巨大压力。\nThe legislation which also applies to vehicles from North Korea, Russia and Iran, means that Americans will not have access to cutting-edge technology and an array of affordable vehicles. Chinese electric vehicles brimming with features have sold briskly in Europe, Asia and Latin America, sometimes at very low prices.\n这项法案意味着，美国消费者将无缘中国汽车所采用的一些尖端技术，也无法购买到众多价格实惠的车型。该法案同样适用于来自朝鲜、俄罗斯和伊朗的汽车。功能丰富…",
+          "link": "https://cn.nytimes.com/usa/20261210/congress-china-car-ban/dual",
+          "publishedOn": "2026-12-10T02:36:03.000Z",
+          "wordCount": 1407,
+          "title": "美国众议院通过法案，禁止中国汽车在美国销售",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261210/rubio-chip-exports-nvidia-scandal/dual",
+          "author": null,
+          "description": "黄安伟2026年12月10日国务卿鲁比奥周三在年度年终新闻发布会上。 Rod Lamkey/Associated Press\nSecretary of State Marco Rubio said on Wednesday that U.S. agencies in the Trump administration had competing visions over how to limit exports of valuable semiconductor chips and over the Nvidia scandal.\n国务卿鲁比奥周三表示，特朗普政府内部各机构在如何限制高价值半导体芯片出口以及如何看待英伟达丑闻问题上存在分歧。\nAdministration officials debated what to do about the fact that the chief executive of Nvidia, Jensen Huang, had been in a relationship with a Chinese businesswoman suspected of being in touch with China’s main spy agency.\n政府官员曾就英伟达首席执行官黄仁勋曾与一名中国女商人保持恋爱关系一事展开讨论，该商人涉嫌与中国主要情报机构有联系。\nMr. Rubio said at his annual year-end news conference at the State Department that the agency he ran and the White House National Security Council had made their views known during internal discu…",
+          "link": "https://cn.nytimes.com/usa/20261210/rubio-chip-exports-nvidia-scandal/dual",
+          "publishedOn": "2026-12-10T02:06:03.000Z",
+          "wordCount": 1005,
+          "title": "鲁比奥称特朗普政府内部在英伟达问题上存在分歧",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-rubio-hmlz/09dc-rubio-hmlz-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/opinion/20261210/ezra-klein-podcast-barack-obama-takeaways/dual",
+          "author": null,
+          "description": "JACK McCORDICK2026年12月10日 The Ezra Klein Show\nThis week on “The Ezra Klein Show,” former President Barack Obama had his first sit-down interview since the Democrats’ sweep in the midterms and offered his advice to this new generation of Democrats. Below are five takeaways from the conversation, which you can watch, listen to or read here.\n本周，前总统巴拉克·奥巴马做客《埃兹拉·克莱因秀》(The Ezra Klein Show)，接受了自民主党在中期选举中大获全胜以来的首次面对面专访，并向新一代民主党人提出了建议。以下是本次对话的五个要点，您可以在这里观看、收听或阅读。\n1. Obama thinks Democrats should get rid of the filibuster.\n1. 奥巴马认为民主党人应该废除阻挠议事规则。\nThe Senate filibuster, a rule requiring at least 60 votes to pass most legislation, significantly curtailed Obama’s agenda during his time in office. He said Democrats should get rid of it.\n参议院的阻挠议事规则要求大多数立法至少获得60票才能通过，这在奥巴马执政期间严重掣肘了他的议程。他表示，民主党人应当废除这一规则。\n…",
+          "link": "https://cn.nytimes.com/opinion/20261210/ezra-klein-podcast-barack-obama-takeaways/dual",
+          "publishedOn": "2026-12-10T01:36:02.000Z",
+          "wordCount": 981,
+          "title": "奥巴马：相信中美在人工智能问题上能找到共同点",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/09/opinion/09eks-obama-image02/09eks-obama-image02-articleLarge.png"
+        },
         {
           "id": "https://cn.nytimes.com/business/20261209/leapmotor-stellantis-fiat-ev-china/dual",
           "author": null,
@@ -5322,66 +5228,6 @@
           "wordCount": 1421,
           "title": "欧洲接连发生炸弹威胁事件，意大利数百所学校紧急疏散",
           "imageUrl": "https://static01.nyt.com/images/2026/11/11/multimedia/05xp-bomb-threats-kqjf/05xp-bomb-threats-kqjf-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261111/trump-midterm-elections-chaos/dual",
-          "author": null,
-          "description": "KATIE ROGERS2026年11月11日\nCoping with loss looks different for everyone, and President Trump has processed the country’s nearly wholesale rejection of the Republican Party in the midterm elections in his own way.\n每个人应对失败的方式都不一样，而特朗普总统正以他自己的方式来消化这个国家在中期选举中对共和党近乎全面的否定。\nThe last week has seen the president renew false claims about rigged elections, float a mixed martial arts executive as his new press secretary, muse about the beams in the White House ballroom, oust his chief of staff and call unannounced into C-SPAN.\n过去一周里，总统重新抛出了关于选举被操纵的虚假指控，提议让一名综合格斗赛事高管担任他的新任新闻秘书，念叨着白宫宴会厅的横梁，解雇了他的幕僚长，并在未事先通知的情况下和C-SPAN（公共事务卫星有线电视网，实况转播美国国会现场等——编注）进行了电话连线。\nIn other words, this is all unfolding exactly as expected. The news has been bad, and Mr. Trump knows it. Cue the mayhem.\n换言之，一切都和预料的一样。坏消息接踵而至，特朗普对此心知肚明。…",
-          "link": "https://cn.nytimes.com/usa/20261111/trump-midterm-elections-chaos/dual",
-          "publishedOn": "2026-11-11T06:06:04.000Z",
-          "wordCount": 1314,
-          "title": "特朗普应对失败的“经典”方式：制造混乱",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/10/multimedia/10DC-ASSESS-pwbk/10DC-ASSESS-pwbk-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/opinion/20261111/rich-people-martha-stewart-midterms/dual",
-          "author": null,
-          "description": "MOLLY JONG-FAST2026年11月11日 Ryan Evans\nThe weekend before Election Day, I opened up Instagram and saw an image so jarring that I first thought it was A.I.-generated. Martha Stewart had dressed up as a poor person for Halloween. She wore ripped jeans and a weather-beaten flannel, and had what looked like dirt smeared across her face. She held a sign that said “I AM HUNGRY HELP ME!!” and turned her lips down into a mocking frown. The caption directed her audience toward her branded candle collection.\n选举日前的那个周末，我打开Instagram，看到一张令人震惊的照片，第一反应是这一定是人工智能生成的。玛莎·斯图尔特在万圣节把自己打扮成了一个穷人。她穿着破洞牛仔裤和一件显得十分陈旧的法兰绒衬衫，脸上好像抹了泥。她举着一块牌子，上面写着“我饿了，帮帮我！！”，嘴角故意向下撇，做出嘲弄的苦相。配文则引导粉丝去购买她自己品牌的蜡烛系列。\nMs. Stewart’s Halloween costume is the sort of thing we’ve been seeing from rich people since President Trump’s second election.…",
-          "link": "https://cn.nytimes.com/opinion/20261111/rich-people-martha-stewart-midterms/dual",
-          "publishedOn": "2026-11-11T06:06:04.000Z",
-          "wordCount": 1217,
-          "title": "富人越来越富，也越来越坏",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/11/opinion/10jongfast/10jongfast-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261111/anthropic-ipo-nvidia/dual",
-          "author": null,
-          "description": "CORY WEINBERG2026年11月11日\nFor years, the artificial intelligence powerhouses Anthropic and Nvidia kept a distance from each other in their tightly connected industry.\n多年来，人工智能巨头Anthropic和英伟达在这个紧密相连的行业中一直保持距离。\nThey grew into two of the most valuable companies in the world without needing to do much business together, and their influential chief executives publicly sniped at each other over how the U.S. government should regulate A.I. technology.\n它们跻身世界上最有价值的公司之列，却无需开展太多业务合作；两位颇具影响力的首席执行官还曾就美国政府应如何监管人工智能技术公开互相讥讽。\nBut the two companies’ fortunes are now tied together as one prepares for its Wall Street coming-out party while the other braces for a prolonged corporate drama that has shaken up the A.I. industry and has investors on edge.\n如今，这两家公司中的一家正为华尔街上市首秀做准备，另一家则在应对一场旷日持久的公司风波——这场风波震动了人工智能行业…",
-          "link": "https://cn.nytimes.com/business/20261111/anthropic-ipo-nvidia/dual",
-          "publishedOn": "2026-11-11T05:36:04.000Z",
-          "wordCount": 1278,
-          "title": "英伟达将与Anthropic深度绑定，计划投资百亿美元",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/10/multimedia/10biz-anthropic-nvidia-grid-2-01-clmb/10biz-anthropic-nvidia-grid-2-01-clmb-videoLarge-v2.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261111/alice-huang-megaspeed-nvidia-jensen-huang/dual",
-          "author": null,
-          "description": "孟建国, ANA SWANSON, TRIPP MICKLE, 傅才德2026年11月11日黄仁勋和黄乐曾多次被拍到在一起。这张发布在微博上的照片显示，两人在上海的浦江淮宴餐厅用餐。 \nIn December 2023, a Chinese executive who goes by Alice Huang met with Nvidia’s chief executive, Jensen Huang, and a small group of colleagues at an Italian restaurant in Singapore.\n2023年12月，一个叫黄乐（音，其英文名为Alice Huang）的中国高管在新加坡一家意大利餐厅与英伟达首席执行官黄仁勋及几名同事会面。\nIn a photo of the previously unreported meeting, which was confirmed by The New York Times, Ms. Huang smiled as she posed next to Mr. Huang, who was in his trademark black leather jacket. He held a glass of red wine.\n《纽约时报》核实了这场此前未见报道的会面照片。照片中，黄乐微笑着站在黄仁勋身旁，后者穿着他标志性的黑色皮夹克，手里拿着一杯红酒。\nFor Ms. Huang, there was reason to celebrate. Backed by wealthy investors in Shanghai, she had just restructured a company that would soon buy billions of dollars in Nvidia…",
-          "link": "https://cn.nytimes.com/business/20261111/alice-huang-megaspeed-nvidia-jensen-huang/dual",
-          "publishedOn": "2026-11-11T03:36:04.000Z",
-          "wordCount": 2150,
-          "title": "黄仁勋事件中的“女主角”黄乐是谁？",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/09/business/00biz-alice-huang-nanjing/00biz-alice-huang-nanjing-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261111/trump-china-trip-nvidia/dual",
-          "author": null,
-          "description": "MAGGIE HABERMAN, JONATHAN SWAN, JULIAN E. BARNES, ANA SWANSON, TRIPP MICKLE2026年11月11日英伟达首席执行官黄仁勋在5月特朗普总统对北京进行国事访问期间。他最初并未被列入代表团名单，但在最后一刻应特朗普的邀请加入了代表团。 Kenny Holston/The New York Times\nPresident Trump was told aboard Air Force One in May en route to China that the United States had obtained sensitive intelligence showing that Nvidia’s chief executive was in a relationship with a woman believed to be a Chinese spy, people with knowledge of the matter said.\n据知情人士透露，今年5月，特朗普总统在乘坐“空军一号”前往中国的途中被告知，美国获得了敏感情报，显示英伟达首席执行官与一名据信为中国间谍的女性有恋爱关系。\nThe message was delivered by Marco Rubio, his secretary of state and national security adviser, shortly before the Nvidia leader, Jensen Huang, joined the presidential trip to Beijing at Mr. Trump’s invitation. It marked at least the second time in seven months …",
-          "link": "https://cn.nytimes.com/usa/20261111/trump-china-trip-nvidia/dual",
-          "publishedOn": "2026-11-11T02:36:04.000Z",
-          "wordCount": 1399,
-          "title": "特朗普访华前曾被告知黄仁勋与疑似中国间谍有亲密关系",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/10/multimedia/10dc-trump-huang-top-fthz/10dc-trump-huang-top-fthz-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/technology/20261111/jensen-huang-nvidia-board/dual",
-          "author": null,
-          "description": "KALLEY HUANG, DON CLARK2026年11月11日公司治理专家担心，英伟达董事会已让公司变得过于依赖黄仁勋。 Mike Kai Chen for The New York Times\nIn 1993, Sequoia Capital and Sutter Hill Ventures led a $2 million funding round for Nvidia, a start-up that made chips for video games. Mark A. Stevens, an investor at Sequoia, and Tench Coxe, an investor at Sutter Hill, then joined Nvidia’s board of directors. They watched the company struggle as it burned cash and its earliest products failed.\n1993年，为电子游戏制造芯片的初创公司英伟达获得一轮200万美元的融资，领投的是红杉资本和萨特希尔风投。随后，红杉投资人马克·A·史蒂文斯和萨特希尔投资人滕奇·考克斯加入了英伟达董事会。他们看着这家公司消耗大量资金，最初的产品遭遇失败，境况堪忧。\n“It wasn’t clear if Nvidia was ever going to, sort of, have escape velocity,” Mr. Stevens recalled on a podcast in 2023. “We were very concerned about, are we going to lose this company or not?”\n“当时并不清楚英伟达是否能在某种程度上达到逃逸速度，”史蒂文…",
-          "link": "https://cn.nytimes.com/technology/20261111/jensen-huang-nvidia-board/dual",
-          "publishedOn": "2026-11-11T01:06:02.000Z",
-          "wordCount": 1347,
-          "title": "顺从的董事会：黄仁勋危机考验英伟达公司治理",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/10/multimedia/10biz-nvidia-board-gpqw/10biz-nvidia-board-gpqw-articleLarge.jpg"
         }
       ]
     },
@@ -5390,6 +5236,46 @@
       "feedUrl": "https://plink.anyfeeder.com/weixin/ibookreview",
       "siteUrl": "http://weixin.sogou.com/weixin?type=1&s_from=input&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A",
       "articles": [
+        {
+          "id": "d50d22b64a445f27c727d22bee1b7a96",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E8%B0%81%E5%8F%91%E6%98%8E%E4%BA%86%E2%80%9C%E6%B5%AA%E6%BC%AB%E7%88%B1%E6%83%85%E2%80%9D%EF%BC%9F%EF%BD%9C%E3%80%8A%E7%9C%9F%E7%88%B1%E7%9A%84%E8%B5%B7%E6%BA%90%E6%98%AF%E6%8A%B5%E6%8A%97%E3%80%8B%E6%96%B0%E4%B9%A6%E5%88%86%E4%BA%AB",
+          "publishedOn": "2026-12-10T02:02:00.000Z",
+          "wordCount": 1,
+          "title": "谁发明了“浪漫爱情”？｜《真爱的起源是抵抗》新书分享",
+          "imageUrl": null
+        },
+        {
+          "id": "86f98b339fe8390fcc8cf131c1db7edb",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E6%BC%AB%E7%94%BB%E5%AE%B6%E5%BC%97%E5%85%B0%E5%85%8B%C2%B7%E7%B1%B3%E5%8B%92%E5%8E%BB%E4%B8%96%EF%BC%8C%E6%9B%BE%E5%88%9B%E4%BD%9C%E3%80%8A%E8%9D%99%E8%9D%A0%E4%BE%A0%E3%80%8B%E3%80%8A%E7%BD%AA%E6%81%B6%E4%B9%8B%E5%9F%8E%E3%80%8B",
+          "publishedOn": "2026-12-10T02:02:00.000Z",
+          "wordCount": 1,
+          "title": "漫画家弗兰克·米勒去世，曾创作《蝙蝠侠》《罪恶之城》",
+          "imageUrl": null
+        },
+        {
+          "id": "187d0b452ad1222460c77c3ed19ee208",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E5%BD%93%E2%80%9C%E6%84%8F%E4%B9%89%E8%BF%87%E8%BD%BD%E2%80%9D%EF%BC%9A%E5%BB%89%E4%BB%B7%E7%9A%84%E7%AD%94%E6%A1%88%E5%A4%AA%E5%A4%9A%EF%BC%8C%E8%80%8C%E6%B7%B1%E5%85%A5%E7%9A%84%E6%8E%A2%E7%B4%A2%E5%A4%AA%E5%B0%91",
+          "publishedOn": "2026-12-10T02:02:00.000Z",
+          "wordCount": 1,
+          "title": "当“意义过载”：廉价的答案太多，而深入的探索太少",
+          "imageUrl": null
+        },
+        {
+          "id": "69140467ad66186b2186160137f7c632",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E6%8F%92%E7%94%BB%E5%B8%88%E6%9C%89%E7%94%BB%E7%BB%98%E6%9C%AC%E7%9A%84%E6%BD%9C%E5%8A%9B%EF%BC%9F%EF%BD%9C%E7%BB%98%E6%9C%AC%E7%BC%96%E8%BE%91%E8%B0%88",
+          "publishedOn": "2026-12-10T02:02:00.000Z",
+          "wordCount": 1,
+          "title": "什么样的插画师有画绘本的潜力？｜绘本编辑谈",
+          "imageUrl": null
+        },
         {
           "id": "ac2ccf11b0d247a708d5fc627bf457c4",
           "author": null,
@@ -6298,46 +6184,6 @@
           "publishedOn": "2026-11-12T01:58:00.000Z",
           "wordCount": 261,
           "title": "密恐慎入！什么东西看着像鸟又不是鸟｜别怕看不懂",
-          "imageUrl": null
-        },
-        {
-          "id": "9855eae575fc3507222acb379c09c48a",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+2026%E5%B9%B4%E5%B8%83%E5%85%8B%E5%A5%96%E6%8F%AD%E6%99%93%EF%BC%8C%E9%A6%96%E6%AC%A1%E9%A2%81%E7%BB%99%E7%A7%91%E5%B9%BB%E4%BD%9C%E5%AE%B6",
-          "publishedOn": "2026-11-11T02:00:00.000Z",
-          "wordCount": 304,
-          "title": "2026年布克奖揭晓，首次颁给科幻作家",
-          "imageUrl": null
-        },
-        {
-          "id": "c058f74135f1cdd196a69217ee878b4d",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E6%96%B0%E4%BA%AC%E9%9B%85%E9%9B%86%E2%80%94%E2%80%94%E3%80%8A%E6%95%85%E5%AE%AB%E6%97%A5%E5%8E%86%E3%80%8B%E7%BE%8A%E5%B9%B4%E7%9B%96%E7%AB%A0%E7%89%88%E6%9D%A5%E4%BA%86",
-          "publishedOn": "2026-11-11T02:00:00.000Z",
-          "wordCount": 256,
-          "title": "新京雅集——《故宫日历》羊年盖章版来了",
-          "imageUrl": null
-        },
-        {
-          "id": "5c28e9f413754edf5b3539c4557a6237",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E5%BD%93%E7%BC%96%E6%95%99%E6%9D%90%E7%9A%84%E4%BA%BA%EF%BC%8C%E5%9D%90%E8%BF%9B%E6%95%99%E5%AE%A4%E5%90%8E%E6%8E%92",
-          "publishedOn": "2026-11-11T02:00:00.000Z",
-          "wordCount": 306,
-          "title": "当编教材的人，坐进教室后排",
-          "imageUrl": null
-        },
-        {
-          "id": "2b5219f7f3209768fc788315ad57bf75",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E7%9F%AD%E8%A7%86%E9%A2%91%E9%87%8C%E7%9A%84%E5%A3%B0%E9%9F%B3%EF%BC%8C%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%83%8F",
-          "publishedOn": "2026-11-11T02:00:00.000Z",
-          "wordCount": 296,
-          "title": "短视频里的声音，越来越像",
           "imageUrl": null
         }
       ]
