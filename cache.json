@@ -55,6 +55,26 @@
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
         {
+          "id": "https://www.nationalreview.com/?p=2d616708-95a0-43dc-8219-f4c3b36e8f8d",
+          "author": "Kamden Mulder",
+          "description": "Six blue states have opted out of the Education Freedom Tax Credit program, which is funded through private donations.",
+          "link": "https://www.nationalreview.com/article/why-are-blue-states-leaving-education-dollars-on-the-table-secretary-mcmahon-blames-the-teachers",
+          "publishedOn": "2026-12-17T16:00:10.000Z",
+          "wordCount": null,
+          "title": "Why Are Blue States Leaving Education Dollars on the Table? Secretary McMahon Blames the Teachers’ Unions",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=767e07c1-564b-450e-8ac1-78e3e28b63e2",
+          "author": "Charles C. W. Cooke",
+          "description": "Everyone must pay for the pleasure of the BBC, whether they watch it or not.",
+          "link": "https://www.nationalreview.com/article/britain-s-bbc-extortion-racket",
+          "publishedOn": "2026-12-17T15:18:49.000Z",
+          "wordCount": null,
+          "title": "Britain’s BBC Extortion Racket",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.nationalreview.com/?p=efbc494b-44ae-48fc-a25b-c76cad053450",
           "author": "The Editors",
           "description": "The gathering of world leaders conveyed more bluster than strength.",
@@ -2920,26 +2940,6 @@
           "wordCount": 424,
           "title": "10 月音乐精选：音乐丰收季，必听这 7 张新专辑",
           "imageUrl": "https://rssfile.sspai.com/2026/11/13/07f73e89e088fc765445d6fb91dc9d00.JPG?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118732",
-          "author": "Uinui",
-          "description": "转头移动光标，歪头点击，开口说指令。不用摄像头，也不用另外戴什么设备。查看全文",
-          "link": "https://sspai.com/post/118732",
-          "publishedOn": "2026-11-18T06:54:30.000Z",
-          "wordCount": 308,
-          "title": "App+1｜NodLink：AirPods 变鼠标，动动脑就能操作电脑",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/08/de3c13bd883be670fba8f8c8ce17d0ea.jpg?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119193",
-          "author": "小小陀螺",
-          "description": "从深圳一路开车到广东最南端的徐闻，再和车分别乘坐渡轮，穿过地理课本里的琼州海峡。终于抵达海南后，老板却告诉我们这趟旅程真正的目的地，竟然是……查看全文",
-          "link": "https://sspai.com/post/119193",
-          "publishedOn": "2026-11-18T03:00:00.000Z",
-          "wordCount": 202,
-          "title": "跟着老板自驾去海南是种什么体验？明日公园 vlog 回顾",
-          "imageUrl": "https://rssfile.sspai.com/17/11/2026/article/48e96eeb-5e2f-0f2e-c6b9-2c3a209f478a.jpeg?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
@@ -4714,56 +4714,6 @@
           "wordCount": 682,
           "title": "习近平罕见前往机场迎接特朗普",
           "imageUrl": "https://static01.nyt.com/images/2026/11/18/multimedia/18trump-summits-carousel-zzz-qglk/18trump-summits-carousel-zzz-qglk-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261118/trump-china-ai-tensions/dual",
-          "author": null,
-          "description": "黄安伟, DUSTIN VOLZ2026年11月18日对间谍活动的怀疑加剧了华盛顿与北京在人工智能问题上的相互猜疑。 Haiyun Jiang/The New York Times\nWhen President Trump and Xi Jinping, the leader of China, met earlier this fall, they sounded committed to finding common ground on calibrating the rapid development of advanced artificial intelligence.\n今年秋季早些时候，特朗普总统与中国领导人习近平会晤时，双方似乎都致力于在如何规范先进人工智能的快速发展方面寻求共识。\n“We have both the capability and responsibility to develop and manage A.I. for good and ensure that the development of A.I. is always under human control and serves the well-being of the people,” Mr. Xi said in September in the grand foyer of the White House.\n“中美两国都是人工智能大国，有能力也有责任发展好、管控好人工智能，确保人工智能发展始终受控于人、造福于民，”习近平9月在白宫宏伟的门厅里说。\nMr. Trump leaned into that spirit, saying, “The decisions we make in these areas today can promote peace and prosper…",
-          "link": "https://cn.nytimes.com/usa/20261118/trump-china-ai-tensions/dual",
-          "publishedOn": "2026-11-18T07:06:03.000Z",
-          "wordCount": 1554,
-          "title": "间谍指控、安全担忧：中美围绕人工智能的紧张局势加剧",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/17/multimedia/17dc-china-ai-qblv/17dc-china-ai-qblv-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/opinion/20261118/trump-xi-putin-summit/dual",
-          "author": null,
-          "description": "KURT CAMPBELL2026年11月18日 Illustration by Sam Whitney/The New York Times\nA vexing feature of President Trump’s foreign policy is his unfailing attraction to the world’s two dominant strongmen, President Xi Jinping of China and President Vladimir Putin of Russia. Like a deer drawn toward the intriguing smell of the hunters’ blind, Mr. Trump seems compelled to engage with both authoritarian leaders.\n特朗普总统外交政策中一个令人费解的特点是，他总是被世界上两位处于主导地位的强人所吸引，也就是中国国家主席习近平和俄罗斯总统弗拉基米尔·普京。就像鹿被猎人掩体散发出的迷人气息所吸引一样，特朗普似乎情不自禁地要与这两位威权领导人来往。\nMr. Trump’s desire has produced generally anticlimactic bilateral engagements so far in his second term. The 2025 Alaska summit with Mr. Putin made no headway on ending the war in Ukraine. The three recent meetings with Mr. Xi made little progress in easing trade tensions or increasi…",
-          "link": "https://cn.nytimes.com/opinion/20261118/trump-xi-putin-summit/dual",
-          "publishedOn": "2026-11-18T06:36:03.000Z",
-          "wordCount": 1085,
-          "title": "特朗普向习近平和普京献媚不会有好结果",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/18/opinion/17campbell-image/17campbell-image-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/china/20261118/xi-apec/dual",
-          "author": null,
-          "description": "DAVID PIERSON2026年11月18日中国领导人习近平周二在中国深圳出席一场会议。通过在这个科技中心主办亚太经合组织峰会，习近平可能希望借此证明中国的增长可以惠及世界。 Pool photo by Maxim Shemetov\nWhen China’s then-paramount leader, Deng Xiaoping, toured Shenzhen in 1992, he used the southern Chinese city to signal an embrace of open markets, setting off decades of rapid growth that would make his country the world’s factory floor.\n1992年时任中国最高领导人邓小平视察深圳时，他利用这座中国南方城市释放了拥抱开放市场的信号，开启了数十年的快速增长，最终使他的国家成为了世界工厂。\nSince then, Shenzhen has grown from a sleepy town into a gleaming metropolis that dwarfs its more established neighbor, Hong Kong. Apple’s main assembler, Foxconn, runs a sprawling campus there, and Walmart manages its China business from the city. It is home to many Chinese brands like Huawei, BYD and the drone maker DJI.\n自那时起，深圳从一个偏僻小镇发展成为闪耀的大都市，甚至令早已声名显赫的邻居香港相形见…",
-          "link": "https://cn.nytimes.com/china/20261118/xi-apec/dual",
-          "publishedOn": "2026-11-18T05:36:04.000Z",
-          "wordCount": 1514,
-          "title": "间谍丑闻、贸易失衡：习近平的APEC“高光”会否蒙尘？",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/18/multimedia/18int-china-xi-apec-01-hbcz/18int-china-xi-apec-01-hbcz-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261118/17trump-summit-manila-asean-marcos/dual",
-          "author": null,
-          "description": "KATIE ROGERS, DAVID E. SANGER2026年11月18日特朗普总统周二抵达马尼拉，开启为期48小时的亚洲之行。 Doug Mills/The New York Times\nPresident Trump arrived in Manila on Tuesday, at the tail end of a diplomatic summit in which world leaders had arranged to hold part of the gathering at his hotel. His agenda was supposed to be about inking trade deals and embracing regional partnerships, but several problems from home had followed him overseas.\n特朗普总统周二抵达马尼拉，当时一场外交峰会已接近尾声，世界各国领导人此前已安排在他下榻的酒店举行部分会议。他的行程本应围绕签署贸易协议和推进区域伙伴关系展开，但国内的几个问题却随他到了海外。\nHe was pelted with questions. He seemed to meet each with a shrug.\n他面对一连串的提问。他似乎对每一个问题都耸耸肩予以回应。\nDid he have any worries about the aviation-system meltdown afflicting travelers across the United States, or a technological outage affecting several large banking systems?\n他是否担忧正在困扰全美旅客的航空系统瘫痪、或…",
-          "link": "https://cn.nytimes.com/usa/20261118/17trump-summit-manila-asean-marcos/dual",
-          "publishedOn": "2026-11-18T04:36:04.000Z",
-          "wordCount": 1264,
-          "title": "特朗普短暂出席东盟峰会，淡化国内外担忧",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/18/multimedia/cn-18jp-TRUMP-SUMMIT-LEDEALL-print-bpfq-copy/18jp-TRUMP-SUMMIT-LEDEALL-print-bpfq-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/china/20261118/trump-xi-meeting-tensions/dual",
-          "author": null,
-          "description": "艾莎, MURPHY ZHAO2026年11月18日9月，特朗普总统和第一夫人梅拉尼娅在白宫欢迎中国国家主席习近平和夫人彭丽媛。 Haiyun Jiang/The New York Times\nIn front of the cameras, President Trump and China’s Xi Jinping have showcased a budding friendship, cemented by state visits, friendly pats on the arm and the occasional shared laugh.\n在镜头前，特朗普总统与中国国家主席习近平展现出一种日渐升温的友谊，国事访问、友好的轻拍手臂以及偶尔的开怀大笑巩固了这段友谊。\nBut the public cordiality masks a different reality. Their governments are hardening their economic defenses and putting up new barriers to trade and investment. It has become more difficult for the two countries to invest, trade or do business with each other.\n但公开的友好掩盖了另一种现实。两国政府正在强化各自的经济防御并设置新的贸易和投资壁垒。两国之间的投资、贸易或商业往来变得更加困难。\nMore good will is expected when Mr. Trump arrives in the Chinese city of Shenzhen this week for his third meeting with Mr. Xi t…",
-          "link": "https://cn.nytimes.com/china/20261118/trump-xi-meeting-tensions/dual",
-          "publishedOn": "2026-11-18T02:36:03.000Z",
-          "wordCount": 1360,
-          "title": "习近平与特朗普“友谊”表象下，中美经济裂痕扩大",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/17/multimedia/17biz-APEC-hostilities-01-mvtl/17biz-APEC-hostilities-01-mvtl-articleLarge.jpg"
         }
       ]
     },
