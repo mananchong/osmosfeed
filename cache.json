@@ -6,6 +6,16 @@
       "siteUrl": "https://rweekly.org/atom.xml",
       "articles": [
         {
+          "id": "https://rweekly.org/2026-W52.html",
+          "author": null,
+          "description": "Hello and welcome to this new issue!\nHow to have (my) content shared by R Weekly?\nThis week’s release was curated by Jon Calder, with help from the R Weekly team members and contributors.\nHighlight\nA/B testing my résumé, six years later: a post-mortem on 43 applications\nOpen source, AI, and me\n\nInsights\nPositron December Release Highlights\nggtypst: The Story of Building My First R Package - How ggtypst, an R package that renders Typst text and math in ggplot2, grew from a simple question, and why its 0.2 release rewrote the rendering pipeline.\nAI and R package validation at R+AI 2026\nrOpenSci News Digest, December 2026\nOne commit at a time: how duckdb and igraph keep up with their C and C++ cores\nconflicted 1.3.0: Which filter() did you mean?\nmori 0.3.0: faster, composable, and built on pr…",
+          "link": "https://rweekly.org/2026-W52.html",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": 6574,
+          "title": "R Weekly 2026-W52 Resume A/B testing, Open source & AI",
+          "imageUrl": "https://rweekly.org/public/facebook.png"
+        },
+        {
           "id": "https://rweekly.org/2026-W51.html",
           "author": null,
           "description": "Hello and welcome to this new issue!\nHow to have (my) content shared by R Weekly?\nThis week’s release was curated by Eric Nantz, with help from the R Weekly team members and contributors.\nHighlight\n2026 in Review: Building the Future of R and Open Source through Human Connection & Contribution\nYou probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway\nConjuring Data\nInsights\nYou probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway\nCan LLMs write poetry?\n2026 in Review: Building the Future of R and Open Source through Human Connection & Contribution\nThird Cohort of the rOpenSci Champions Program: Project Summary\nR in the Real World\nA Simple Model illustrating Patient-Centric Cost-Effectiveness Anal…",
@@ -54,6 +64,56 @@
       "feedUrl": "https://www.nationalreview.com/feed/",
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
+        {
+          "id": "https://www.nationalreview.com/?p=a26beb1c-8700-4959-b9e9-dd46b9f41872",
+          "author": "Jeffrey Blehar",
+          "description": "Where to start with this mutant freak show?",
+          "link": "https://www.nationalreview.com/article/the-chaos-in-phoenix",
+          "publishedOn": "2026-12-21T15:58:51.000Z",
+          "wordCount": null,
+          "title": "The Chaos in Phoenix",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=5caa6c7e-b76c-4ad4-8806-39e5d3aba7f5",
+          "author": "The Editors",
+          "description": "Congress runs roughshod over the law in the name of ‘transparency.’",
+          "link": "https://www.nationalreview.com/article/trump-was-right-on-epstein-veto",
+          "publishedOn": "2026-12-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Trump Was Right on Epstein Veto",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=f9a46e66-48a9-40e4-a354-aeb29144d60c",
+          "author": "Kathryn Jean Lopez",
+          "description": "Cruel ideology labors to silence women’s real options.",
+          "link": "https://www.nationalreview.com/article/california-wants-dead-babies",
+          "publishedOn": "2026-12-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "California Wants Dead Babies",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=5e65d4ba-d98d-4d0b-bd54-0235d214add0",
+          "author": "Spencer A. Klavan",
+          "description": "Increasingly, young people are rejecting slop for personal authenticity. Maybe the kids are alright.",
+          "link": "https://www.nationalreview.com/article/the-roots-of-the-ai-backlash",
+          "publishedOn": "2026-12-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The Roots of the AI Backlash",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=d67022da-c3ee-4ac0-a83c-48dd735cda4c",
+          "author": "John Gustavsson",
+          "description": "Democrats and some Republicans are uniting to cut off ordinary borrowers.",
+          "link": "https://www.nationalreview.com/article/the-credit-card-cap-a-horseshoe-to-the-face",
+          "publishedOn": "2026-12-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The Credit Card Cap: A Horseshoe to the Face",
+          "imageUrl": null
+        },
         {
           "id": "https://www.nationalreview.com/?p=c636aa1f-9d42-4554-b629-1600975f8ed8",
           "author": "Christopher J. Scalia",
@@ -1873,46 +1933,6 @@
           "wordCount": null,
           "title": "Populism Isn’t Built for Setbacks",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=a4516555-e9a8-448b-b5f6-191d29423b3e",
-          "author": "Andrew C. McCarthy",
-          "description": "Why was Xi blocking the exported chips the Trump administration was willing to give him?",
-          "link": "https://www.nationalreview.com/article/giving-howard-lutnick-his-due-china-is-a-hard-problem",
-          "publishedOn": "2026-11-21T11:00:00.000Z",
-          "wordCount": null,
-          "title": "Giving Howard Lutnick His Due: China Is a Hard Problem",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=ff9594b0-5b97-4c68-be51-2088d01409f1",
-          "author": "Brian T. Allen",
-          "description": "Life on the range, Native spirits, Vienna, and Little Big Horn are pretty good raw material.",
-          "link": "https://www.nationalreview.com/article/a-swing-through-montana-s-art-treasures",
-          "publishedOn": "2026-11-21T11:00:00.000Z",
-          "wordCount": null,
-          "title": "A Swing Through Montana’s Art Treasures",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=8615a732-f1b9-424d-8a69-3362579d8823",
-          "author": "Andrew Follett",
-          "description": "The Trump administration’s approach to cutting red tape is starting to pay off.",
-          "link": "https://www.nationalreview.com/article/deregulation-is-bringing-us-our-first-nuclear-reactors-of-the-century",
-          "publishedOn": "2026-11-21T11:00:00.000Z",
-          "wordCount": null,
-          "title": "Deregulation Is Bringing Us Our First Nuclear Reactors of the Century",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=9ba393af-f042-4872-a8cb-acd7f204ca21",
-          "author": "Rebeccah Heinrichs",
-          "description": "The vice president ought to recognize the important role that diplomacy plays in a U.S. commitment to victory.",
-          "link": "https://www.nationalreview.com/article/jd-vance-should-not-be-finger-pointing-in-the-midst-of-war",
-          "publishedOn": "2026-11-21T11:00:00.000Z",
-          "wordCount": null,
-          "title": "JD Vance Should Not Be Finger-Pointing in the Midst of War",
-          "imageUrl": null
         }
       ]
     },
@@ -1921,6 +1941,46 @@
       "feedUrl": "https://sspai.com/feed",
       "siteUrl": "https://sspai.com",
       "articles": [
+        {
+          "id": "https://sspai.com/post/121178",
+          "author": "少数派编辑部",
+          "description": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+          "link": "https://sspai.com/post/121178",
+          "publishedOn": "2026-12-21T09:29:33.000Z",
+          "wordCount": 867,
+          "title": "派评 | 近期值得关注的 App",
+          "imageUrl": "https://rssfile.sspai.com/2026/11/9/article/48234801-eabc-6723-fe63-d129680ae44b.png?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120733",
+          "author": "manman",
+          "description": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "link": "https://sspai.com/post/120733",
+          "publishedOn": "2026-12-21T06:57:33.000Z",
+          "wordCount": 369,
+          "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/15/dede9cbefb22f81780680cfee93ba61a.jpg?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/121117",
+          "author": "大大大K",
+          "description": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文",
+          "link": "https://sspai.com/post/121117",
+          "publishedOn": "2026-12-21T03:30:00.000Z",
+          "wordCount": 1022,
+          "title": "一起盘算盘算，2026 到底哪家盘划算？",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/21/article/a8007ce0-5c5f-d3c3-3321-1138894f9108.jpeg?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/121121",
+          "author": "少数派编辑部",
+          "description": "Anthropic 宣布扩大 Claude 安全限制\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回\nOpenAI 融资受阻\n谷歌限制未登录用户查看前三页搜索结果\n1Password 被假面试者植入恶意代码导致数据泄漏\n苹果对中国大陆账号换区施加频率限制\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
+          "link": "https://sspai.com/post/121121",
+          "publishedOn": "2026-12-20T23:11:40.000Z",
+          "wordCount": 732,
+          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+          "imageUrl": "https://rssfile.sspai.com/12/21/2026/article/506d4bf8-bf2c-b139-4e11-11318d326981.png?imageMogr2/auto-orient/format/webp/ignore-error/1"
+        },
         {
           "id": "https://sspai.com/post/121048",
           "author": "少数派编辑部",
@@ -2870,16 +2930,6 @@
           "wordCount": 651,
           "title": "派早报：Anthropic 研究员宣称用 Claude 证明黎曼猜想",
           "imageUrl": "https://rssfile.sspai.com/11/23/2026/article/343e7a31-e463-ef79-4ffd-95dbda3d4273.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119318",
-          "author": "侧脸君",
-          "description": "11月20日，2026虹桥国际科技周在上海举行。作为聚焦科技创新、产业协作与未来趋势的交流平台，本届科技周汇聚了来自不同领域的创新者、创业者与行业观察者。少数派也在现场带来了主题论坛分享，与参与者一起 ...查看全文",
-          "link": "https://sspai.com/post/119318",
-          "publishedOn": "2026-11-22T01:05:44.000Z",
-          "wordCount": 268,
-          "title": "从深圳到上海，少数派的共创故事还在继续",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/22/article/0c43f61d-7446-0b07-91db-7cfc49726a27.png?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
@@ -2894,6 +2944,66 @@
       "feedUrl": "https://plink.anyfeeder.com/nytimes/dual",
       "siteUrl": "http://nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/dual",
+          "author": null,
+          "description": "AMY QIN2026年12月21日梁杰财遇害后的几天里，要求举行悼念和抗议活动的呼声不断。 Jose Luis Magana/Associated Press\nThe anguished calls to do something, anything, began just hours after a Chinese immigrant chef died after being beaten on the New York City subway.\n一名中国移民厨师在纽约地铁上遭殴打身亡仅数小时后，人们便悲痛地发出呼声：必须做点什么，不能什么都不做。\nUnited Chinese Americans, a Washington-based civic group, started to organize vigils across the country, creating city-specific fliers with the image of the chef, Liang Jiecai, 42, and a color scheme that evoked Barack Obama’s “Hope” campaign poster.\n总部位于华盛顿的公民团体“美国华人联合会”开始在全国各地组织悼念活动，并为不同城市制作宣传海报，上面印有42岁的遇害厨师梁杰财（英文名Jacky）的照片，配色方案让人联想到贝拉克·奥巴马竞选时的“希望”海报。\nThe initial plan was to coordinate rallies in about 30 cities, said Haipei Shue, the group’s president. But within days, organizers were flooded with requests to c…",
+          "link": "https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/dual",
+          "publishedOn": "2026-12-21T06:36:04.000Z",
+          "wordCount": 2054,
+          "title": "一个分水岭时刻：梁杰财之死如何改变了美国华人社区",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/asia-pacific/20261221/nepal-floods-rescue-china/dual",
+          "author": null,
+          "description": "HANNAH BEECH, SAJAL PRADHAN, BINOD GHIMIRE2026年12月21日洪水冲毁尼泊尔的河畔村庄后，尼泊尔陆军成为一线救援力量。 Atul Loke for The New York Times\nWhen a chunk of glacial ice and rock plummeted from the Himalayas, catalyzing flash floods in late August that left thousands of people dead in Nepal, the Americans called the Nepali government to offer help with search and rescue. So did the Europeans and other Asians. So, too, did representatives of international agencies. As did Nepali engineers, mountaineers and hydropower experts.\n8月下旬，一块冰川冰岩从喜马拉雅山坠落，在尼泊尔引发造成数千人死亡的山洪暴发，美国方面随即致电尼泊尔政府，提出协助搜救。欧洲国家和其他亚洲国家也发出了同样的提议，国际机构代表以及尼泊尔本土工程师、登山者和水电专家亦然。\nTheir offers to help were rebuffed, they said. Nepal’s new leaders, who swept to power in March after a Gen Z-led revolution against corruption, said they would handle the crisis on thei…",
+          "link": "https://cn.nytimes.com/asia-pacific/20261221/nepal-floods-rescue-china/dual",
+          "publishedOn": "2026-12-21T06:06:04.000Z",
+          "wordCount": 2866,
+          "title": "尼泊尔洪灾悲剧调查：政府拒绝外援，中国拒绝共享数据",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/dual",
+          "author": null,
+          "description": "赫海威2026年12月21日日本首相高市早苗已批准一项新的国家安全战略。 Kim Kyung-Hoon/Reuters\nThe Japanese government, concerned by China’s growing military might and renewed threats from North Korea and Russia, announced plans on Friday to drastically accelerate its military buildup.\n出于对中国日益增强的军事实力以及来自朝鲜和俄罗斯的新一轮威胁的担忧，日本政府周五宣布了大幅加快军力建设的计划。\nPrime Minister Sanae Takaichi approved the new national security strategy, the first in four years, at a cabinet meeting in Tokyo. Ms. Takaichi, citing a “profound sense of urgency,” said the changes were necessary because the old security plan was “no longer sufficient to fully safeguard our national interests.”\n日本首相高市早苗在东京举行的内阁会议上批准了四年来首份新的国家安全战略。高市早苗表示，她怀有“深切的紧迫感”，之所以有必要作出这些调整，是因为原有的安全计划“已不足以充分保障我们的国家利益”。\n“With the firm resolve and determination to defend our own nation by our own han…",
+          "link": "https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/dual",
+          "publishedOn": "2026-12-21T04:06:04.000Z",
+          "wordCount": 1192,
+          "title": "日本大幅增加军费开支，对中国保持警惕",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/obits/20261221/jacky-liang-obituary/dual",
+          "author": null,
+          "description": "ANDY NEWMAN, KEITH BRADSHER, MILES G. COHEN2026年12月21日周五，数百人来到布鲁克林戴克高地，参加梁杰财的葬礼。 Lexi Parra/The New York Times\nA ceremonial gate at the entrance to Jinzhi, a village in southeastern China that has long sent its residents abroad to find work and a brighter future, bears an inscription: “May you be safe going out and coming back.”\n位于中国东南部的进职村村口矗立着一座牌坊，上面题有“出入平安”四个大字。长期以来，这个村子有不少村民赴海外谋生，寻求更美好的未来。\nIn 2022, a son of Jinzhi came to New York, a city that has long welcomed immigrants looking for work and a brighter future. He found work, and love, but his dreams of a brighter future were crushed on a subway platform in Brooklyn last month.\n2022年，一名进职村的游子来到了纽约，这座城市长期以来接纳着前来寻找工作、追求美好未来的移民。他找到了工作，也收获了爱情，但上个月，他对美好未来的憧憬在布鲁克林的一个地铁站台上破灭了。\nOn Friday, the immigrant, Liang Jiecai, was buried.\n这名叫梁杰财的移民于周五下葬…",
+          "link": "https://cn.nytimes.com/obits/20261221/jacky-liang-obituary/dual",
+          "publishedOn": "2026-12-21T02:06:04.000Z",
+          "wordCount": 1244,
+          "title": "梁杰财的人生旅程：自广东侨乡寻梦美国，客死纽约站台",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-liang-obit-zjfv/19met-liang-obit-zjfv-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/dual",
+          "author": null,
+          "description": "DERRICK BRYSON TAYLOR2026年12月21日《沙丘》三部曲的终章片原定于周一和周二举行首映礼及观影活动，导演丹尼斯·维伦纽瓦也将到场。 Maria Teresa Hernandez/Associated Press\nThe Chinese premiere of “Dune: Part Three,” as well as a series of advanced screenings of the film in the country, has been canceled after a costume designer for the movie said a look for Timothée Chalamet’s character had been inspired by the Dalai Lama.\n电影《沙丘3》的一名服装设计师称，蒂莫西·查拉梅所饰角色的一个造型灵感来自达赖喇嘛。此后，该片在中国的首映礼及一系列点映活动被取消。\nScreenings of the film, the final installment of the sci-fi trilogy, had been scheduled for Monday and Tuesday, and the movie’s director, Denis Villeneuve, was to appear.\n作为这部科幻电影三部曲的终章，《沙丘3》原定于周一和周二举行观影活动，导演丹尼斯·维伦纽瓦也将到场。\nBut on Saturday morning, the film’s official account on Weibo, a Chinese social media platform under strict government control, notified f…",
+          "link": "https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/dual",
+          "publishedOn": "2026-12-21T02:06:04.000Z",
+          "wordCount": 729,
+          "title": "《沙丘3》中国首映取消，服装灵感源自达赖喇嘛“踩雷”？",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/dual",
+          "author": null,
+          "description": "JULIAN E. BARNES2026年12月21日正在马来西亚柔佛州建设中的Megaspeed数据中心，摄于10月。Megaspeed正因向中国走私先进芯片接受司法部调查。 Ulet Ifansasti for The New York Times\nAn hour into the Senate grilling of Commerce Secretary Howard Lutnick, Senator Mark Warner took the microphone and asked about several Chinese firms. As he listed off each one, Mr. Lutnick professed ignorance about them.\n在参议院对商务部长霍华德·卢特尼克的拷问进行到一小时的时候，参议员马克·沃纳开始就几家中国企业展开质询。当他逐一念出这些公司的名字时，卢特尼克声称对它们一无所知。\nThe companies, Mr. Warner explained, are at the heart of a chip smuggling network in China and Singapore.\n沃纳解释说，这些公司正处于横跨中国和新加坡的一个芯片走私网络的核心。\nMr. Warner’s questioning of Mr. Lutnick was a signal of what is to come in the new Congress: a bipartisan examination of a network of Chinese companies that have tried for years to subvert U.S. export controls to give China acces…",
+          "link": "https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/dual",
+          "publishedOn": "2026-12-21T02:06:04.000Z",
+          "wordCount": 1002,
+          "title": "美参议院委员会要求提交有关芯片流向中国的情报报告",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-articleLarge.jpg"
+        },
         {
           "id": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/dual",
           "author": null,
@@ -4262,6 +4372,36 @@
       "siteUrl": "http://weixin.sogou.com/weixin?type=1&s_from=input&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A",
       "articles": [
         {
+          "id": "69cc36fb2cc8b603387c90b387d89d32",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E5%9C%A8%E6%B7%B1%E5%BA%A6%E6%8A%80%E6%9C%AF%E5%8C%96%E7%9A%84%E4%B8%96%E7%95%8C%E9%87%8C%EF%BC%8C%E4%BA%BA%E8%BF%98%E4%BC%9A%E5%9D%9A%E6%8C%81%E8%80%81%E5%8E%BB%E5%90%97%EF%BC%9F",
+          "publishedOn": "2026-12-21T02:14:00.000Z",
+          "wordCount": 1,
+          "title": "在深度技术化的世界里，人还会坚持老去吗？",
+          "imageUrl": null
+        },
+        {
+          "id": "043c75684c28a90ba1bb5cb8ea121e39",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+2026%EF%BC%8C%E4%BB%96%E4%BB%AC%E6%B0%B8%E8%BF%9C%E5%9C%B0%E7%A6%BB%E5%BC%80%E4%BA%86%E6%88%91%E4%BB%AC",
+          "publishedOn": "2026-12-21T02:14:00.000Z",
+          "wordCount": 1,
+          "title": "2026，他们永远地离开了我们",
+          "imageUrl": null
+        },
+        {
+          "id": "e569c12cec911eb99190025f4ef7c408",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E4%B8%80%E5%9C%BA%E7%9F%BF%E7%A8%8E%E9%A3%8E%E6%B3%A2%EF%BC%8C%E5%A6%82%E4%BD%95%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%BC%94%E5%8F%98%E4%B8%BA%E6%99%9A%E6%98%8E%E7%A4%BE%E4%BC%9A%E7%9A%84%E5%8D%B1%E6%9C%BA%EF%BC%9F",
+          "publishedOn": "2026-12-21T02:14:00.000Z",
+          "wordCount": 1,
+          "title": "一场矿税风波，如何一步步演变为晚明社会的危机？",
+          "imageUrl": null
+        },
+        {
           "id": "27b9574fc58cbd3829d8d0666741f14d",
           "author": null,
           "description": "",
@@ -5159,36 +5299,6 @@
           "publishedOn": "2026-11-23T01:46:00.000Z",
           "wordCount": 262,
           "title": "伯纳德·威廉斯如何面对“古今之争”？",
-          "imageUrl": null
-        },
-        {
-          "id": "1226a487a846df3861a9e287a5a48607",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E6%8B%86%E8%A7%A3%E8%A8%80%E8%AF%AD%E7%9A%84%E4%BA%94%E9%87%8D%E7%BB%B4%E5%BA%A6%EF%BC%8C%E8%AF%AD%E8%A8%80%E4%BD%95%E4%BB%A5%E6%88%90%E4%B8%BA%E4%BB%8A%E5%A4%A9%E7%9A%84%E6%A8%A1%E6%A0%B7%EF%BC%9F",
-          "publishedOn": "2026-11-22T02:00:00.000Z",
-          "wordCount": 295,
-          "title": "拆解言语的五重维度，语言何以成为今天的模样？",
-          "imageUrl": null
-        },
-        {
-          "id": "f0ce883caf712aea5d10d47da7cfacbb",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+AI%E5%8F%91%E5%B1%95%E5%88%B0%E4%BB%8A%E5%A4%A9%EF%BC%8C%E4%BA%BA%E6%96%87%E7%A0%94%E7%A9%B6%E7%9A%84%E2%80%9C%E6%89%8B%E6%90%93%E2%80%9D%E4%BC%9A%E6%85%A2%E6%85%A2%E6%B6%88%E5%A4%B1%E5%90%97%EF%BC%9F%EF%BD%9C%E4%B8%93%E8%AE%BF%E5%BE%90%E8%B4%B2",
-          "publishedOn": "2026-11-22T02:00:00.000Z",
-          "wordCount": 267,
-          "title": "AI发展到今天，人文研究的“手搓”会慢慢消失吗？｜专访徐贲",
-          "imageUrl": null
-        },
-        {
-          "id": "d9ee6fe3ca3215f75b7ca295d57dd8a7",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E7%8E%8B%E5%B0%8F%E4%BC%9F%E3%80%81%E5%BC%A0%E5%85%89%E4%BC%9F%E3%80%81%E6%A2%85%E5%89%91%E5%8D%8E%EF%BC%9A%E4%BA%89%E8%AE%AE%E4%B8%AD%E7%9A%84%E4%BA%BA%E6%9C%BA%E5%8D%8F%E5%90%8C%E5%86%99%E4%BD%9C%EF%BD%9C%E5%9C%86%E6%A1%8C",
-          "publishedOn": "2026-11-22T02:00:00.000Z",
-          "wordCount": 296,
-          "title": "王小伟、张光伟、梅剑华：争议中的人机协同写作｜圆桌",
           "imageUrl": null
         }
       ]
