@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mananchong.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T15:15:28.536Z</updated>
+    <updated>2026-12-22T21:38:19.428Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mananchong.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://mananchong.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How Conservatives Think About Inequality]]></title>
+        <id>https://www.nationalreview.com/?p=14f019b1-1d80-4097-abe9-d6108644ec45</id>
+        <link href="https://www.nationalreview.com/article/how-conservatives-think-about-inequality"/>
+        <updated>2026-12-22T16:12:59.000Z</updated>
+        <summary type="html"><![CDATA[Call it the politics of emulation and effort.]]></summary>
+        <author>
+            <name>Michael Brendan Dougherty</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[In Defense of Standards]]></title>
         <id>https://www.nationalreview.com/?p=482e867c-f48c-48b1-92ab-9951bb27a3b9</id>
@@ -5974,71 +5984,6 @@ Mr. Huang’s reinstatement came less than two weeks after he abruptly resigned 
 本文为会员文章，出自《单篇文章》，订阅后可阅读全文。]]></summary>
         <author>
             <name>北鸮</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[养鱼更省心，造景更自由：米家智能鱼缸 2 Pro 体验]]></title>
-        <id>https://sspai.com/post/119023</id>
-        <link href="https://sspai.com/post/119023"/>
-        <updated>2026-11-23T07:12:24.000Z</updated>
-        <summary type="html"><![CDATA[今年8月，小米推出了全新的米家智能鱼缸2Pro。米家智能鱼缸系列目前已经推出了三款产品，分别是一代、桌面版（二代）和最新的2Pro。这一系列产品始终围绕一体化设计和智能养鱼展开，降低入门级用户养鱼的门 ...查看全文]]></summary>
-        <author>
-            <name>ElijahLee</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[新手问号 | 用智能插座为旧款 Apple 设备设置「充电上限」]]></title>
-        <id>https://sspai.com/post/118705</id>
-        <link href="https://sspai.com/post/118705"/>
-        <updated>2026-11-23T06:00:53.000Z</updated>
-        <summary type="html"><![CDATA[曲线救国，旧的 Apple 设备也能拥有了「充电上限」功能。查看全文]]></summary>
-        <author>
-            <name>化学心情下2</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[情报披露黄乐与中国国安部接触时间线]]></title>
-        <id>https://cn.nytimes.com/technology/20261123/alice-huang-china-spy-agency-nvidia/dual</id>
-        <link href="https://cn.nytimes.com/technology/20261123/alice-huang-china-spy-agency-nvidia/dual"/>
-        <updated>2026-11-23T05:36:03.000Z</updated>
-        <summary type="html"><![CDATA[JONATHAN SWAN, JULIAN E. BARNES, MAGGIE HABERMAN2026年11月23日2024年，黄仁勋与黄乐在台湾。 Ann Wang/Reuters
-The Chinese woman at the heart of the Nvidia scandal kept in contact with an official of China’s top spy agency for more than a year while she was carrying out a secret affair with Jensen Huang, according to multiple people with knowledge of U.S. intelligence reports that describe the encounters.
-据多名了解相关美国情报报告的人士透露，处于英伟达丑闻中心的中国女子黄乐(Alice Huang)在与黄仁勋秘密保持婚外情期间，曾与中国最高情报机构的一名官员保持了一年多的联系。
-The woman, Alice Huang, was in touch with an officer of China’s Ministry of State Security from the spring of 2025 until the fall of this year, the people with knowledge of the intelligence said. That period overlaps with at least a portion of the time she was in a relationship with Mr. Huang, then the head of the worl…]]></summary>
-        <author>
-            <name>纽约时报双语版</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[斥责、威胁、精神折磨：黄仁勋如何把羞辱变成管理日常]]></title>
-        <id>https://cn.nytimes.com/technology/20261123/jensen-huang-nvidia-culture/dual</id>
-        <link href="https://cn.nytimes.com/technology/20261123/jensen-huang-nvidia-culture/dual"/>
-        <updated>2026-11-23T05:06:03.000Z</updated>
-        <summary type="html"><![CDATA[EMILY STEEL, KALLEY HUANG, RYAN MAC, TRIPP MICKLE2026年11月23日英伟达前首席执行官黄仁勋去年在华盛顿的一场公司活动上。 Eric Lee for The New York Times
-As Nvidia became wealthier and wealthier in recent years, Jensen Huang grew increasingly frustrated with his staff.
-近年来，随着英伟达日益富有，黄仁勋对员工的不满也与日俱增。
-He told groups of subordinates that they had become so rich that he couldn’t motivate them simply with money, according to three people who spoke on the condition of anonymity to discuss confidential conversations. The only way he could grind more work out of them, he added, was through humiliation.
-据三位因讨论保密对话而要求匿名的人士透露，他曾对许多下属表示，他们已经太富有了，以至于他无法仅仅用金钱来激励他们。他还说，能从他们身上榨取更多工作成果的唯一方法就是通过羞辱。
-This was an extension of a philosophy that went back decades. Mr. Huang had for years been berating his employees, documents and interviews show.…]]></summary>
-        <author>
-            <name>纽约时报双语版</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[穷人交社保、富人补税：中国“盯上”所有人的钱包]]></title>
-        <id>https://cn.nytimes.com/business/20261123/china-economy-pensions/dual</id>
-        <link href="https://cn.nytimes.com/business/20261123/china-economy-pensions/dual"/>
-        <updated>2026-11-23T03:36:04.000Z</updated>
-        <summary type="html"><![CDATA[袁莉2026年11月23日 Dongyan Xu
-A new joke has been making the rounds on the Chinese internet.
-中国网络上最近流传着一个新笑话。
-Economists have long said that China’s growth has three engines: investment, consumption and exports. The new engines, the joke goes, are raiding officials’ homes, making the rich pay back taxes and collecting social insurance payments from the poor.
-经济学家长期以来一直说，中国经济增长有三大引擎：投资、消费和出口。这个笑话说，新引擎是查官员的家、让富人补缴税款，以及向穷人征收社保。
-The government needs money to support its rapidly aging population and for costly bets on artificial intelligence. But the economy is in a slump. The result: Chinese people, rich and poor, are feeling the squeeze as Beijing reaches deeper into their pockets to cover its bills.
-政府需要资金来支持其迅速老龄化的人口，并投入巨资发展人工智能。但经济正处于低迷状态。结果是：随着北京为了支付各项开支进一步向民众的钱包伸手，无论贫富，中国民众都感到生活压力增加。
-Hudson Z…]]></summary>
-        <author>
-            <name>纽约时报双语版</name>
         </author>
     </entry>
 </feed>

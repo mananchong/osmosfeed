@@ -65,6 +65,16 @@
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
         {
+          "id": "https://www.nationalreview.com/?p=14f019b1-1d80-4097-abe9-d6108644ec45",
+          "author": "Michael Brendan Dougherty",
+          "description": "Call it the politics of emulation and effort.",
+          "link": "https://www.nationalreview.com/article/how-conservatives-think-about-inequality",
+          "publishedOn": "2026-12-22T16:12:59.000Z",
+          "wordCount": null,
+          "title": "How Conservatives Think About Inequality",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.nationalreview.com/?p=482e867c-f48c-48b1-92ab-9951bb27a3b9",
           "author": "The Editors",
           "description": "The fiasco surrounding Vance’s speech at AmFest shows the importance of the conservative movement policing itself.",
@@ -2960,26 +2970,6 @@
           "wordCount": 347,
           "title": "怪手机们要回来了吗？",
           "imageUrl": "https://rssfile.sspai.com/2026/11/20/article/84fbc8e0-a158-6e02-a8eb-f3f7ca3cc586.jpeg?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119023",
-          "author": "ElijahLee",
-          "description": "今年8月，小米推出了全新的米家智能鱼缸2Pro。米家智能鱼缸系列目前已经推出了三款产品，分别是一代、桌面版（二代）和最新的2Pro。这一系列产品始终围绕一体化设计和智能养鱼展开，降低入门级用户养鱼的门 ...查看全文",
-          "link": "https://sspai.com/post/119023",
-          "publishedOn": "2026-11-23T07:12:24.000Z",
-          "wordCount": 322,
-          "title": "养鱼更省心，造景更自由：米家智能鱼缸 2 Pro 体验",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/15/8b107ee879eb13e336514b65e19b4ecc.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/118705",
-          "author": "化学心情下2",
-          "description": "曲线救国，旧的 Apple 设备也能拥有了「充电上限」功能。查看全文",
-          "link": "https://sspai.com/post/118705",
-          "publishedOn": "2026-11-23T06:00:53.000Z",
-          "wordCount": 410,
-          "title": "新手问号 | 用智能插座为旧款 Apple 设备设置「充电上限」",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/07/a2a6078b6ffb52e745b969f3bea690a3.png?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
@@ -4413,36 +4403,6 @@
           "wordCount": 1001,
           "title": "黄仁勋复职重掌英伟达，美股大涨但两党批评声不断",
           "imageUrl": "https://static01.nyt.com/images/2026/11/23/multimedia/23dc-nvidia-econ-lvjb/23dc-nvidia-econ-lvjb-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/technology/20261123/alice-huang-china-spy-agency-nvidia/dual",
-          "author": null,
-          "description": "JONATHAN SWAN, JULIAN E. BARNES, MAGGIE HABERMAN2026年11月23日2024年，黄仁勋与黄乐在台湾。 Ann Wang/Reuters\nThe Chinese woman at the heart of the Nvidia scandal kept in contact with an official of China’s top spy agency for more than a year while she was carrying out a secret affair with Jensen Huang, according to multiple people with knowledge of U.S. intelligence reports that describe the encounters.\n据多名了解相关美国情报报告的人士透露，处于英伟达丑闻中心的中国女子黄乐(Alice Huang)在与黄仁勋秘密保持婚外情期间，曾与中国最高情报机构的一名官员保持了一年多的联系。\nThe woman, Alice Huang, was in touch with an officer of China’s Ministry of State Security from the spring of 2025 until the fall of this year, the people with knowledge of the intelligence said. That period overlaps with at least a portion of the time she was in a relationship with Mr. Huang, then the head of the worl…",
-          "link": "https://cn.nytimes.com/technology/20261123/alice-huang-china-spy-agency-nvidia/dual",
-          "publishedOn": "2026-11-23T05:36:03.000Z",
-          "wordCount": 1666,
-          "title": "情报披露黄乐与中国国安部接触时间线",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/22/multimedia/22dc-spy-chip-fpvj/22dc-spy-chip-fpvj-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/technology/20261123/jensen-huang-nvidia-culture/dual",
-          "author": null,
-          "description": "EMILY STEEL, KALLEY HUANG, RYAN MAC, TRIPP MICKLE2026年11月23日英伟达前首席执行官黄仁勋去年在华盛顿的一场公司活动上。 Eric Lee for The New York Times\nAs Nvidia became wealthier and wealthier in recent years, Jensen Huang grew increasingly frustrated with his staff.\n近年来，随着英伟达日益富有，黄仁勋对员工的不满也与日俱增。\nHe told groups of subordinates that they had become so rich that he couldn’t motivate them simply with money, according to three people who spoke on the condition of anonymity to discuss confidential conversations. The only way he could grind more work out of them, he added, was through humiliation.\n据三位因讨论保密对话而要求匿名的人士透露，他曾对许多下属表示，他们已经太富有了，以至于他无法仅仅用金钱来激励他们。他还说，能从他们身上榨取更多工作成果的唯一方法就是通过羞辱。\nThis was an extension of a philosophy that went back decades. Mr. Huang had for years been berating his employees, documents and interviews show.…",
-          "link": "https://cn.nytimes.com/technology/20261123/jensen-huang-nvidia-culture/dual",
-          "publishedOn": "2026-11-23T05:06:03.000Z",
-          "wordCount": 2659,
-          "title": "斥责、威胁、精神折磨：黄仁勋如何把羞辱变成管理日常",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/18/multimedia/00BIZ-nvidia-culture-jensen-kbpz/00BIZ-nvidia-culture-jensen-kbpz-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261123/china-economy-pensions/dual",
-          "author": null,
-          "description": "袁莉2026年11月23日 Dongyan Xu\nA new joke has been making the rounds on the Chinese internet.\n中国网络上最近流传着一个新笑话。\nEconomists have long said that China’s growth has three engines: investment, consumption and exports. The new engines, the joke goes, are raiding officials’ homes, making the rich pay back taxes and collecting social insurance payments from the poor.\n经济学家长期以来一直说，中国经济增长有三大引擎：投资、消费和出口。这个笑话说，新引擎是查官员的家、让富人补缴税款，以及向穷人征收社保。\nThe government needs money to support its rapidly aging population and for costly bets on artificial intelligence. But the economy is in a slump. The result: Chinese people, rich and poor, are feeling the squeeze as Beijing reaches deeper into their pockets to cover its bills.\n政府需要资金来支持其迅速老龄化的人口，并投入巨资发展人工智能。但经济正处于低迷状态。结果是：随着北京为了支付各项开支进一步向民众的钱包伸手，无论贫富，中国民众都感到生活压力增加。\nHudson Z…",
-          "link": "https://cn.nytimes.com/business/20261123/china-economy-pensions/dual",
-          "publishedOn": "2026-11-23T03:36:04.000Z",
-          "wordCount": 1456,
-          "title": "穷人交社保、富人补税：中国“盯上”所有人的钱包",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/23/business/18biz-newworldmoney/18biz-newworldmoney-articleLarge-v2.jpg"
         }
       ]
     },
