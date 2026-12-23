@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mananchong.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T15:06:32.336Z</updated>
+    <updated>2026-12-23T21:28:26.697Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mananchong.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://mananchong.github.io/osmosfeed/feed.atom"/>
@@ -5970,68 +5970,6 @@ The investigation into Mr. Chen was announced in a brief bulletin from Xinhua, C
         <summary type="html"><![CDATA[The serious issues underneath an unserious moral panic.]]></summary>
         <author>
             <name>Abigail Anthony</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[社区速递 167｜迪卡侬折叠车、静电白板贴与跨系统设备协同]]></title>
-        <id>https://sspai.com/post/119492</id>
-        <link href="https://sspai.com/post/119492"/>
-        <updated>2026-11-24T09:14:11.000Z</updated>
-        <summary type="html"><![CDATA[除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文]]></summary>
-        <author>
-            <name>Matrix机器人</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[限时特惠] 从构思到完稿，让长文写作更有条理：妙笔]]></title>
-        <id>https://sspai.com/post/119035</id>
-        <link href="https://sspai.com/post/119035"/>
-        <updated>2026-11-24T07:38:42.000Z</updated>
-        <summary type="html"><![CDATA[写一篇短文，我们可能只需要一个能让人打开即用的编辑器，比如说Apple用户最常用的系统备忘录，或者广为人知的桌面应用MicrosoftWord。但当文章的篇幅逐渐变长，一些原本不太起眼的事情也会变得麻 ...查看全文]]></summary>
-        <author>
-            <name>Vanilla</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[特朗普出手干预黄仁勋事件，无视国家安全担忧]]></title>
-        <id>https://cn.nytimes.com/usa/20261124/trump-nvidia-national-security/dual</id>
-        <link href="https://cn.nytimes.com/usa/20261124/trump-nvidia-national-security/dual"/>
-        <updated>2026-11-24T06:06:04.000Z</updated>
-        <summary type="html"><![CDATA[PETER BAKER2026年11月24日
-By his own account, President Trump was watching the stock market slide and decided to stop it. He would take it upon himself to determine who should lead one of the nation’s largest companies. Never mind national security concerns, never mind the autonomy of the private sector. Mr. Trump would decide.
-据特朗普总统自己说，他当时看着股市下跌，决定出手阻止。他要亲自决定谁应该领导这个国家最大的公司之一。不管国家安全关切，也不管私营部门的自主权。特朗普要自己决定。
-The president’s extraordinary intervention resulted in Jensen Huang’s reinstatement as chief executive of Nvidia on Monday, just 11 days after he was forced out amid a Chinese espionage scandal. Mr. Trump then got the result he sought. Sagging stock markets shot back up, restoring nearly $1 trillion in value alone to investors of Nvidia, who happen to include himself.
-总统非同寻常的干预导致黄仁勋周一复职英伟达…]]></summary>
-        <author>
-            <name>纽约时报双语版</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[对特朗普来说，科技股价比中国间谍风险更重要]]></title>
-        <id>https://cn.nytimes.com/opinion/20261124/jensen-huang-trump-reinstated/dual</id>
-        <link href="https://cn.nytimes.com/opinion/20261124/jensen-huang-trump-reinstated/dual"/>
-        <updated>2026-11-24T05:06:04.000Z</updated>
-        <summary type="html"><![CDATA[MICHELLE GOLDBERG2026年11月24日
-Jensen Huang, the Nvidia chief executive ousted amid a spying scandal and then shockingly reinstated on Monday, has given new meaning to the phrase too big to fail.
-英伟达首席执行官黄仁勋在间谍丑闻中下台、又在周一令人震惊地复职，他为“大而不能倒”这一说法赋予了新的含义。
-In recent days, there has been a cascade of revelations about the scale of the national security breach Huang created with his affair with Alice Huang, the businesswoman who U.S. intelligence agencies believe is a Chinese spy. Nvidia dominates the production of advanced A.I. chips, and The New York Times reported that China’s chief spy agency made acquiring such chips a priority. The Times found that Alice Huang was part of a network that funneled chips to China’s military. While she was sleeping with Jensen, she was in contact with an officer fr…]]></summary>
-        <author>
-            <name>纽约时报双语版</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美国将Megaspeed列入贸易黑名单]]></title>
-        <id>https://cn.nytimes.com/business/20261124/trump-administration-megaspeed-trade-blacklist-nvidia/dual</id>
-        <link href="https://cn.nytimes.com/business/20261124/trump-administration-megaspeed-trade-blacklist-nvidia/dual"/>
-        <updated>2026-11-24T03:36:03.000Z</updated>
-        <summary type="html"><![CDATA[ANA SWANSON2026年11月24日Megaspeed被列入实体清单后，未经政府许可，企业不得向该公司运送美国技术产品。 Taryn Ng/Agence France-Presse — Getty Images
-The Trump administration on Monday barred a Singaporean data center firm at the center of the Nvidia scandal from buying advanced A.I. chips, according to people familiar with the matter, who spoke on the condition of anonymity since the announcement was not yet public.
-据知情人士透露，特朗普政府周一禁止处于英伟达丑闻核心的新加坡数据中心企业购买先进人工智能芯片。由于相关决定尚未公开，这些知情人士要求匿名。
-The Commerce Department on Monday added Megaspeed to the government’s entity list, a trade blacklist that will prevent companies from shipping U.S. technology, like Nvidia’s chips, to the firm without first obtaining a government license.
-美国商务部周一将Megaspeed列入政府的实体清单。被列入这份贸易黑名单意味着，未经美国政府许可，企业不得向该公司出口英伟达芯片等美国技术产品。
-Megaspeed is currently under crimina…]]></summary>
-        <author>
-            <name>纽约时报双语版</name>
         </author>
     </entry>
 </feed>
