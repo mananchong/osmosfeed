@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mananchong.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-27T14:45:01.209Z</updated>
+    <updated>2026-12-27T20:55:15.623Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mananchong.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://mananchong.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Citizen Clint]]></title>
+        <id>https://www.nationalreview.com/?p=df0eaf80-d9d0-451f-920b-d613704f8608</id>
+        <link href="https://www.nationalreview.com/article/citizen-clint"/>
+        <updated>2026-12-27T20:05:27.000Z</updated>
+        <summary type="html"><![CDATA[Eastwood was a reformist mayor and a libertarian before it ‘was almost cool.’]]></summary>
+        <author>
+            <name>John Fund</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[What’s on the Holiday Menu? Squabbling with a Side of Yams]]></title>
         <id>https://www.nationalreview.com/?p=2e760478-e998-4f20-9ee0-799bab165cc8</id>
@@ -5658,16 +5668,6 @@ Starlink 限速制约乌军无人机作战
         <summary type="html"><![CDATA[The just-opened L.A. museum showcases art that tells stories and philanthropy done the right way.]]></summary>
         <author>
             <name>Brian T. Allen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「黑五」值得买：不容错过的数码硬件优惠]]></title>
-        <id>https://sspai.com/post/119651</id>
-        <link href="https://sspai.com/post/119651"/>
-        <updated>2026-11-28T03:30:00.000Z</updated>
-        <summary type="html"><![CDATA[除了软件服务，这个黑五还有这些硬件值得一看。查看全文]]></summary>
-        <author>
-            <name>化学心情下2</name>
         </author>
     </entry>
 </feed>

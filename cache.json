@@ -65,6 +65,16 @@
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
         {
+          "id": "https://www.nationalreview.com/?p=df0eaf80-d9d0-451f-920b-d613704f8608",
+          "author": "John Fund",
+          "description": "Eastwood was a reformist mayor and a libertarian before it ‘was almost cool.’",
+          "link": "https://www.nationalreview.com/article/citizen-clint",
+          "publishedOn": "2026-12-27T20:05:27.000Z",
+          "wordCount": null,
+          "title": "Citizen Clint",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.nationalreview.com/?p=2e760478-e998-4f20-9ee0-799bab165cc8",
           "author": "James Lileks",
           "description": "At least Pajama Boy was for something.",
@@ -2850,16 +2860,6 @@
           "wordCount": 313,
           "title": "ArcZip：更关心「下一步」的解压工具",
           "imageUrl": "https://rssfile.sspai.com/2026/11/16/50459f6a9885349a592719db5e70bf0b.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119651",
-          "author": "化学心情下2",
-          "description": "除了软件服务，这个黑五还有这些硬件值得一看。查看全文",
-          "link": "https://sspai.com/post/119651",
-          "publishedOn": "2026-11-28T03:30:00.000Z",
-          "wordCount": 747,
-          "title": "「黑五」值得买：不容错过的数码硬件优惠",
-          "imageUrl": "https://rssfile.sspai.com/11/27/2026/article/99e5a4c9-b360-6fb8-4588-390d5d2e802b.jpeg?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
