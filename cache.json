@@ -34,16 +34,6 @@
           "wordCount": 6589,
           "title": "R Weekly 2026-W50 ggpyramid, Python - R translation, ggmosaic",
           "imageUrl": "https://rweekly.org/public/facebook.png"
-        },
-        {
-          "id": "https://rweekly.org/2026-W49.html",
-          "author": null,
-          "description": "Hello and welcome to this new issue!\nHow to have (my) content shared by R Weekly?\nThis week’s release was curated by Sam Parmar, with help from the R Weekly team members and contributors.\nHighlight\nThe NOT_CRAN Line I Don’t Remember Writing\ncovr 4.0.0\nmordew - Build, test and ship MCP servers as R packages\nInsights\nrOpenSci News Digest, November 2026\nR in the Real World\nWhat CDISC programming actually delivers: why a submission team should treat CDISC work as engineering rather than data conversion, walking through SDTM and ADaM derivations, define.xml that matches the data, TLF traceability, and Pinnacle 21 and CDISC CORE conformance evidence that the whole package has to keep in agreement.\nTidyTuesday 2026/47\nTidyTuesday 2026/48\nR in Organizations\n“Just ask the model for translation”\nPos…",
-          "link": "https://rweekly.org/2026-W49.html",
-          "publishedOn": "2026-11-30T00:00:00.000Z",
-          "wordCount": 6870,
-          "title": "R Weekly 2026-W49 The NOT_CRAN Line, covr 4.0.0, MCP Servers as Packages",
-          "imageUrl": "https://rweekly.org/public/facebook.png"
         }
       ]
     },
@@ -64,6 +54,86 @@
       "feedUrl": "https://www.nationalreview.com/feed/",
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
+        {
+          "id": "https://www.nationalreview.com/?p=11eae4eb-4a2f-4d14-aa41-2c63ccc95636",
+          "author": "Jianli Yang",
+          "description": "Trump’s clash with Congress over chip exports to China reveals how easily a president can mistake constitutional restraints for diplomatic handicaps.",
+          "link": "https://www.nationalreview.com/article/trump-xi-and-the-perils-of-head-of-state-diplomacy",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Trump, Xi, and the Perils of ‘Head-of-State Diplomacy’",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=44b48c8b-bacd-446c-ae7d-a6e91612602c",
+          "author": "Samuel Gregg",
+          "description": "Pursuing our self-interest in an economic setting requires us to think about what others may need and want.",
+          "link": "https://www.nationalreview.com/article/market-exchange-helps-to-civilize-the-individual",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Market Exchange Helps to Civilize the Individual",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=c9ce51fa-9c6c-413a-bb64-9d3260ffe848",
+          "author": "John Yoo",
+          "description": "If the president’s critics believe that yesterday’s attack violated the Constitution, they should explain whether they think that Kennedy violated it during the Cuban Missile Crisis.",
+          "link": "https://www.nationalreview.com/article/trump-s-justification-for-cuba-strikes-is-a-throwback-to-jfk",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Trump’s Justification for Cuba Strikes Is a Throwback to JFK",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=6a9cc9d7-f5b5-4d72-b6ce-f5f605add721",
+          "author": "Elliott Abrams",
+          "description": "The U.S. attack raises questions for the communist country’s future that can’t be answered yet.",
+          "link": "https://www.nationalreview.com/article/what-s-happened-in-cuba-and-what-happens-next",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "What’s Happened in Cuba — and What Happens Next",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=cc3f20d1-7323-46f2-bfbf-de7ad0285bfc",
+          "author": "Abigail Anthony",
+          "description": "Learning patience and abandoning perfectionism, one wooly sweater at a time.",
+          "link": "https://www.nationalreview.com/article/lessons-from-knitting",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Lessons from Knitting",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=ebeb887e-ab7e-419a-af07-28d1097f4a92",
+          "author": "Dmitri Solzhenitsyn",
+          "description": "Young men in particular are being drawn to more-traditional forms of worship.",
+          "link": "https://www.nationalreview.com/article/the-stunning-rise-of-orthodox-christianity-in-america",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The Stunning Rise of Orthodox Christianity in America",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=364783",
+          "author": "John Leonard",
+          "description": "From Day One, Castro’s Cuba was a prison state that ruthlessly persecuted its critics.",
+          "link": "https://www.nationalreview.com/articles/ernesto-de-la-f-and-trial-fidel-castro-john-leonard",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "From the Archive: Ernesto de la Fé and the Trial of Fidel Castro",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=e78afe60-aadf-4e77-847b-842dc9856954",
+          "author": "The Editors",
+          "description": "A national security policy that cuts out Congress and avoids any meaningful public debate is fraught with peril.",
+          "link": "https://www.nationalreview.com/article/trump-s-improvisational-cuba-policy",
+          "publishedOn": "2026-12-28T18:44:00.000Z",
+          "wordCount": null,
+          "title": "Trump’s Improvisational Cuba Policy",
+          "imageUrl": null
+        },
         {
           "id": "https://www.nationalreview.com/?p=3134c3d2-26c0-4759-846b-b1fb4090ba19",
           "author": "Kathryn Jean Lopez",
@@ -1903,56 +1973,6 @@
           "wordCount": null,
           "title": "Mamdani vs. Amazon",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=2a08947c-c2c4-450f-bb7b-c9cea4cfd43d",
-          "author": "John Fund",
-          "description": "November has seen an extraordinary stretch of technology failures and security incidents.",
-          "link": "https://www.nationalreview.com/article/don-t-put-all-of-the-government-s-cybersecurity-eggs-in-one-basket",
-          "publishedOn": "2026-11-29T21:08:49.000Z",
-          "wordCount": null,
-          "title": "Don’t Put All of the Government’s Cybersecurity Eggs in One Basket",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=1cbef422-06b8-45d9-a940-54ec48e5768f",
-          "author": "Tasha Dambacher",
-          "description": "We cannot expect newcomers to embrace the nation’s ideals if its own young people have been taught to reject them.",
-          "link": "https://www.nationalreview.com/article/fixing-america-s-assimilation-crisis-begins-at-home",
-          "publishedOn": "2026-11-29T11:33:43.000Z",
-          "wordCount": null,
-          "title": "Fixing America’s Assimilation Crisis Begins at Home",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=82177945-3fc8-4222-91f9-ac6023d37c7e",
-          "author": "James Lileks",
-          "description": "It’s all about negativity, clickbait — and selling ads.",
-          "link": "https://www.nationalreview.com/article/the-age-of-informative-news-is-over",
-          "publishedOn": "2026-11-29T11:00:00.000Z",
-          "wordCount": null,
-          "title": "The Age of Informative News Is Over",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=00a0bbb4-b794-4c2d-842c-91d56de9f2da",
-          "author": "Becket Adams",
-          "description": "There’s no escaping the two opposing narratives.",
-          "link": "https://www.nationalreview.com/article/what-the-nvidia-saga-reveals-about-our-polarized-times",
-          "publishedOn": "2026-11-29T11:00:00.000Z",
-          "wordCount": null,
-          "title": "What the Nvidia Saga Reveals About Our Polarized Times",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nationalreview.com/?p=b7f93435-4fbe-4834-b097-8bde485f20e3",
-          "author": "Michael J. Robinson",
-          "description": "With Democrats taking control of Congress, a U.K.-style embrace of pro-abortion policies could be on the way.",
-          "link": "https://www.nationalreview.com/article/britain-s-abortion-warning-for-america",
-          "publishedOn": "2026-11-29T11:00:00.000Z",
-          "wordCount": null,
-          "title": "Britain’s Abortion Warning for America",
-          "imageUrl": null
         }
       ]
     },
@@ -1961,6 +1981,46 @@
       "feedUrl": "https://sspai.com/feed",
       "siteUrl": "https://sspai.com",
       "articles": [
+        {
+          "id": "https://sspai.com/post/121846",
+          "author": "Matrix机器人",
+          "description": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon查看全文",
+          "link": "https://sspai.com/post/121846",
+          "publishedOn": "2026-12-29T09:03:00.000Z",
+          "wordCount": 970,
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+          "imageUrl": "https://rssfile.sspai.com/2026/6/30/article/831096df-1239-9d40-8cb1-c42319e8f9f3.png?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/121807",
+          "author": "少数派编辑部",
+          "description": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
+          "link": "https://sspai.com/post/121807",
+          "publishedOn": "2026-12-29T06:23:05.000Z",
+          "wordCount": 369,
+          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+          "imageUrl": "https://rssfile.sspai.com/28/12/2026/article/69f568d4-19de-47c2-5167-215fb4ddc6b3.JPEG?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/120982",
+          "author": "JasonGO",
+          "description": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
+          "link": "https://sspai.com/post/120982",
+          "publishedOn": "2026-12-29T02:39:23.000Z",
+          "wordCount": 616,
+          "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/18/86a52eb41ed506c9757de464a8ce29e0.jpg?imageMogr2/auto-orient/ignore-error/1"
+        },
+        {
+          "id": "https://sspai.com/post/121835",
+          "author": "少数派编辑部",
+          "description": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
+          "link": "https://sspai.com/post/121835",
+          "publishedOn": "2026-12-29T00:26:12.000Z",
+          "wordCount": 703,
+          "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+          "imageUrl": "https://rssfile.sspai.com/2026/12/29/article/8621e5e1-a610-fa96-13fc-5346040f8b6a.png?imageMogr2/auto-orient/ignore-error/1"
+        },
         {
           "id": "https://sspai.com/post/121804",
           "author": "少数派编辑部",
@@ -2920,36 +2980,6 @@
           "wordCount": 453,
           "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
           "imageUrl": "https://rssfile.sspai.com/2026/11/27/9453a12eca6d44b187efbe71305cc665.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119533",
-          "author": "Binich",
-          "description": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-          "link": "https://sspai.com/post/119533",
-          "publishedOn": "2026-11-30T03:13:36.000Z",
-          "wordCount": 248,
-          "title": "思维导图：要自己「画」，不要「读」别人的",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/25/c58075323d2cf5ac053d935fcd91e100.jpg?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119766",
-          "author": "少数派编辑部",
-          "description": "Anthropic 否认 Claude 故意破坏行为\nOpenAI 反诉苹果窃密\nSpaceX 与特斯拉接近达成合并\n华为以特朗普命名总部走廊\nStarlink 限速制约乌军无人机作战\n多家电动自行车企业被约谈要求妥善处理退车\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
-          "link": "https://sspai.com/post/119766",
-          "publishedOn": "2026-11-29T23:29:35.000Z",
-          "wordCount": 437,
-          "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-          "imageUrl": "https://rssfile.sspai.com/11/30/2026/article/ea386d43-f2ec-4252-530b-82d1f1c16606.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119133",
-          "author": "Mac张",
-          "description": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-          "link": "https://sspai.com/post/119133",
-          "publishedOn": "2026-11-29T07:54:33.000Z",
-          "wordCount": 313,
-          "title": "ArcZip：更关心「下一步」的解压工具",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/16/50459f6a9885349a592719db5e70bf0b.png?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
@@ -2964,6 +2994,66 @@
       "feedUrl": "https://plink.anyfeeder.com/nytimes/dual",
       "siteUrl": "http://nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/dual",
+          "author": null,
+          "description": "PAUL SONNE2026年12月29日深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。 Qilai Shen for The New York Times\nAt a small stall in an enormous electronics market in the southern Chinese city of Shenzhen, Tina Cheng was advertising products containing powerful chips made by the American companies Nvidia and Intel.\n在中国南方城市深圳一个巨大电子市场里的小摊位上，蒂娜·程（音）正在推销含有美国英伟达和英特尔公司所造强大芯片的产品。\n“For me, this is a place where ordinary people can make a mark and pursue their dreams,” Ms. Cheng said on a recent day, while selling the high-end graphics cards in her modest booth.\n“对我来说，这里是一个普通人可以大展身手、追逐梦想的地方，”蒂娜·程日前在她简陋的摊位上销售高端显卡时说。\nThat is how many in China see Huaqiangbei: a neighborhood in Shenzhen of thousands of stalls where small-business owners hawk circuit boards, chips and other components in the hopes of one day m…",
+          "link": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/dual",
+          "publishedOn": "2026-12-29T05:36:04.000Z",
+          "wordCount": 1444,
+          "title": "在深圳华强北，一个中国梦和一个美国难题",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/dual",
+          "author": null,
+          "description": "黄安伟2026年12月29日台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。 Ann Wang/Reuters\nPresident Trump has frozen a $14 billion sale of American arms to Taiwan. He has criticized the democratic island’s president. Now he has taken the most notable step yet in siding with Communist leaders in Beijing over Taiwan’s future: He has said, twice in recent weeks, that it is part of China.\n特朗普总统已冻结一项价值140亿美元的美国对台军售。他曾批评这座民主岛屿的总统。如今，他在台湾的未来问题上迈出了迄今最引人注目的一步，站在了北京共产党领导人一边：最近几周，他两次表示台湾是中国的一部分。\nIn doing so, Mr. Trump appeared to be signaling that he is at least considering overturning decades of U.S. policy on Taiwan and China. The official stance of the United States is that it does not take a position on China’s territorial claim to Taiwan or Taiwanese sovereignty. American policy on Taiwan, which is deliberate…",
+          "link": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/dual",
+          "publishedOn": "2026-12-29T05:06:04.000Z",
+          "wordCount": 1807,
+          "title": "特朗普涉台言论暗示重大政策转变？",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/dual",
+          "author": null,
+          "description": "《纽约时报》2026年12月29日上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。 Yamil Lage/Agence France-Presse — Getty Images\nThe U.S. military struck a naval shipyard in Havana on Monday, in the most significant American military action against Cuba since the failed Bay of Pigs invasion in 1961. The attack was a major escalation of the Trump administration’s attempts to topple Cuba’s Communist government.\n周一，美军对哈瓦那的一处海军造船厂发动了袭击，这是自1961年猪湾入侵失败以来美国针对古巴采取的最重大军事行动。此次袭击标志着特朗普政府推翻古巴共产党政府的企图大幅升级。\nSince January, the United States has blocked nearly all oil imports into Cuba, making the country dependent on U.S. fuel, and more recently has pressured Cuba’s leaders to go into exile. The blockade has led to widespread blackouts, food shortages and a dire humanitarian crisis.\n自今年1月以来，美国封锁了几乎所有进入古巴的石油进口，使该国不得不依赖美国燃料，近期更是施压要求古巴领导人流亡海外。…",
+          "link": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/dual",
+          "publishedOn": "2026-12-29T03:36:04.000Z",
+          "wordCount": 1518,
+          "title": "美国是如何试图推翻古巴政府的",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/dual",
+          "author": null,
+          "description": "CLAIRE MOSES, VICTOR MATHER2026年12月29日周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。 Adalberto Roque/Agence France-Presse — Getty Images\nThe United States launched military strikes on Cuba, President Trump said on Monday. The attack was a significant escalation of Washington’s campaign to topple the communist government that has held power on the island for almost 70 years.\n特朗普总统周一表示，美国对古巴发动了军事打击。此次袭击是华盛顿推翻共产主义政府行动的重大升级，该政府已在岛上执政近70年。\nHere’s what to know.\n以下是需要了解的情况。\nWhy did the United States strike Cuba?\n美国为何打击古巴？\nMr. Trump said that the strikes aimed to eliminate what he called Cuba’s “offensive drone and missile program.” Defense Secretary Pete Hegseth said that F-35 fighter jets had carried out the attack.\n特朗普表示，此次打击旨在消除他所称的古巴“进攻性无人机和导弹项目”。国防部长皮特·海格塞斯表示，F-35战斗机执行了此次袭击。\nMr. Trump said on social media that …",
+          "link": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/dual",
+          "publishedOn": "2026-12-29T02:06:04.000Z",
+          "wordCount": 1236,
+          "title": "关于美国对古巴的军事打击，你需要了解些什么",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-header-port-cbwh-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/dual",
+          "author": null,
+          "description": "黄瑞黎2026年12月29日周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。 Danial Hakim/Associated Press\nProsecutors in Singapore filed criminal charges on Monday against Megaspeed, the company at the center of a global scandal involving Nvidia, its chief executive Jensen Huang and allegations of illicit trade in advanced American chips with Chinese firms.\n新加坡检方周一正式对Megaspeed提起刑事诉讼。该公司处于涉及英伟达、其首席执行官黄仁勋以及涉嫌与中国企业进行美国先进芯片非法贸易的全球丑闻的核心。\nThe charges, which accuse Megaspeed of conspiring to sell more than $160 million worth of servers containing Nvidia chips that were allegedly acquired from criminal proceeds, mark a significant escalation in Singapore’s crackdown on the diversion of American technology.\n这些指控称Megaspeed合谋出售价值超过1.6亿美元、装有英伟达芯片且据称由犯罪所得购买的服务器，这标志着新加坡在打击美国技术转移方面的行动显著升级。\nMegaspeed has drawn international scruti…",
+          "link": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/dual",
+          "publishedOn": "2026-12-29T01:36:04.000Z",
+          "wordCount": 1070,
+          "title": "新加坡检方对Megaspeed提起刑事诉讼",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/dual",
+          "author": null,
+          "description": "郭莉莉2026年12月29日本月早些时候，中国领导人习近平与特朗普总统举行会晤。分析人士指出，尽管中美两国在争夺技术霸权，但双方仍试图避免爆发全面经济战。 Kenny Holston/The New York Times\nTaiwan on Monday criticized President Trump’s characterization of the island democracy as part of China, calling such remarks “erroneous” and “unhelpful” to cooperation between Taipei and Washington.\n周一，台湾批评特朗普总统将这座岛屿民主政体定性为中国一部分的言论，称这种言论“错误”，并且“无助于”台北与华盛顿之间的合作。\nPresident Trump said in a post on Truth Social on Sunday that he would not sign what he called a “bad and dangerous” bipartisan bill aimed at tightening controls around the sale of advanced artificial intelligence chips to China and other countries for fear that it would upend a fragile détente between Beijing and Washington. In that post, Mr. Trump referred to Taiwan, a major hub for making advanced semiconductors, as par…",
+          "link": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/dual",
+          "publishedOn": "2026-12-29T00:36:05.000Z",
+          "wordCount": 994,
+          "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-articleLarge.jpg"
+        },
         {
           "id": "https://cn.nytimes.com/world/20261228/heres-the-latest/dual",
           "author": null,
@@ -4283,16 +4373,6 @@
           "wordCount": 1723,
           "title": "从风光无限到身陷囹圄：一名中国商人的巴拿马沉浮录",
           "imageUrl": "https://static01.nyt.com/images/2026/11/04/multimedia/Biz-Panama-China-Arrest-qhfl/Biz-Panama-China-Arrest-qhfl-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/dual",
-          "author": null,
-          "description": "MICHAEL CROWLEY2026年11月30日 Kenny Holston/The New York Times\nIn a two-week span this month, President Trump embraced China’s president, Xi Jinping, then brushed aside Chinese espionage concerns to back Jensen Huang’s return as chief executive of the chip-making giant Nvidia.\n本月，在短短两周内，特朗普总统先是向中国国家主席习近平示好，随后又无视外界对中国间谍活动的担忧，支持黄仁勋重返芯片巨头英伟达担任首席执行官。\nMr. Trump’s actions were a shocking rebuff of the loose coalition of lawmakers, national security officials and strategists from both parties who argue that the United States and China are locked in a fierce struggle for global supremacy. That requires nothing less than a confrontational, Cold War-style approach to Beijing, they say.\n特朗普的举动是对由两党议员、国家安全官员和战略家组成的松散联盟的惊人回绝，该联盟认为美中两国正陷入一场争夺全球霸权的激烈斗争。他们表示，这要求对北京采取一种不亚于冷战式的对抗性方针。\nBut former U.S. officials …",
-          "link": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/dual",
-          "publishedOn": "2026-11-30T02:36:03.000Z",
-          "wordCount": 1462,
-          "title": "特朗普对华立场软化引发两党议员不满",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/28/multimedia/28dc-china-hawks-01-twfl/28dc-china-hawks-01-twfl-articleLarge.jpg"
         }
       ]
     },
@@ -4301,6 +4381,36 @@
       "feedUrl": "https://plink.anyfeeder.com/weixin/ibookreview",
       "siteUrl": "http://weixin.sogou.com/weixin?type=1&s_from=input&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A",
       "articles": [
+        {
+          "id": "9ab59e066be6bd3bda20f04914328223",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+12%E6%9C%88%EF%BC%8C%E6%88%91%E4%BB%AC%E9%80%89%E5%87%BA%E4%BA%86%E8%BF%998%E6%9C%AC%E7%AB%A5%E4%B9%A6%E6%96%B0%E4%B9%A6",
+          "publishedOn": "2026-12-29T02:00:00.000Z",
+          "wordCount": 1,
+          "title": "12月，我们选出了这8本童书新书",
+          "imageUrl": null
+        },
+        {
+          "id": "d350719ac9a5b6d78577149f29685272",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E4%B8%80%E6%9C%88%E4%B8%80%E6%9C%AC%EF%BC%8C%E7%9B%98%E7%82%B92026%E5%B9%B4%E7%B2%BE%E5%BD%A9%E7%9A%84%E6%8E%A8%E7%90%86%E5%B0%8F%E8%AF%B4",
+          "publishedOn": "2026-12-29T02:00:00.000Z",
+          "wordCount": 1,
+          "title": "一月一本，盘点2026年精彩的推理小说",
+          "imageUrl": null
+        },
+        {
+          "id": "f867afbc7cb7879d5c36b491bda9563c",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E9%80%9D%E4%B8%96100%E5%91%A8%E5%B9%B4%E4%B8%A8%E9%87%8C%E5%B0%94%E5%85%8B%EF%BC%9A%E6%88%91%E7%86%9F%E6%82%89%E4%BD%A0%EF%BC%8C%E5%83%8F%E7%86%9F%E6%82%89%E4%B8%80%E6%9C%B5%E6%97%A0%E5%90%8D%E7%9A%84%E8%8A%B1",
+          "publishedOn": "2026-12-29T02:00:00.000Z",
+          "wordCount": 1,
+          "title": "逝世100周年丨里尔克：我熟悉你，像熟悉一朵无名的花",
+          "imageUrl": null
+        },
         {
           "id": "f77a517ed0f36737ef1d7b0298c61935",
           "author": null,
@@ -5189,36 +5299,6 @@
           "publishedOn": "2026-12-01T02:00:00.000Z",
           "wordCount": 1,
           "title": "《中国鲤》：孩子究竟从哪一天起变成大人？",
-          "imageUrl": null
-        },
-        {
-          "id": "a78d1599dc8b82285d8f43a85fca3ab6",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E4%B8%BA%E2%80%9C%E5%BF%83%E7%A2%8E%E2%80%9D%E4%B8%BE%E8%AF%81%EF%BC%9A20%E4%B8%96%E7%BA%AA%E6%97%A9%E6%9C%9F%EF%BC%8C%E8%B5%B0%E8%BF%9B%E6%B3%95%E5%BA%AD%E7%9A%84%E7%88%B1%E6%83%85",
-          "publishedOn": "2026-11-30T02:08:00.000Z",
-          "wordCount": 1,
-          "title": "为“心碎”举证：20世纪早期，走进法庭的爱情",
-          "imageUrl": null
-        },
-        {
-          "id": "e2a6ce7cb8e1fecc5495f1884ee1a97f",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E5%93%B2%E5%AD%A6%E5%AE%B6%E7%94%A8%E4%BB%80%E4%B9%88%E6%9D%A5%E2%80%9C%E8%AF%B4%E7%90%86%E2%80%9D%EF%BC%9A%E9%99%88%E5%98%89%E6%98%A0%E7%9A%84%E5%93%B2%E5%AD%A6%E8%AF%AD%E8%A8%80",
-          "publishedOn": "2026-11-30T02:08:00.000Z",
-          "wordCount": 1,
-          "title": "哲学家用什么来“说理”：陈嘉映的哲学语言",
-          "imageUrl": null
-        },
-        {
-          "id": "380428607c9eaa90c81e3e61e24c7a0a",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E6%96%B0%E4%BA%AC%E6%8A%A5%E4%B9%A6%E8%AF%84%E5%91%A8%E5%88%8A+%E9%99%AA%E5%AD%A9%E5%AD%90%E8%AF%BB%E5%93%B2%E5%AD%A6%E7%AB%A5%E4%B9%A6%EF%BC%8C%E5%A4%A7%E4%BA%BA%E8%83%BD%E8%8E%B7%E5%BE%97%E4%BB%80%E4%B9%88%EF%BC%9F",
-          "publishedOn": "2026-11-30T02:08:00.000Z",
-          "wordCount": 1,
-          "title": "陪孩子读哲学童书，大人能获得什么？",
           "imageUrl": null
         }
       ]
