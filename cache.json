@@ -55,6 +55,26 @@
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
         {
+          "id": "https://www.nationalreview.com/?p=d03c667c-a484-4927-95b8-7230634bfa3c",
+          "author": "Rich Lowry",
+          "description": "Cuba has long been able to count on favorable PR from American journalism.",
+          "link": "https://www.nationalreview.com/article/the-media-s-castroite-complicity",
+          "publishedOn": "2026-12-29T20:11:47.000Z",
+          "wordCount": null,
+          "title": "The Media’s Castroite Complicity",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=a8ee466a-573c-4268-b8ce-23a66e2b7116",
+          "author": "Andrew Stuttaford",
+          "description": "The Week of December 21, 2026: Credit cards, AI, inequality, and much more.",
+          "link": "https://www.nationalreview.com/article/twas-not-the-season-for-wind-power",
+          "publishedOn": "2026-12-29T19:00:38.000Z",
+          "wordCount": null,
+          "title": "‘Twas Not the Season for Wind Power",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.nationalreview.com/?p=11eae4eb-4a2f-4d14-aa41-2c63ccc95636",
           "author": "Jianli Yang",
           "description": "Trump’s clash with Congress over chip exports to China reveals how easily a president can mistake constitutional restraints for diplomatic handicaps.",
@@ -2950,36 +2970,6 @@
           "wordCount": 522,
           "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
           "imageUrl": "https://rssfile.sspai.com/2026/12/1/article/c6851192-cb0a-39eb-fd95-33cb22df4ea4.png?imageMogr2/auto-orient/format/webp/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119811",
-          "author": "少数派编辑部",
-          "description": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
-          "link": "https://sspai.com/post/119811",
-          "publishedOn": "2026-11-30T09:47:40.000Z",
-          "wordCount": 710,
-          "title": "派评 | 近期值得关注的 App",
-          "imageUrl": "https://rssfile.sspai.com/2026/10/19/article/4a227995-3922-0384-02cd-9bef1f9a78ea.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-          "author": "潘誉晗",
-          "description": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ...查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-          "link": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-          "publishedOn": "2026-11-30T09:30:26.000Z",
-          "wordCount": 174,
-          "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/16/article/b39c675a-4810-2e83-1b2e-88c63a1bdd72.JPEG?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119669",
-          "author": "玉树芝兰",
-          "description": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-          "link": "https://sspai.com/post/119669",
-          "publishedOn": "2026-11-30T06:57:52.000Z",
-          "wordCount": 453,
-          "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
-          "imageUrl": "https://rssfile.sspai.com/2026/11/27/9453a12eca6d44b187efbe71305cc665.png?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
@@ -4333,46 +4323,6 @@
           "wordCount": 1299,
           "title": "极右翼领导人将如何改变欧洲",
           "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-theworld-eu-far-right-01-lmkw/01int-theworld-eu-far-right-01-lmkw-videoLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/world/20261130/gold-prices-mining-disease-tuberculosis-malaria-ebola/dual",
-          "author": null,
-          "description": "JUSTIN SCHECK2026年11月30日10月，45岁的苏珊·波鲁萨在巴布亚新几内亚凯里马的家中。她患有结核病，这是全球致死人数最多的传染病。 Adam Ferguson for The New York Times\nWhen COVID-19 struck, wealthy investors bought gold, seeking protection from the economic instability created by a deadly infectious disease.\n新冠疫情暴发时，富有的投资者纷纷买入黄金，试图规避这种致命传染病造成的经济不稳定。\nTheir continued hoarding has caused gold prices to nearly triple, which, perversely, has fueled further waves of illness and death across the globe, a New York Times investigation has found. We visited far-flung mining towns on three continents that ballooned to meet the record-breaking demand for gold.\n《纽约时报》的一项调查发现，他们持续囤积黄金，导致金价涨至原来的近三倍，讽刺的是，这又在全球各地引发了新一轮的疾病传播和死亡。我们走访了分布在三个大洲的偏远矿业城镇，为满足创纪录的黄金需求，这些城镇的规模急剧扩张。\nThey became hot spots for infectious disease.\n它们成了传染病高发地区。\n“There’s a TB boom as well as a…",
-          "link": "https://cn.nytimes.com/world/20261130/gold-prices-mining-disease-tuberculosis-malaria-ebola/dual",
-          "publishedOn": "2026-11-30T07:36:02.000Z",
-          "wordCount": 2191,
-          "title": "黄金与瘟疫：金价攀升背后，致命传染病的死亡阴影",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/00int-gold-disease-021-gphb-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/asia-pacific/20261130/kim-jong-un-north-korea-china-visit/dual",
-          "author": null,
-          "description": "CHOE SANG-HUN2026年11月30日今年10月，朝鲜领导人金正恩访问连接两国的新鸭绿江大桥，王沪宁和王毅陪同其一同前往。 Rao Aimin/Xinhua, via Associated Press\nNorth Korea​’s leader​, Kim Jong-un, will soon visit China, both countries announced on Monday, as Mr. Kim deepens ties with his nation’s largest trading partner while continuing to rebuff President Trump’s repeated diplomatic overtures.\n朝鲜领导人金正恩即将访问中国，两国于周一宣布了这一消息。目前，金正恩正寻求深化与朝鲜最大贸易伙伴的联系，同时继续拒绝特朗普总统屡次提出的外交示好。\nState news agencies in both nations carried identical​ government announcements stating that Mr. Kim would make the state visit at the invitation of China’s leader, Xi Jinping, although they did not reveal the timing, agenda or other details.\n两国国家通讯社发布了内容一致的政府公告，称金正恩将应中国领导人习近平的邀请进行国事访问，但未透露访问时间、议程或其他细节。\nBut Pyongyang’s official Korean Central News Agency added that the visit woul…",
-          "link": "https://cn.nytimes.com/asia-pacific/20261130/kim-jong-un-north-korea-china-visit/dual",
-          "publishedOn": "2026-11-30T06:36:04.000Z",
-          "wordCount": 1041,
-          "title": "金正恩将访问中国，特朗普外交示好遇冷",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/china/20261130/china-capitalism-deng-xiaoping-east/dual",
-          "author": null,
-          "description": "《纽约时报》2026年11月30日 \nFor The New York Times’s 175th anniversary, we asked a panel of historians and scholars to debate the 10 most important days in the paper’s history. The story of each day is told through the Times archive.\n为纪念《纽约时报》创刊175周年，我们邀请了一个由历史学家和学者组成的小组，讨论本报历史上最重要的10天。每一天的故事均通过时报档案讲述。\nDec. 18, 1978:\n1978年12月18日：\nDeng Xiaoping Opens China to global markets.\n邓小平向世界市场开放中国\nIn December 1978, two years after Mao Zedong’s death, the Communist Party in China gathered to set the economic direction of the country. Under Mao, China had adopted the Stalinist model, hostile to private property and relatively closed off to the rest of the world. Now, one faction of the party, under the leadership of Deng Xiaoping, was interested in shifting away from an economy run entirely by the state.\n1978年1…",
-          "link": "https://cn.nytimes.com/china/20261130/china-capitalism-deng-xiaoping-east/dual",
-          "publishedOn": "2026-11-30T05:06:03.000Z",
-          "wordCount": 1537,
-          "title": "邓小平启动改革开放和一个新超级大国的诞生",
-          "imageUrl": "https://static01.nyt.com/images/2026/10/29/magazine/29mag-xiaoping-09/29mag-xiaoping-09-articleLarge-v6.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/world/20261130/zhang-liang-china-panama/dual",
-          "author": null,
-          "description": "艾莎, MURPHY ZHAO, DAVID C. ADAMS2026年11月30日 \nFor years, Zhang Liang warned that powerful people in his former homeland, China, would try to drag him back. Then one Saturday morning in July, it happened.\n多年来，张亮一直警告说，他昔日祖国中国的权势人物会设法将他强行带回国。7月的一个周六上午，这件事真的发生了。\nIn Panama City, two police officers on motorbikes pulled alongside his black Mercedes-Benz and motioned him to stop. A check of his identification turned up an Interpol red notice from the Chinese authorities, who wanted him extradited on charges of embezzling around $300 million.\n在巴拿马城，两名骑摩托车的警察驶到他黑色奔驰车旁，示意他停下。查验他的身份信息时，他们发现了中国当局发出的国际刑警组织红色通缉令。中方要求以侵吞约3亿美元的罪名将他引渡。 \nMr. Zhang, a 44-year-old dealmaker, barely had time to remove his gray suit jacket and wrap it around his head before officers handcuffed him and paraded him before cameras a…",
-          "link": "https://cn.nytimes.com/world/20261130/zhang-liang-china-panama/dual",
-          "publishedOn": "2026-11-30T04:36:03.000Z",
-          "wordCount": 1723,
-          "title": "从风光无限到身陷囹圄：一名中国商人的巴拿马沉浮录",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/04/multimedia/Biz-Panama-China-Arrest-qhfl/Biz-Panama-China-Arrest-qhfl-articleLarge.jpg"
         }
       ]
     },
