@@ -55,6 +55,26 @@
       "siteUrl": "https://www.nationalreview.com",
       "articles": [
         {
+          "id": "https://www.nationalreview.com/?p=4165996e-38f0-4c70-b2d8-c313f9a1190d",
+          "author": "Michael Brendan Dougherty",
+          "description": "There are policies that can reduce inequality while still maintaining growth and sustaining U.S. predominance.",
+          "link": "https://www.nationalreview.com/article/what-must-be-done-to-encourage-compression",
+          "publishedOn": "2026-12-30T20:39:55.000Z",
+          "wordCount": null,
+          "title": "What Must Be Done to Encourage ‘Compression’",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nationalreview.com/?p=6ac9fa28-9679-483a-9436-6e621d6d0550",
+          "author": "Noah Rothman",
+          "description": "Objections to Trump’s coercive diplomacy look less prudential and more ideological.",
+          "link": "https://www.nationalreview.com/article/the-cuba-attack-s-opponents-are-as-unpersuasive-as-its-advocates",
+          "publishedOn": "2026-12-30T16:44:12.000Z",
+          "wordCount": null,
+          "title": "The Cuba Attack’s Opponents Are as Unpersuasive as Its Advocates",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.nationalreview.com/?p=368dba52-d040-48e7-af70-9ddf87be2190",
           "author": "The Editors",
           "description": "Suggesting that China and Taiwan are one and the same only reinforces concerns that President Trump regards the island’s fate as being of no great significance.",
@@ -2990,26 +3010,6 @@
           "wordCount": 727,
           "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
           "imageUrl": "https://rssfile.sspai.com/2026/12/2/article/7089db07-d5a8-a727-421f-d70fcfc94ece.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119862",
-          "author": "Matrix机器人",
-          "description": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
-          "link": "https://sspai.com/post/119862",
-          "publishedOn": "2026-12-01T09:08:45.000Z",
-          "wordCount": 572,
-          "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-          "imageUrl": "https://rssfile.sspai.com/2026/6/30/article/831096df-1239-9d40-8cb1-c42319e8f9f3.png?imageMogr2/auto-orient/ignore-error/1"
-        },
-        {
-          "id": "https://sspai.com/post/119848",
-          "author": "程天冲",
-          "description": "Hello Tokyo，下次我再带着空行李与你相见。查看全文",
-          "link": "https://sspai.com/post/119848",
-          "publishedOn": "2026-12-01T07:00:00.000Z",
-          "wordCount": 425,
-          "title": "往返日本数次，这是我的东京购物地图",
-          "imageUrl": "https://rssfile.sspai.com/2026/12/1/article/66b28e29-417d-9b61-17c2-562706886db6.jpeg?imageMogr2/auto-orient/ignore-error/1"
         }
       ]
     },
@@ -4353,36 +4353,6 @@
           "wordCount": 887,
           "title": "从金日成到金正恩，朝鲜领导人出访为何都爱坐火车",
           "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-bltc/01int-nkorea-kim-train-bltc-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/dual",
-          "author": null,
-          "description": "TESSA HULLS2026年12月1日\nTHE LAST EMPEROR OF CHINA: Twilight of the Forbidden City, by Paul French\n《中国末代皇帝：紫禁城的黄昏》，保罗·弗伦奇著\nEmbodying the final chapter of Chinese imperial history is a heavy burden for anyone to carry. So it’s understandable that Emperor Aisin-Gioro Pu Yi, the Forbidden City’s 24th sovereign and the final ruler of the 400-year Qing dynasty, preferred to climb trees and watch ants.\n承载中国帝制历史的最后一章对任何人来说都是一种沉重的负担。因此，紫禁城的第24位君主、延续400年的清朝的末代皇帝爱新觉罗·溥仪更喜欢爬树看蚂蚁，也就不难理解了。\nPlenty of books — and Bernardo Bertolucci’s iconic 1987 film, “The Last Emperor” — have covered the basics: Installed on the throne at age 2, deposed four years later when China became a republic, then pushed into a political marriage and booted from the Forbidden City by a warlord-led coup, Pu Yi eventually became Chin…",
-          "link": "https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/dual",
-          "publishedOn": "2026-12-01T05:06:03.000Z",
-          "wordCount": 1208,
-          "title": "溥仪与庄士敦：紫禁城里的奇特“盟友”",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/18/books/00TBRFrench-Review/00TBRFrench-Review-videoLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/world/20261201/world-war-3-iran-ukraine-nuclear-trump/dual",
-          "author": null,
-          "description": "NEIL MACFARQUHAR2026年12月1日今年，乌克兰士兵在该国扎波罗热地区为夜间作战任务进行训练。 Finbarr O’Reilly for The New York Times\nWhile marking the fourth anniversary this year of the Russian invasion, President Volodymyr Zelensky of Ukraine said that his counterpart in the Kremlin had “already started” World War III.\n今年，在俄罗斯入侵四周年之际，乌克兰总统弗拉基米尔·泽连斯基表示，他在克里姆林宫的对手“已经发动了”第三次世界大战。\nGiven that World War III has long been shorthand for a nuclear holocaust, that idea seemed like hyperbole. But in the ensuing months, the war in Ukraine has repeatedly spilled into places well beyond the country’s borders, while the United States and Israel ignited a war with Iran that has spread across the Middle East.\n鉴于“第三次世界大战”长期以来一直是核浩劫的代名词，这种说法听起来像是危言耸听。但在随后的几个月里，乌克兰战争多次外溢至该国边界之外的地区，美国和以色列也点燃了一场蔓延至整个中东的对伊朗战争。\nMissile and drone barrages by the Ir…",
-          "link": "https://cn.nytimes.com/world/20261201/world-war-3-iran-ukraine-nuclear-trump/dual",
-          "publishedOn": "2026-12-01T04:36:02.000Z",
-          "wordCount": 2107,
-          "title": "我们离第三次世界大战比想象中更近吗？",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/dual",
-          "author": null,
-          "description": "JACK EWING2026年12月1日布宜诺斯艾利斯领克展厅内展售的中国汽车。 Sarah Pabst for The New York Times\nArgentina opened its auto market just a crack to imported electric and hybrid vehicles late last year, allowing 50,000 cars into the country without incurring a tariff. The impact was swift.\n去年年底，阿根廷向进口电动汽车和混合动力汽车略微打开了汽车市场，允许5万辆此类汽车免关税进入该国。影响立竿见影。\nSales for Toyota, Volkswagen, Fiat and other established carmakers sagged while cars from Chinese brands like BYD, Geely, BAIC and Chery soared. In the first 10 months of the year, Chinese brands accounted for more than 11 percent of the country’s auto market, up from less than 5 percent a year earlier.\n丰田、大众、菲亚特等老牌汽车制造商的销量下滑，而比亚迪、吉利、北汽和奇瑞等中国品牌的汽车销量大幅攀升。今年前10个月，中国品牌占该国汽车市场的11%以上，一年前这一比例还不到5%。\nArgentina, the second-largest economy in South America after Brazil, is the late…",
-          "link": "https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/dual",
-          "publishedOn": "2026-12-01T04:06:03.000Z",
-          "wordCount": 1593,
-          "title": "中国品牌如何撼动阿根廷汽车市场",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-argentina-ev-01-ktwg/30biz-argentina-ev-01-ktwg-articleLarge.jpg"
         }
       ]
     },
